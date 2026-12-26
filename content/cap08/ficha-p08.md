@@ -20,8 +20,8 @@ Por que a lateral pode mostrar um único contorno de apoio embora existam dois a
 
 | Relação | Esperado | Encontrado e método |
 |---|---|---|
-| Altura inferior e superior da tampo | 740 e 776 mm | |
-| Largura e espessura da tampo | 1800 e 36 mm | |
+| Altura inferior e superior do tampo | 740 e 776 mm | |
+| Largura e espessura do tampo | 1800 e 36 mm | |
 | Faixas horizontais dos apoios na frontal | 175 a 215 e 1585 a 1625 mm | |
 | Faixa de profundidade dos apoios | 85 a 615 mm | |
 | Dimensões da travessa | 1370 × 40 × 120 mm | |

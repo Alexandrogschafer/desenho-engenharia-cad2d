@@ -35,4 +35,4 @@ Explique a diferença entre o deslocamento @60,40 e o raio 5: __________________
 - Segundo DXF: placa com um único furo central.
 - Registro das conferências no caderno ou nesta ficha.
 
-A placa com quatro furos será estudada no capítulo 4. Os apoios P02.5–P02.6 e os roteiros antigos são aprofundamentos posteriores, não entregas do capítulo 2. Esta ficha não integra o livro impresso.
+A placa com quatro furos será estudada no capítulo 4. Esta ficha não integra o livro impresso.

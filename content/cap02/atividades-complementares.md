@@ -11,7 +11,7 @@ O percurso principal reúne dois arquivos:
 
 Registre as conferências no caderno ou na ficha opcional do apoio digital. Não é necessário preparar uma prancha cotada.
 
-A placa com quatro furos será construída por cópia no capítulo 4. Os antigos apoios [P02.5 — Alteração e revisão](p02-05.html) e [P02.6 — Variante](p02-06.html) permanecem como aprofundamentos posteriores, com dados próprios. Eles não são exigências deste primeiro contato.
+A placa com quatro furos será construída por cópia no capítulo 4.
 
 Antes de avançar, explique: o que muda quando escolhemos outra ferramenta? Qual é a diferença entre centro e raio? Por que precisamos definir uma referência para `@60,40`? Por que aumentar o zoom não altera uma medida?
 

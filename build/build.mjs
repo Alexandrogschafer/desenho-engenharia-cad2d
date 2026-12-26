@@ -320,7 +320,7 @@ ${crumbs(h, [{ t: 'Início', to: 'index.html' }, { t: `Capítulo ${cap.n}` }])}
 <p><strong>Conhecimentos prévios:</strong> ${esc(pc.previos)}</p>
 ${pc.entradas.length ? `<p><strong>Arquivos iniciais:</strong></p>
 <ul class="arq-lista">${pc.entradas.map((x) => cartaoArquivo(x, h)).join('')}</ul>
-<p>Baixe e trabalhe sempre em cópias. Veja <a href="${relUrl(h, pc.arq.out)}">todos os arquivos do capítulo</a>.</p>` : `<p>Este capítulo não usa arquivos de desenho. Veja os <a href="${relUrl(h, pc.arq.out)}">materiais do capítulo</a>.</p>`}
+<p>Baixe e trabalhe sempre em cópias. Veja <a href="${relUrl(h, pc.arq.out)}">todos os arquivos do capítulo</a>.</p>` : (pc.refs.length ? `<p>Este capítulo não tem arquivo de partida: os desenhos são construídos do zero. Veja os <a href="${relUrl(h, pc.arq.out)}">arquivos de referência do capítulo</a>.</p>` : `<p>Este capítulo não usa arquivos de desenho. Veja os <a href="${relUrl(h, pc.arq.out)}">materiais do capítulo</a>.</p>`)}
 ${pc.procs.length ? `<h2 id="procedimentos">Procedimentos</h2>
 <p>Siga na ordem: cada procedimento continua o arquivo do anterior.</p>
 <ol class="proc-lista">${cards}</ol>` : ''}

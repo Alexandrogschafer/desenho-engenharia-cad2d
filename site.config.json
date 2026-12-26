@@ -98,7 +98,7 @@
       "legenda": "proxima"
     },
     "assets/cap04/P04_copias_e_revisao.png": {
-      "alt": "Três esquemas da placa de 120 por 80 milímetros: o arquivo-base com um furo e duas diagonais tracejadas de referência; a distribuição inicial dos quatro furos, com 90 mm entre colunas; e a revisão 01, com afastamentos laterais de 20 mm e 80 mm entre colunas.",
+      "alt": "Três esquemas da placa de 120 por 80 milímetros: o arquivo-base com um furo; a placa após as cópias, com quatro furos e 90 mm entre colunas; e a revisão 01, com 80 mm entre colunas e setas indicando o deslocamento de 5 mm para dentro de cada lado.",
       "legenda": "proxima"
     },
     "assets/cap01/P01_A_registro_visual.png": {
@@ -127,10 +127,6 @@
     },
     "assets/cap02/P02_referencia_furo_central.svg": {
       "alt": "Placa retangular com um furo central; linhas auxiliares indicam o deslocamento de 60 milímetros na horizontal e 40 na vertical do canto inferior esquerdo até o centro."
-    },
-    "assets/cap02/P02_centro_e_borda.png": {
-      "alt": "Detalhe de um furo de raio 5 milímetros com o centro a 15 milímetros da borda, mostrando a faixa de 10 milímetros entre a borda do círculo e o contorno.",
-      "legenda": "proxima"
     },
     "assets/cap03/P03_ensaio_semicircunferencia.svg": {
       "alt": "Segmento vertical PQ de 60 milímetros e, à sua direita, a semicircunferência de raio 30 milímetros com centro no ponto médio de PQ, ligando P a Q."
@@ -219,13 +215,6 @@
         "Atividades complementares"
       ]
     },
-    "arquivos/cap02/entradas/P02_para_revisar.dxf": {
-      "titulo": "Arquivo recebido para revisar",
-      "descricao": "Placa de quatro furos com uma divergência intencional em relação ao enunciado. Deve ser investigado e corrigido em uma cópia; não é uma referência.",
-      "usadoEm": [
-        "P02.5"
-      ]
-    },
     "arquivos/cap02/referencias/P02_primeiros_tracados_referencia.dxf": {
       "titulo": "Referência: primeiros traçados",
       "descricao": "Retângulo de 60 × 40 mm e circunferência de raio 10 mm do primeiro ensaio.",
@@ -239,35 +228,6 @@
       "usadoEm": [
         "P02.3",
         "P02.4"
-      ]
-    },
-    "arquivos/cap02/referencias/P02_orientada_referencia.dxf": {
-      "titulo": "Referência: placa com quatro furos",
-      "descricao": "Exemplo orientado do aprofundamento: placa de 120 × 80 mm com quatro furos de diâmetro 10 mm.",
-      "usadoEm": [
-        "Aprofundamento P02.3",
-        "P02.6"
-      ]
-    },
-    "arquivos/cap02/referencias/P02_orientada_deslocada_referencia.dxf": {
-      "titulo": "Referência: mesma placa em outra posição",
-      "descricao": "A mesma placa de quatro furos, deslocada na área de desenho, para comparar coordenadas absolutas e medidas internas.",
-      "usadoEm": [
-        "P02.6"
-      ]
-    },
-    "arquivos/cap02/referencias/P02_revisao01_referencia.dxf": {
-      "titulo": "Referência: revisão 01",
-      "descricao": "Placa de quatro furos com as colunas deslocadas para 20 mm das bordas laterais.",
-      "usadoEm": [
-        "P02.5"
-      ]
-    },
-    "arquivos/cap02/referencias/P02_variante_referencia.dxf": {
-      "titulo": "Referência: variante",
-      "descricao": "Placa de 160 × 100 mm com quatro furos de diâmetro 12 mm e uma abertura central de diâmetro 30 mm.",
-      "usadoEm": [
-        "P02.6"
       ]
     },
     "arquivos/cap03/entradas/P03_para_revisar.dxf": {
@@ -607,11 +567,13 @@
         "slug": "arquivos",
         "fonte": "cap04/arquivos.md"
       },
-      "complementar": {
-        "slug": "atividades-complementares",
-        "fonte": "cap04/atividades-complementares.md",
-        "resumo": "Aprofundamentos (arquivo recebido para organizar e variante com revisão), orientações de entrega e cinco questões de fechamento."
-      }
+      "complementares": [
+        {
+          "slug": "atividades-complementares",
+          "fonte": "cap04/atividades-complementares.md",
+          "resumo": "Aprofundamentos (arquivo recebido para organizar e variante com revisão), orientações de entrega e cinco questões de fechamento."
+        }
+      ]
     },
     "cap01": {
       "objetivo": "Relacionar documentos às suas finalidades, reconhecer dados presentes e ausentes e justificar uma leitura, sem operar o CAD.",
@@ -693,28 +655,6 @@
           "partida": [],
           "partidaNota": "Continue no arquivo da placa central construído em P02.3.",
           "resultado": "Contorno de 120 × 80 mm, um círculo de raio 5 mm e centro a 60 mm e 40 mm do canto; arquivo reaberto sem alterações."
-        },
-        {
-          "codigo": "P02.5",
-          "slug": "p02-05",
-          "fonte": "cap02/p02-05.md",
-          "resumo": "Aprofundamento: atenda a uma alteração e revise um arquivo recebido.",
-          "objetivo": "Mover os centros dos furos conforme uma revisão e encontrar a divergência intencional do arquivo recebido.",
-          "partida": [
-            "arquivos/cap02/entradas/P02_para_revisar.dxf"
-          ],
-          "partidaNota": "Para a segunda parte, trabalhe em uma cópia de P02_para_revisar.dxf. A primeira parte continua a placa de quatro furos do aprofundamento.",
-          "resultado": "Revisão com as colunas a 20 mm das bordas laterais; cópia corrigida do arquivo recebido e registro da verificação."
-        },
-        {
-          "codigo": "P02.6",
-          "slug": "p02-06",
-          "fonte": "cap02/p02-06.md",
-          "resumo": "Aprofundamento: resolva uma variante de 160 × 100 mm e organize a entrega.",
-          "objetivo": "Aplicar o procedimento a uma segunda placa com dados próprios e preparar os arquivos para entrega.",
-          "partida": [],
-          "partidaNota": "Use um desenho de rascunho, em milímetros. Não há arquivo de partida.",
-          "resultado": "Placa de 160 × 100 mm com quatro furos de diâmetro 12 mm e abertura central de diâmetro 30 mm; arquivos da entrega organizados."
         }
       ],
       "ficha": {
@@ -724,18 +664,6 @@
         "resumo": "Registro opcional dos primeiros traçados, da placa central e da entrega."
       },
       "complementares": [
-        {
-          "slug": "aprofundamento-p02-03",
-          "fonte": "cap02/aprofundamento-p02-03.md",
-          "resumo": "Dados e roteiro da placa com quatro furos, posterior ao capítulo 4.",
-          "rotulo": "Aprofundamento P02.3: quatro furos"
-        },
-        {
-          "slug": "aprofundamento-p02-04",
-          "fonte": "cap02/aprofundamento-p02-04.md",
-          "resumo": "Conferência da placa com quatro furos, posterior ao capítulo 4.",
-          "rotulo": "Aprofundamento P02.4: conferência"
-        },
         {
           "slug": "atividades-complementares",
           "fonte": "cap02/atividades-complementares.md",
