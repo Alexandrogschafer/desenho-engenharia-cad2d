@@ -43,8 +43,8 @@
     {
       "path": "assets/cap04/P04_camadas_e_atributos.png",
       "role": "recurso",
-      "bytes": 64370,
-      "sha256": "f98e7f7ac259a9aa60603164935d2cb3a76e1f9d1ea53c6562dc6067ef986591"
+      "bytes": 47994,
+      "sha256": "09691519934e40568a46e200ec651b4488fe5266fdc40ed1566b2779653daf7c"
     },
     {
       "path": "assets/cap04/P04_copias_e_revisao.png",
@@ -67,8 +67,8 @@
     {
       "path": "cap04/p04-01.md",
       "role": "pagina_fonte",
-      "bytes": 6011,
-      "sha256": "65f0a73361f1fa6d2eb32b88641a06dab92f92cd3ddc14ae02dec3ff671bfcec"
+      "bytes": 5762,
+      "sha256": "b76f49c77c0e20ac803fe48d5f096944b244b0ea4b4e8718314beb1aa51fc426"
     },
     {
       "path": "cap04/p04-02.md",
@@ -79,8 +79,8 @@
     {
       "path": "cap04/p04-03.md",
       "role": "pagina_fonte",
-      "bytes": 2776,
-      "sha256": "f825657f69168487864f7cccd6fb740134b2246920ed91c1dfb24cd74fff72a7"
+      "bytes": 2758,
+      "sha256": "ae466d19a3c3b37d84a819c3444ce9d5f578751c30bfa53ba65305de0b99634e"
     }
   ],
   "estatisticasPorCapitulo": {
