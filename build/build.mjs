@@ -44,8 +44,9 @@ for (const slug of cfg.disponiveis) {
   const procs = pc.procedimentos.map((p) => ({ ...p, out: `${slug}/${p.slug}.html`, titulo: primeiroTitulo(readText(p.fonte)) }));
   const ficha = { ...pc.ficha, out: `${slug}/${pc.ficha.slug}.html`, titulo: primeiroTitulo(readText(pc.ficha.fonte)) };
   const arq = { ...pc.arquivosPagina, out: `${slug}/${pc.arquivosPagina.slug}.html`, titulo: 'Arquivos do capítulo ' + capBySlug[slug].n };
-  for (const p of [...procs, ficha, arq]) fonteParaSaida.set(p.fonte, p.out);
-  paginasCap[slug] = { ...pc, procs, ficha, arq, home: `${slug}/index.html` };
+  const comp = pc.complementar ? { ...pc.complementar, out: `${slug}/${pc.complementar.slug}.html`, titulo: primeiroTitulo(readText(pc.complementar.fonte)) } : null;
+  for (const p of [...procs, ficha, arq, ...(comp ? [comp] : [])]) fonteParaSaida.set(p.fonte, p.out);
+  paginasCap[slug] = { ...pc, procs, ficha, arq, comp, home: `${slug}/index.html` };
 }
 
 // ---------- 3. Markdown -> HTML ----------
@@ -166,7 +167,7 @@ function capNav(from, atual, modo, curOut) {
     let sub = '';
     if (curr) {
       const li = (o, t, cod) => `<li><a href="${relUrl(from, o)}"${aria(o)}>${cod ? `<span class="sub-cod">${esc(cod)}</span> ` : ''}${esc(t)}</a></li>`;
-      sub = `<ul class="cap-sub">${pc.procs.map((p) => li(p.out, subTitulo(p.titulo), p.codigo)).join('')}${li(pc.ficha.out, 'Ficha P' + c.slug.slice(3))}${li(pc.arq.out, 'Arquivos')}</ul>`;
+      sub = `<ul class="cap-sub">${pc.procs.map((p) => li(p.out, subTitulo(p.titulo), p.codigo)).join('')}${li(pc.ficha.out, 'Ficha P' + c.slug.slice(3))}${pc.comp ? li(pc.comp.out, 'Atividades complementares') : ''}${li(pc.arq.out, 'Arquivos')}</ul>`;
     }
     return `<li class="${curr ? 'cap-atual' : ''}"><a class="cap-item" href="${relUrl(from, pc.home)}"${aria(pc.home)}>${rot}</a>${sub}</li>`;
   }).join('');
@@ -242,10 +243,25 @@ ${crumbs(f.out, [{ t: 'Início', to: 'index.html' }, { t: `Capítulo ${cap.n}`, 
     registrar({ out: f.out, titulo: f.titulo, descricao: f.resumo, capAtual: slug, kind: 'Ficha', codigo: f.codigo, cap: rotuloCap, main: corpo, toc: r.toc, indexar: `<div class="prosa">${r.html}</div>` });
     pc.entregaHtml = (() => {
       // Lista "Entrega" da ficha, reaproveitada na página do capítulo (sem duplicar o texto na fonte).
-      const m = r.html.match(/<h2 id="entrega">[\s\S]*?<\/h2>\s*(<ul[\s\S]*?<\/ul>)/);
+      const m = r.html.match(/<h2 id="entrega[^"]*">[\s\S]*?<\/h2>\s*(<ul[\s\S]*?<\/ul>)/);
       return m ? m[1].replace(/<label><input[^>]*> ([\s\S]*?)<\/label>/g, '$1') : '';
     })();
     if (!pc.entregaHtml) falha('Lista "Entrega" não encontrada na ficha');
+  }
+
+  // 5b2. Atividades complementares (opcional por capítulo)
+  if (pc.comp) {
+    const c = pc.comp;
+    const r = renderMd(c.fonte, c.out);
+    const ant = pc.ficha;
+    const corpo = `<article class="pagina">
+${crumbs(c.out, [{ t: 'Início', to: 'index.html' }, { t: `Capítulo ${cap.n}`, to: pc.home }, { t: 'Atividades complementares' }])}
+<header class="cab"><p class="kicker">${esc(rotuloCap)}</p><h1>${esc(c.titulo)}</h1></header>
+<p class="lede">${esc(c.resumo)}</p>
+<div class="prosa">${r.html}</div>
+<nav class="pn" aria-label="Sequência de páginas"><a class="pn-ant" rel="prev" href="${relUrl(c.out, ant.out)}"><small>Anterior</small><span>${esc(ant.titulo)}</span></a><a class="pn-prox" href="${relUrl(c.out, pc.home)}"><small>Voltar</small><span>Visão geral do capítulo ${cap.n}</span></a></nav>
+</article>`;
+    registrar({ out: c.out, titulo: c.titulo, descricao: c.resumo, capAtual: slug, kind: 'Complementar', cap: rotuloCap, main: corpo, toc: r.toc, indexar: `<div class="prosa">${r.html}</div>` });
   }
 
   // 5c. Arquivos
@@ -263,7 +279,7 @@ ${crumbs(f.out, [{ t: 'Início', to: 'index.html' }, { t: `Capítulo ${cap.n}`, 
     if (JSON.stringify(listadosNoMd) !== JSON.stringify(nossos)) falha(`${a.fonte}: lista de arquivos difere dos arquivos importados`);
     const ul = (l) => `<ul class="arq-lista">${l.map((x) => cartaoArquivo(x, a.out)).join('')}</ul>`;
     const sec = [];
-    sec.push(`<h2 id="apoios">Procedimentos e ficha</h2><ul class="lista-links">${pc.procs.map((p) => `<li><a href="${relUrl(a.out, p.out)}"><span class="cod">${esc(p.codigo)}</span> ${esc(subTitulo(p.titulo))}</a></li>`).join('')}<li><a href="${relUrl(a.out, pc.ficha.out)}">${esc(pc.ficha.titulo)}</a></li></ul>`);
+    sec.push(`<h2 id="apoios">Procedimentos e ficha</h2><ul class="lista-links">${pc.procs.map((p) => `<li><a href="${relUrl(a.out, p.out)}"><span class="cod">${esc(p.codigo)}</span> ${esc(subTitulo(p.titulo))}</a></li>`).join('')}<li><a href="${relUrl(a.out, pc.ficha.out)}">${esc(pc.ficha.titulo)}</a></li>${pc.comp ? `<li><a href="${relUrl(a.out, pc.comp.out)}">${esc(pc.comp.titulo)}</a></li>` : ''}</ul>`);
     sec.push(`<h2 id="para-comecar">Para começar</h2><p>Arquivos de entrada dos exercícios. Baixe, abra no LibreCAD e trabalhe em cópias.</p>${ul(entradas)}`);
     if (pdfs.length) sec.push(`<h2 id="pdfs">PDFs de consulta</h2>${ul(pdfs)}`);
     sec.push(`<h2 id="referencias">Referências para comparação</h2>
@@ -300,7 +316,9 @@ ${crumbs(h, [{ t: 'Início', to: 'index.html' }, { t: `Capítulo ${cap.n}` }])}
 <ol class="proc-lista">${cards}</ol>
 <h2 id="ficha">Ficha</h2>
 <p><a href="${relUrl(h, pc.ficha.out)}">${esc(pc.ficha.titulo)}</a> — ${esc(pc.ficha.resumo)}</p>
-<h2 id="entrega">Entrega e conferência</h2>
+${pc.comp ? `<h2 id="complementares">Atividades complementares</h2>
+<p><a href="${relUrl(h, pc.comp.out)}">${esc(pc.comp.titulo)}</a> — ${esc(pc.comp.resumo)}</p>
+` : ''}<h2 id="entrega">Entrega e conferência</h2>
 <p>Ao final, confira cada item. A lista é a mesma da ficha:</p>
 ${pc.entregaHtml}
 <h2 id="solucoes">Referências de solução</h2>
@@ -308,7 +326,7 @@ ${pc.entregaHtml}
 </div>
 <nav class="pn" aria-label="Seguir"><span></span><a class="pn-prox" href="${relUrl(h, pc.procs[0].out)}"><small>Começar</small><span>${esc(pc.procs[0].codigo)} — ${esc(subTitulo(pc.procs[0].titulo))}</span></a></nav>
 </article>`;
-    registrar({ out: h, titulo: `Capítulo ${cap.n} — ${cap.titulo}`, descricao: cap.resumo, capAtual: slug, kind: 'Capítulo', cap: rotuloCap, main: corpo, toc: [{ depth: 2, id: 'objetivo', texto: 'Objetivo' }, { depth: 2, id: 'antes', texto: 'Antes de começar' }, { depth: 2, id: 'procedimentos', texto: 'Procedimentos' }, { depth: 2, id: 'ficha', texto: 'Ficha' }, { depth: 2, id: 'entrega', texto: 'Entrega e conferência' }, { depth: 2, id: 'solucoes', texto: 'Referências de solução' }], indexar: corpo.match(/<div class="prosa">[\s\S]*<\/div>\s*<nav class="pn"/)[0].replace(/<ul class="arq-lista">[\s\S]*?<\/ul>/, '') });
+    registrar({ out: h, titulo: `Capítulo ${cap.n} — ${cap.titulo}`, descricao: cap.resumo, capAtual: slug, kind: 'Capítulo', cap: rotuloCap, main: corpo, toc: [{ depth: 2, id: 'objetivo', texto: 'Objetivo' }, { depth: 2, id: 'antes', texto: 'Antes de começar' }, { depth: 2, id: 'procedimentos', texto: 'Procedimentos' }, { depth: 2, id: 'ficha', texto: 'Ficha' }, ...(pc.comp ? [{ depth: 2, id: 'complementares', texto: 'Atividades complementares' }] : []), { depth: 2, id: 'entrega', texto: 'Entrega e conferência' }, { depth: 2, id: 'solucoes', texto: 'Referências de solução' }], indexar: corpo.match(/<div class="prosa">[\s\S]*<\/div>\s*<nav class="pn"/)[0].replace(/<ul class="arq-lista">[\s\S]*?<\/ul>/, '') });
   }
 }
 

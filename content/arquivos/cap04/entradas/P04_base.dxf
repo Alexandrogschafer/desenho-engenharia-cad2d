@@ -2163,54 +2163,6 @@ AcDbCircle
  40
 5.0
   0
-LINE
-  5
-35
-330
-17
-100
-AcDbEntity
-  8
-RASCUNHO
-100
-AcDbLine
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 11
-120.0
- 21
-80.0
- 31
-0.0
-  0
-LINE
-  5
-36
-330
-17
-100
-AcDbEntity
-  8
-RASCUNHO
-100
-AcDbLine
- 10
-120.0
- 20
-0.0
- 30
-0.0
- 11
-0.0
- 21
-80.0
- 31
-0.0
-  0
 ENDSEC
   0
 SECTION

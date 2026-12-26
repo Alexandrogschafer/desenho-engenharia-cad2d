@@ -12,7 +12,6 @@ Arquivo: ____________________
 |---|---|---|---|---|
 | CONTORNO | | | | |
 | FUROS | | | | |
-| AUXILIAR | | | | |
 
 Como confirmou que os atributos são Por camada? ____________________
 
@@ -45,7 +44,7 @@ Vetores aplicados à coluna esquerda e à direita: ____________________
 
 Registro da alteração, incluindo o que permaneceu: ____________________
 
-## Arquivo recebido
+## Aprofundamento — arquivo recebido
 
 Arquivo organizado: ____________________
 
@@ -58,7 +57,7 @@ Arquivo organizado: ____________________
 
 Como distinguiu ocultação de remoção efetiva? ____________________
 
-## Variante
+## Aprofundamento — variante
 
 Arquivos inicial e revisão: ____________________
 
@@ -72,11 +71,16 @@ Arquivos inicial e revisão: ____________________
 | Distância vertical entre fileiras | | | |
 | Raios e quantidade de furos | | | |
 
-## Entrega
+## Entrega principal e aprofundamentos
 
-- [ ] Cinco DXFs identificados e reabertos: placa inicial, sua revisão, arquivo recebido organizado, variante inicial e sua revisão.
+- [ ] Dois DXFs principais e, se solicitados, os três aprofundamentos identificados e reabertos: placa inicial, sua revisão, arquivo recebido organizado, variante inicial e sua revisão.
 - [ ] Contornos e raios preservados nas revisões.
 - [ ] Não há ocorrências antigas nem duplicadas.
-- [ ] Auxiliares removidas; camadas definitivas visíveis e desbloqueadas.
+- [ ] Camadas CONTORNO e FUROS visíveis e desbloqueadas.
 - [ ] As entidades estão nos grupos previstos e com atributos herdados.
-- [ ] As respostas às cinco questões do capítulo acompanham a ficha.
+- [ ] Respostas às cinco questões registradas no caderno ou na ficha.
+
+
+## Percurso inicial de edição
+
+No rascunho: mover um círculo preserva uma ocorrência; copiar produz duas. Na placa, conferir as contagens 1 → 2 → 4. Entrega principal: placa organizada e revisão 01. Diagnóstico, variante e revisão da variante são aprofundamentos. A ficha é opcional; as conferências podem ser registradas no caderno.

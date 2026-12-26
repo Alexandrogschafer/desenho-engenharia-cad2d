@@ -6,7 +6,7 @@ import vm from 'node:vm';
 import { siteRoot, sha256, readJson, walk, toPosix } from './lib.mjs';
 import { servir } from './servidor.mjs';
 
-const DIST = path.join(siteRoot, 'dist');
+const DIST = path.resolve(siteRoot, process.env.CAD_OUT || 'dist');
 const manifesto = readJson(path.join(siteRoot, 'content/MANIFESTO.json'));
 const erros = [], avisos = [];
 const ok = (c, m) => { if (!c) erros.push(m); };
@@ -97,10 +97,15 @@ const casos = [
   ['P04.1', (r) => r[0]?.u === 'cap04/p04-01.html'],
   ['p04-01', (r) => r[0]?.u === 'cap04/p04-01.html'],
   ['P04.3', (r) => r[0]?.u === 'cap04/p04-03.html'],
-  ['camadas', (r) => r.some((x) => x.u === 'cap04/p04-01.html')],
-  ['camada', (r) => r.some((x) => x.u === 'cap04/p04-01.html')],
+  ['camadas', (r) => r.some((x) => x.u === 'cap04/p04-03.html')],
+  ['camada', (r) => r.some((x) => x.u === 'cap04/p04-03.html')],
   ['primeiro diedro', (r) => r.some((x) => x.u === 'comece-aqui.html')],
-  ['Por camada', (r) => r.some((x) => x.u === 'cap04/p04-01.html')],
+  ['Por camada', (r) => r.some((x) => x.u === 'cap04/p04-03.html')],
+  ['P04.2', (r) => r[0]?.u === 'cap04/p04-02.html'],
+  ['P04.4', (r) => r[0]?.u === 'cap04/p04-04.html'],
+  ['P04.5', (r) => r[0]?.u === 'cap04/p04-05.html'],
+  ['janela', (r) => r.some((x) => x.u === 'cap04/p04-01.html')],
+  ['atividades complementares', (r) => r.some((x) => x.u === 'cap04/atividades-complementares.html')],
   ['ficha', (r) => r.some((x) => x.u === 'cap04/ficha-p04.html')],
   ['P04_base.dxf', (r) => r.length > 0],
   ['xyzzy', (r) => r.length === 0],
