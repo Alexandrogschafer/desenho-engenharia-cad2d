@@ -8,8 +8,8 @@ import { siteRoot, sha256, readJson, toPosix } from './lib.mjs';
 const args = process.argv.slice(2);
 const opt = (n, d) => { const i = args.indexOf('--' + n); return i >= 0 ? args[i + 1] : d; };
 const origem = path.resolve(siteRoot, opt('origem', '../apoio_digital/docs'));
-const invPath = path.resolve(siteRoot, opt('inventario', '../planejamento/INVENTARIO_SITE_PARA_CLAUDE_CODE.json'));
-const capitulos = opt('capitulos', 'cap04').split(',');
+const invPath = path.resolve(siteRoot, opt('inventario', '../planejamento/INVENTARIO_SITE_ATUAL.json'));
+const capitulos = opt('capitulos', 'cap01,cap02,cap03,cap04,cap05,cap06,cap07,cap08,cap09,cap10').split(',');
 const destino = path.join(siteRoot, 'content');
 
 const inv = readJson(invPath);

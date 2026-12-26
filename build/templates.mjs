@@ -71,6 +71,8 @@ export function crumbs(from, itens) {
 const EXT = {
   dxf: { nome: 'DXF', fin: 'Arquivo editável: abra no LibreCAD depois de baixar' },
   pdf: { nome: 'PDF', fin: 'Documento de consulta' },
+  json: { nome: 'JSON', fin: 'Arquivo de texto: abra em qualquer editor de texto' },
+  md: { nome: 'Texto', fin: 'Arquivo de texto: abra em qualquer editor de texto' },
 };
 
 export function cartaoArquivo(f, from) {
@@ -79,7 +81,7 @@ export function cartaoArquivo(f, from) {
   const acoes = f.ext === 'pdf'
     ? `<a class="btn btn-sec" href="${href}" target="_blank" rel="noopener">Abrir PDF<span class="sr-only">: ${esc(f.nome)} (nova aba)</span></a>
        <a class="btn" href="${href}" download>Baixar PDF<span class="sr-only">: ${esc(f.nome)}</span></a>`
-    : `<a class="btn" href="${href}" download>Baixar DXF<span class="sr-only">: ${esc(f.nome)}</span></a>`;
+    : `<a class="btn" href="${href}" download>Baixar ${ext.nome === 'Texto' ? 'texto' : ext.nome}<span class="sr-only">: ${esc(f.nome)}</span></a>`;
   const usado = f.usadoEm?.length ? ` · Usado em: ${esc(f.usadoEm.join(', '))}` : '';
   return `<li class="arq">
   <span class="arq-ext" aria-hidden="true">.${esc(f.ext)}</span>

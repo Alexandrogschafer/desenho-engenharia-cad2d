@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="600" viewBox="0 0 810 600">
+<rect width="100%" height="100%" fill="white"/>
+<text x="85" y="32" font-family="Arial" font-size="20">P02 — Placa variante</text>
+<text x="85" y="55" font-family="Arial" font-size="13">Esquema didático • unidade mm • sem escala física garantida</text>
+<rect x="85" y="95" width="640" height="400" fill="#f1f5f9" stroke="#172b4d" stroke-width="2.5"/>
+<circle cx="165" cy="415" r="24" fill="white" stroke="#172b4d" stroke-width="2"/>
+<path d="M 160 415 h 10 M 165 410 v 10" stroke="#53657b" fill="none"/>
+<circle cx="645" cy="415" r="24" fill="white" stroke="#172b4d" stroke-width="2"/>
+<path d="M 640 415 h 10 M 645 410 v 10" stroke="#53657b" fill="none"/>
+<circle cx="645" cy="175" r="24" fill="white" stroke="#172b4d" stroke-width="2"/>
+<path d="M 640 175 h 10 M 645 170 v 10" stroke="#53657b" fill="none"/>
+<circle cx="165" cy="175" r="24" fill="white" stroke="#172b4d" stroke-width="2"/>
+<path d="M 160 175 h 10 M 165 170 v 10" stroke="#53657b" fill="none"/>
+<circle cx="405" cy="295" r="60" fill="white" stroke="#172b4d" stroke-width="2"/>
+<path d="M 400 295 h 10 M 405 290 v 10" stroke="#53657b" fill="none"/>
+<text x="405.0" y="525" text-anchor="middle" font-family="Arial" font-size="15">largura 160 mm</text>
+<text x="22" y="295.0" font-family="Arial" font-size="13" transform="rotate(-90 22 295.0)">altura 100 mm</text>
+<text x="85" y="565" font-family="Arial" font-size="13">4 furos de diâmetro 12 mm; abertura central de diâmetro 30 mm.</text>
+<text x="85" y="586" font-family="Arial" font-size="12">Ponto inicial livre. Afastamentos medidos a partir das bordas da placa.</text>
+</svg>

@@ -25,7 +25,7 @@ if (falhas.length) { console.error(falhas.join('\n')); process.exit(1); }
 const capBySlug = Object.fromEntries(cfg.capitulos.map((c) => [c.slug, c]));
 const stats = manifesto.estatisticasPorCapitulo;
 const arquivos = manifesto.arquivos
-  .filter((f) => /\.(dxf|pdf)$/.test(f.path))
+  .filter((f) => /\.(dxf|pdf)$/.test(f.path) || (/^arquivos\//.test(f.path) && /\.(json|md)$/.test(f.path)))
   .map((f) => {
     const meta = cfg.arquivos[f.path];
     if (!meta) falha(`Sem descrição em site.config.json para ${f.path}`);
@@ -44,9 +44,9 @@ for (const slug of cfg.disponiveis) {
   const procs = pc.procedimentos.map((p) => ({ ...p, out: `${slug}/${p.slug}.html`, titulo: primeiroTitulo(readText(p.fonte)) }));
   const ficha = { ...pc.ficha, out: `${slug}/${pc.ficha.slug}.html`, titulo: primeiroTitulo(readText(pc.ficha.fonte)) };
   const arq = { ...pc.arquivosPagina, out: `${slug}/${pc.arquivosPagina.slug}.html`, titulo: 'Arquivos do capítulo ' + capBySlug[slug].n };
-  const comp = pc.complementar ? { ...pc.complementar, out: `${slug}/${pc.complementar.slug}.html`, titulo: primeiroTitulo(readText(pc.complementar.fonte)) } : null;
-  for (const p of [...procs, ficha, arq, ...(comp ? [comp] : [])]) fonteParaSaida.set(p.fonte, p.out);
-  paginasCap[slug] = { ...pc, procs, ficha, arq, comp, home: `${slug}/index.html` };
+  const comps = (pc.complementares || (pc.complementar ? [pc.complementar] : [])).map((c) => { const titulo = primeiroTitulo(readText(c.fonte)); return { ...c, out: `${slug}/${c.slug}.html`, titulo, rotulo: c.rotulo || titulo }; });
+  for (const p of [...procs, ficha, arq, ...comps]) fonteParaSaida.set(p.fonte, p.out);
+  paginasCap[slug] = { ...pc, procs, ficha, arq, comps, home: `${slug}/index.html` };
 }
 
 // ---------- 3. Markdown -> HTML ----------
@@ -63,8 +63,10 @@ const semTags = (h) => h.replace(/<[^>]+>/g, '').replaceAll('&amp;', '&').replac
 
 function resolverLocal(href) {
   const [alvo, hash] = href.split('#');
-  const abs = path.posix.normalize(path.posix.join(path.posix.dirname(ctx.fonte), alvo));
-  if (abs.endsWith('.md')) {
+  let abs = path.posix.normalize(path.posix.join(path.posix.dirname(ctx.fonte), alvo));
+  // Algumas páginas do apoio apontam para a prévia .html de outra página; no site vale a página .md correspondente.
+  if (abs.endsWith('.html') && fonteParaSaida.has(abs.replace(/\.html$/, '.md'))) abs = abs.replace(/\.html$/, '.md');
+  if (abs.endsWith('.md') && !abs.startsWith('arquivos/')) {
     const out = fonteParaSaida.get(abs);
     if (!out) { falha(`${ctx.fonte}: link para página que não está no site: ${href}`); return '#'; }
     return relUrl(ctx.out, out, hash);
@@ -89,6 +91,8 @@ const md = new Marked({
       const t = title ? ` title="${esc(title)}"` : '';
       if (/^(https?:|mailto:)/.test(href)) return `<a href="${esc(href)}"${t} rel="noopener" class="externo">${inner}</a>`;
       if (href.startsWith('#')) return `<a href="${esc(href)}"${t}>${inner}</a>`;
+      const absL = path.posix.normalize(path.posix.join(path.posix.dirname(ctx.fonte), href.split('#')[0]));
+      if ((cfg.linksSemDestino || []).includes(absL)) return `<span class="sem-link">${inner}</span>`;
       return `<a href="${esc(resolverLocal(href))}"${t}>${inner}</a>`;
     },
     image({ href, text }) {
@@ -167,7 +171,7 @@ function capNav(from, atual, modo, curOut) {
     let sub = '';
     if (curr) {
       const li = (o, t, cod) => `<li><a href="${relUrl(from, o)}"${aria(o)}>${cod ? `<span class="sub-cod">${esc(cod)}</span> ` : ''}${esc(t)}</a></li>`;
-      sub = `<ul class="cap-sub">${pc.procs.map((p) => li(p.out, subTitulo(p.titulo), p.codigo)).join('')}${li(pc.ficha.out, 'Ficha P' + c.slug.slice(3))}${pc.comp ? li(pc.comp.out, 'Atividades complementares') : ''}${li(pc.arq.out, 'Arquivos')}</ul>`;
+      sub = `<ul class="cap-sub">${pc.procs.map((p) => li(p.out, subTitulo(p.titulo), p.codigo)).join('')}${li(pc.ficha.out, 'Ficha P' + c.slug.slice(3))}${pc.comps.map((c) => li(c.out, c.rotulo)).join('')}${li(pc.arq.out, 'Arquivos')}</ul>`;
     }
     return `<li class="${curr ? 'cap-atual' : ''}"><a class="cap-item" href="${relUrl(from, pc.home)}"${aria(pc.home)}>${rot}</a>${sub}</li>`;
   }).join('');
@@ -188,7 +192,7 @@ function registrar(p) { paginas.push(p); }
 const AVISO = `<aside class="aviso" aria-label="Estado do material"><p><strong>Material em desenvolvimento.</strong> Este procedimento foi preparado para o LibreCAD ${esc(cfg.site.librecad)} em português e ainda aguarda teste operacional integral. As figuras explicativas não substituem capturas reais das operações.</p></aside>`;
 
 function arqPorCaminho(p) { return arquivos.find((a) => a.path === p); }
-const miniDownload = (a, from) => `<a class="arq-mini" href="${relUrl(from, a.path)}" download><span class="arq-ext" aria-hidden="true">.${a.ext}</span><span><strong>Baixar ${a.ext.toUpperCase()}: <code>${esc(a.nome)}</code></strong><small>${a.ext.toUpperCase()} editável no LibreCAD · ${formatSize(a.bytes)}</small></span></a>`;
+const miniDownload = (a, from) => `<a class="arq-mini" href="${relUrl(from, a.path)}" download><span class="arq-ext" aria-hidden="true">.${a.ext}</span><span><strong>Baixar ${a.ext.toUpperCase()}: <code>${esc(a.nome)}</code></strong><small>${a.ext === "dxf" ? "DXF editável no LibreCAD" : a.ext.toUpperCase()} · ${formatSize(a.bytes)}</small></span></a>`;
 
 for (const [slug, pc] of Object.entries(paginasCap)) {
   const cap = capBySlug[slug];
@@ -238,7 +242,7 @@ ${crumbs(f.out, [{ t: 'Início', to: 'index.html' }, { t: `Capítulo ${cap.n}`, 
 <p class="lede">${esc(f.resumo)}</p>
 <p class="acoes-ficha"><button class="btn" type="button" data-imprimir>Imprimir esta ficha</button></p>
 <div class="prosa">${r.html}</div>
-<nav class="pn" aria-label="Sequência de procedimentos"><a class="pn-ant" rel="prev" href="${relUrl(f.out, ant.out)}"><small>Anterior</small><span>${esc(ant.codigo)} — ${esc(subTitulo(ant.titulo))}</span></a><a class="pn-prox" href="${relUrl(f.out, pc.home)}"><small>Voltar</small><span>Visão geral do capítulo ${cap.n}</span></a></nav>
+<nav class="pn" aria-label="Sequência de procedimentos">${ant ? `<a class="pn-ant" rel="prev" href="${relUrl(f.out, ant.out)}"><small>Anterior</small><span>${esc(ant.codigo)} — ${esc(subTitulo(ant.titulo))}</span></a>` : '<span></span>'}<a class="pn-prox" href="${relUrl(f.out, pc.home)}"><small>Voltar</small><span>Visão geral do capítulo ${cap.n}</span></a></nav>
 </article>`;
     registrar({ out: f.out, titulo: f.titulo, descricao: f.resumo, capAtual: slug, kind: 'Ficha', codigo: f.codigo, cap: rotuloCap, main: corpo, toc: r.toc, indexar: `<div class="prosa">${r.html}</div>` });
     pc.entregaHtml = (() => {
@@ -246,16 +250,14 @@ ${crumbs(f.out, [{ t: 'Início', to: 'index.html' }, { t: `Capítulo ${cap.n}`, 
       const m = r.html.match(/<h2 id="entrega[^"]*">[\s\S]*?<\/h2>\s*(<ul[\s\S]*?<\/ul>)/);
       return m ? m[1].replace(/<label><input[^>]*> ([\s\S]*?)<\/label>/g, '$1') : '';
     })();
-    if (!pc.entregaHtml) falha('Lista "Entrega" não encontrada na ficha');
   }
 
-  // 5b2. Atividades complementares (opcional por capítulo)
-  if (pc.comp) {
-    const c = pc.comp;
+  // 5b2. Páginas complementares (opcionais por capítulo)
+  for (const c of pc.comps) {
     const r = renderMd(c.fonte, c.out);
     const ant = pc.ficha;
     const corpo = `<article class="pagina">
-${crumbs(c.out, [{ t: 'Início', to: 'index.html' }, { t: `Capítulo ${cap.n}`, to: pc.home }, { t: 'Atividades complementares' }])}
+${crumbs(c.out, [{ t: 'Início', to: 'index.html' }, { t: `Capítulo ${cap.n}`, to: pc.home }, { t: c.rotulo }])}
 <header class="cab"><p class="kicker">${esc(rotuloCap)}</p><h1>${esc(c.titulo)}</h1></header>
 <p class="lede">${esc(c.resumo)}</p>
 <div class="prosa">${r.html}</div>
@@ -271,7 +273,7 @@ ${crumbs(c.out, [{ t: 'Início', to: 'index.html' }, { t: `Capítulo ${cap.n}`, 
     const intro = r.html.split(/<h2/)[0]; // só o parágrafo de abertura; as listas são geradas abaixo
     const doCap = arquivos.filter((x) => x.cap === slug);
     const entradas = doCap.filter((x) => x.role === 'entrada');
-    const refs = doCap.filter((x) => x.role === 'referencia_para_comparacao' && x.ext === 'dxf');
+    const refs = doCap.filter((x) => x.role === 'referencia_para_comparacao' && (x.ext === 'dxf' || x.ext === 'json'));
     const pdfs = doCap.filter((x) => x.ext === 'pdf');
     // Conferência de paridade com a lista original (arquivos.md).
     const listadosNoMd = [...readText(a.fonte).matchAll(/\]\(\.\.\/(arquivos\/[^)]+)\)/g)].map((m) => m[1]).sort();
@@ -279,10 +281,10 @@ ${crumbs(c.out, [{ t: 'Início', to: 'index.html' }, { t: `Capítulo ${cap.n}`, 
     if (JSON.stringify(listadosNoMd) !== JSON.stringify(nossos)) falha(`${a.fonte}: lista de arquivos difere dos arquivos importados`);
     const ul = (l) => `<ul class="arq-lista">${l.map((x) => cartaoArquivo(x, a.out)).join('')}</ul>`;
     const sec = [];
-    sec.push(`<h2 id="apoios">Procedimentos e ficha</h2><ul class="lista-links">${pc.procs.map((p) => `<li><a href="${relUrl(a.out, p.out)}"><span class="cod">${esc(p.codigo)}</span> ${esc(subTitulo(p.titulo))}</a></li>`).join('')}<li><a href="${relUrl(a.out, pc.ficha.out)}">${esc(pc.ficha.titulo)}</a></li>${pc.comp ? `<li><a href="${relUrl(a.out, pc.comp.out)}">${esc(pc.comp.titulo)}</a></li>` : ''}</ul>`);
-    sec.push(`<h2 id="para-comecar">Para começar</h2><p>Arquivos de entrada dos exercícios. Baixe, abra no LibreCAD e trabalhe em cópias.</p>${ul(entradas)}`);
+    sec.push(`<h2 id="apoios">${pc.procs.length ? 'Procedimentos e ficha' : 'Materiais do capítulo'}</h2><ul class="lista-links">${pc.procs.map((p) => `<li><a href="${relUrl(a.out, p.out)}"><span class="cod">${esc(p.codigo)}</span> ${esc(subTitulo(p.titulo))}</a></li>`).join('')}<li><a href="${relUrl(a.out, pc.ficha.out)}">${esc(pc.ficha.titulo)}</a></li>${pc.comps.map((c) => `<li><a href="${relUrl(a.out, c.out)}">${esc(c.titulo)}</a></li>`).join('')}</ul>`);
+    if (entradas.length) sec.push(`<h2 id="para-comecar">Para começar</h2><p>Arquivos de entrada dos exercícios. Baixe, abra no LibreCAD e trabalhe em cópias.</p>${ul(entradas)}`);
     if (pdfs.length) sec.push(`<h2 id="pdfs">PDFs de consulta</h2>${ul(pdfs)}`);
-    sec.push(`<h2 id="referencias">Referências para comparação</h2>
+    if (refs.length) sec.push(`<h2 id="referencias">Referências para comparação</h2>
 <p>Arquivos já resolvidos, para conferir o resultado <strong>depois</strong> de tentar. O acesso não é bloqueado; a ordem é uma escolha de estudo.</p>
 <details class="solucoes"><summary>Mostrar as ${refs.length} referências para comparação</summary>${ul(refs)}</details>`);
     const corpo = `<article class="pagina">
@@ -290,8 +292,8 @@ ${crumbs(a.out, [{ t: 'Início', to: 'index.html' }, { t: `Capítulo ${cap.n}`, 
 <header class="cab"><p class="kicker">${esc(rotuloCap)}</p><h1>Arquivos do capítulo ${cap.n}</h1></header>
 <div class="prosa">${intro}${sec.join('\n')}</div>
 </article>`;
-    const idxHtml = `<div class="prosa">${intro}${sec.filter((s) => !s.includes('id="referencias"')).join('\n')}</div>`;
-    registrar({ out: a.out, titulo: a.titulo, descricao: `Arquivos do capítulo ${cap.n}: entradas e referências para comparação.`, capAtual: slug, kind: 'Arquivos', cap: rotuloCap, main: corpo, toc: [{ depth: 2, id: 'apoios', texto: 'Procedimentos e ficha' }, { depth: 2, id: 'para-comecar', texto: 'Para começar' }, ...(pdfs.length ? [{ depth: 2, id: 'pdfs', texto: 'PDFs de consulta' }] : []), { depth: 2, id: 'referencias', texto: 'Referências para comparação' }], indexar: idxHtml });
+    const idxHtml = `<div class="prosa">${intro}${sec.filter((x) => !x.includes('id="referencias"')).join('\n')}</div>`;
+    registrar({ out: a.out, titulo: a.titulo, descricao: `Arquivos do capítulo ${cap.n}: entradas e referências para comparação.`, capAtual: slug, kind: 'Arquivos', cap: rotuloCap, main: corpo, toc: [{ depth: 2, id: 'apoios', texto: pc.procs.length ? 'Procedimentos e ficha' : 'Materiais do capítulo' }, ...(entradas.length ? [{ depth: 2, id: 'para-comecar', texto: 'Para começar' }] : []), ...(pdfs.length ? [{ depth: 2, id: 'pdfs', texto: 'PDFs de consulta' }] : []), ...(refs.length ? [{ depth: 2, id: 'referencias', texto: 'Referências para comparação' }] : [])], indexar: idxHtml });
     pc.entradas = entradas; pc.refs = refs;
   }
 
@@ -299,6 +301,14 @@ ${crumbs(a.out, [{ t: 'Início', to: 'index.html' }, { t: `Capítulo ${cap.n}`, 
   {
     const h = pc.home;
     const cards = pc.procs.map((p) => `<li class="proc-card"><a href="${relUrl(h, p.out)}"><span class="cod">${esc(p.codigo)}</span><span class="proc-t">${esc(subTitulo(p.titulo))}</span><span class="proc-d">${esc(p.resumo)}</span></a></li>`).join('');
+    const inicio = pc.procs[0] || pc.ficha;
+    const rotInicio = pc.procs[0] ? `${esc(pc.procs[0].codigo)} — ${esc(subTitulo(pc.procs[0].titulo))}` : esc(pc.ficha.titulo);
+    const tocCap = [{ depth: 2, id: 'objetivo', texto: 'Objetivo' }, { depth: 2, id: 'antes', texto: 'Antes de começar' }];
+    if (pc.procs.length) tocCap.push({ depth: 2, id: 'procedimentos', texto: 'Procedimentos' });
+    tocCap.push({ depth: 2, id: 'ficha', texto: 'Ficha' });
+    if (pc.comps.length) tocCap.push({ depth: 2, id: 'complementares', texto: 'Materiais complementares' });
+    if (pc.entregaHtml) tocCap.push({ depth: 2, id: 'entrega', texto: 'Entrega e conferência' });
+    if (pc.refs.length) tocCap.push({ depth: 2, id: 'solucoes', texto: 'Referências de solução' });
     const corpo = `<article class="pagina">
 ${crumbs(h, [{ t: 'Início', to: 'index.html' }, { t: `Capítulo ${cap.n}` }])}
 <header class="cab"><p class="kicker">Capítulo ${cap.n}</p><h1>${esc(cap.titulo)}</h1></header>
@@ -308,25 +318,25 @@ ${crumbs(h, [{ t: 'Início', to: 'index.html' }, { t: `Capítulo ${cap.n}` }])}
 <p>${esc(pc.noLivro)}</p>
 <h2 id="antes">Antes de começar</h2>
 <p><strong>Conhecimentos prévios:</strong> ${esc(pc.previos)}</p>
-<p><strong>Arquivos iniciais:</strong></p>
+${pc.entradas.length ? `<p><strong>Arquivos iniciais:</strong></p>
 <ul class="arq-lista">${pc.entradas.map((x) => cartaoArquivo(x, h)).join('')}</ul>
-<p>Baixe e trabalhe sempre em cópias. Veja <a href="${relUrl(h, pc.arq.out)}">todos os arquivos do capítulo</a>.</p>
-<h2 id="procedimentos">Procedimentos</h2>
+<p>Baixe e trabalhe sempre em cópias. Veja <a href="${relUrl(h, pc.arq.out)}">todos os arquivos do capítulo</a>.</p>` : `<p>Este capítulo não usa arquivos de desenho. Veja os <a href="${relUrl(h, pc.arq.out)}">materiais do capítulo</a>.</p>`}
+${pc.procs.length ? `<h2 id="procedimentos">Procedimentos</h2>
 <p>Siga na ordem: cada procedimento continua o arquivo do anterior.</p>
-<ol class="proc-lista">${cards}</ol>
+<ol class="proc-lista">${cards}</ol>` : ''}
 <h2 id="ficha">Ficha</h2>
 <p><a href="${relUrl(h, pc.ficha.out)}">${esc(pc.ficha.titulo)}</a> — ${esc(pc.ficha.resumo)}</p>
-${pc.comp ? `<h2 id="complementares">Atividades complementares</h2>
-<p><a href="${relUrl(h, pc.comp.out)}">${esc(pc.comp.titulo)}</a> — ${esc(pc.comp.resumo)}</p>
-` : ''}<h2 id="entrega">Entrega e conferência</h2>
+${pc.comps.length ? `<h2 id="complementares">Materiais complementares</h2>
+<ul class="lista-links">${pc.comps.map((c) => `<li><a href="${relUrl(h, c.out)}">${esc(c.titulo)}</a> — ${esc(c.resumo)}</li>`).join('')}</ul>` : ''}
+${pc.entregaHtml ? `<h2 id="entrega">Entrega e conferência</h2>
 <p>Ao final, confira cada item. A lista é a mesma da ficha:</p>
-${pc.entregaHtml}
-<h2 id="solucoes">Referências de solução</h2>
-<p>Há ${pc.refs.length} arquivos de referência para comparação, em uma seção identificada e recolhível. Consulte-os depois de tentar. <a href="${relUrl(h, pc.arq.out, 'referencias')}">Ir para as referências</a>.</p>
+${pc.entregaHtml}` : ''}
+${pc.refs.length ? `<h2 id="solucoes">Referências de solução</h2>
+<p>Há ${pc.refs.length} arquivos de referência para comparação, em uma seção identificada e recolhível. Consulte-os depois de tentar. <a href="${relUrl(h, pc.arq.out, 'referencias')}">Ir para as referências</a>.</p>` : ''}
 </div>
-<nav class="pn" aria-label="Seguir"><span></span><a class="pn-prox" href="${relUrl(h, pc.procs[0].out)}"><small>Começar</small><span>${esc(pc.procs[0].codigo)} — ${esc(subTitulo(pc.procs[0].titulo))}</span></a></nav>
+<nav class="pn" aria-label="Seguir"><span></span><a class="pn-prox" href="${relUrl(h, inicio.out)}"><small>Começar</small><span>${rotInicio}</span></a></nav>
 </article>`;
-    registrar({ out: h, titulo: `Capítulo ${cap.n} — ${cap.titulo}`, descricao: cap.resumo, capAtual: slug, kind: 'Capítulo', cap: rotuloCap, main: corpo, toc: [{ depth: 2, id: 'objetivo', texto: 'Objetivo' }, { depth: 2, id: 'antes', texto: 'Antes de começar' }, { depth: 2, id: 'procedimentos', texto: 'Procedimentos' }, { depth: 2, id: 'ficha', texto: 'Ficha' }, ...(pc.comp ? [{ depth: 2, id: 'complementares', texto: 'Atividades complementares' }] : []), { depth: 2, id: 'entrega', texto: 'Entrega e conferência' }, { depth: 2, id: 'solucoes', texto: 'Referências de solução' }], indexar: corpo.match(/<div class="prosa">[\s\S]*<\/div>\s*<nav class="pn"/)[0].replace(/<ul class="arq-lista">[\s\S]*?<\/ul>/, '') });
+    registrar({ out: h, titulo: `Capítulo ${cap.n} — ${cap.titulo}`, descricao: cap.resumo, capAtual: slug, kind: 'Capítulo', cap: rotuloCap, main: corpo, toc: tocCap, indexar: corpo.match(/<div class="prosa">[\s\S]*<\/div>\s*<nav class="pn"/)[0].replace(/<ul class="arq-lista">[\s\S]*?<\/ul>/, '') });
   }
 }
 
@@ -358,7 +368,7 @@ ${crumbs('busca.html', [{ t: 'Início', to: 'index.html' }, { t: 'Busca' }])}
   <label for="q-pagina">Termo ou código</label>
   <div class="busca-linha"><input id="q-pagina" name="q" type="search" autocomplete="off" placeholder="Por exemplo: P04.1, camadas, Por camada" enterkeyhint="search"><button class="btn" type="submit">Buscar</button></div>
 </form>
-<p class="escopo" id="escopo">A busca cobre o conteúdo já disponível neste protótipo: Comece aqui e o capítulo 4 (procedimentos, ficha e arquivos). Os demais capítulos serão incluídos na expansão.</p>
+<p class="escopo" id="escopo">A busca cobre a página Comece aqui e os capítulos disponíveis neste site (procedimentos, fichas, materiais complementares e arquivos).</p>
 <div id="resultados" aria-live="polite" role="region" aria-label="Resultados da busca"></div>
 <noscript><p class="aviso-js">A busca precisa de JavaScript. Sem ele, use o menu Capítulos para navegar.</p></noscript>
 </article>` });
@@ -376,7 +386,7 @@ ${crumbs('busca.html', [{ t: 'Início', to: 'index.html' }, { t: 'Busca' }])}
     const disp = !!paginasCap[c.slug];
     const t = `<span class="cl-n" aria-hidden="true">${c.extra ? '+' : c.n}</span>`;
     const titulo = disp ? `<a href="${relUrl(out, paginasCap[c.slug].home)}"><span class="sr-only">${c.extra ? 'Material complementar' : 'Capítulo ' + c.n}: </span>${esc(c.titulo)}</a>` : `<span class="sr-only">${c.extra ? 'Material complementar' : 'Capítulo ' + c.n}: </span>${esc(c.titulo)}`;
-    return `<li class="cl${disp ? ' cl-disp' : ''}">${t}<div class="cl-corpo"><h3>${titulo}</h3><p>${esc(c.resumo)}</p><p class="cl-meta"><span class="disp ${disp ? 'disp-sim' : 'disp-nao'}">${disp ? 'Disponível neste protótipo' : 'Em preparação neste site'}</span>${tags.length ? `<span class="cl-tags">${disp ? '' : 'Previsto: '}${tags.join(' · ')}</span>` : ''}</p></div></li>`;
+    return `<li class="cl${disp ? ' cl-disp' : ''}">${t}<div class="cl-corpo"><h3>${titulo}</h3><p>${esc(c.resumo)}</p><p class="cl-meta"><span class="disp ${disp ? 'disp-sim' : 'disp-nao'}">${disp ? 'Disponível' : 'Em preparação neste site'}</span>${tags.length ? `<span class="cl-tags">${disp ? '' : 'Previsto: '}${tags.join(' · ')}</span>` : ''}</p></div></li>`;
   };
   const corpo = `<section class="hero">
   <div class="hero-t">
@@ -389,7 +399,7 @@ ${crumbs('busca.html', [{ t: 'Início', to: 'index.html' }, { t: 'Busca' }])}
 </section>
 <section class="caps" id="capitulos" aria-labelledby="caps-t">
   <h2 id="caps-t">Capítulos</h2>
-  <p class="caps-nota">Este protótipo traz o capítulo 4 completo. Os demais aparecem aqui para mostrar o percurso do livro e serão ligados quando suas páginas estiverem prontas.</p>
+  <p class="caps-nota">Os capítulos seguem a ordem do livro. Cada um reúne procedimentos, ficha, materiais complementares e arquivos para baixar.</p>
   <ol class="caps-lista">${cfg.capitulos.map(abrir).join('\n')}</ol>
 </section>
 <p class="nota-versao">Versão do material: ${esc(cfg.site.versao)} (${esc(cfg.site.dataVersao)}). Material em desenvolvimento. <a href="${relUrl(out, 'versoes.html')}">Versão e correções</a>.</p>`;
@@ -421,11 +431,12 @@ for (const p of paginas.filter((x) => !x.semIndice)) {
   const partes = html.split(/(?=<h[23] id=")/);
   partes.forEach((trecho, i) => {
     const m = trecho.match(/^<h([23]) id="([^"]+)">([\s\S]*?)<\/h\1>/);
-    const texto = paraTexto(trecho);
+    // Nomes de arquivos de solução não entram na busca: quem procura não deve cair direto na resposta.
+    const texto = paraTexto(trecho).replace(/[\w-]*_referencia\.dxf/g, 'o arquivo de referência');
     if (!texto) return;
     registros.push({ u: p.out, a: m ? m[2] : '', t: p.titulo, s: m ? paraTexto(m[3]) : '', k: p.kind, c: p.cap || '', cod: p.codigo || '', x: i === 0 && p.resumoIndex ? `${texto} ${p.resumoIndex}` : texto });
   });
 }
-gravar('js/search-index.js', `window.CAD_INDEX=${JSON.stringify({ escopo: 'Comece aqui e capítulo 4', registros })};\n`);
+gravar('js/search-index.js', `window.CAD_INDEX=${JSON.stringify({ escopo: 'Comece aqui e capítulos disponíveis', registros })};\n`);
 
 console.log(`Site gerado em ${path.relative(process.cwd(), OUT) || OUT}: ${paginas.length} páginas, ${registros.length} trechos indexados, ${arquivos.length} arquivos baixáveis.`);

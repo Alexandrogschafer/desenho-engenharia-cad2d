@@ -2,7 +2,7 @@
 
 ## Versão atual
 
-**Protótipo 0.1, de 22/10/2026.** Inclui a página inicial, a página Comece aqui e o capítulo 4 completo, com três procedimentos, ficha e arquivos. Os demais capítulos serão acrescentados depois da avaliação deste padrão.
+**Versão 0.2, de 26/12/2026.** Inclui a página inicial, a página Comece aqui e os dez capítulos do livro, com procedimentos, fichas, materiais complementares e arquivos. O capítulo 4 foi atualizado para a versão do livro, com cinco procedimentos (P04.1 a P04.5).
 
 ## Correções registradas
 

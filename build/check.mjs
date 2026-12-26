@@ -16,9 +16,9 @@ const bytes = (f) => fs.readFileSync(path.join(DIST, f));
 const texto = (f) => bytes(f).toString('utf8');
 
 // 1. Lista de arquivos permitidos na saída
-const PERMITIDAS = new Set(['.html', '.css', '.js', '.svg', '.png', '.dxf', '.pdf']);
+const PERMITIDAS = new Set(['.html', '.css', '.js', '.svg', '.png', '.dxf', '.pdf', '.json', '.md']);
 for (const f of arquivos) if (!PERMITIDAS.has(path.extname(f)) && f !== '.nojekyll') erros.push(`Extensão inesperada na saída: ${f}`);
-const esperadosDoManifesto = new Set(manifesto.arquivos.filter((a) => /\.(dxf|pdf|png)$/.test(a.path)).map((a) => a.path));
+const esperadosDoManifesto = new Set(manifesto.arquivos.filter((a) => /\.(dxf|pdf|png|svg|json|md)$/.test(a.path)).map((a) => a.path));
 for (const f of arquivos.filter((x) => /^(arquivos|assets)\//.test(x))) ok(esperadosDoManifesto.has(f), `Arquivo fora do manifesto: ${f}`);
 
 // 2. Integridade dos downloads (manifesto e, se disponível, origem editorial)
@@ -34,7 +34,7 @@ for (const a of manifesto.arquivos.filter((x) => /\.(dxf|pdf)$/.test(x.path))) {
 }
 
 // 3. Material privado
-const PROIBIDOS = [/[A-Z]:[\\/]Users/i, /\/Users\//, /\/sessions\//, /codex/i, /alsch/i, /fichamentos/i, /arquivo_historico/i, /INVENTARIO/i, /planejamento/i, /ORIENTACOES/i, /\bfontes\//i, /\bprompt\b/i, /node_modules/];
+const PROIBIDOS = [/[A-Z]:[\\/]Users/i, /\/Users\//, /\/sessions\//, /codex/i, /alsch/i, /fichamentos/i, /arquivo_historico/i, /INVENTARIO/i, /planejamento\//i, /ORIENTACOES/i, /\bfontes\//i, /\bprompt\b/i, /node_modules/];
 for (const f of arquivos.filter((x) => /\.(html|css|js|svg)$/.test(x))) {
   const t = texto(f);
   for (const re of PROIBIDOS) if (re.test(t)) erros.push(`Termo proibido ${re} em ${f}`);
@@ -108,6 +108,12 @@ const casos = [
   ['atividades complementares', (r) => r.some((x) => x.u === 'cap04/atividades-complementares.html')],
   ['ficha', (r) => r.some((x) => x.u === 'cap04/ficha-p04.html')],
   ['P04_base.dxf', (r) => r.length > 0],
+  ['P02.3', (r) => r[0]?.u === 'cap02/p02-03.html'],
+  ['P06.2', (r) => r[0]?.u === 'cap06/p06-02.html'],
+  ['P09.4', (r) => r[0]?.u === 'cap09/p09-04.html'],
+  ['P10.3', (r) => r[0]?.u === 'cap10/p10-03.html'],
+  ['hachura', (r) => r.some((x) => x.u.startsWith('cap06/'))],
+  ['bloco', (r) => r.some((x) => x.u.startsWith('cap08/'))],
   ['xyzzy', (r) => r.length === 0],
 ];
 for (const [q, teste] of casos) ok(teste(B.buscar(prep, q)), `Busca "${q}" não retornou o esperado`);

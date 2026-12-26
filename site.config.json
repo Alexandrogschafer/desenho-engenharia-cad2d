@@ -4,8 +4,8 @@
     "chamada": "Procedimentos, exercícios e arquivos para acompanhar o estudo de desenho de engenharia com LibreCAD.",
     "autor": "Alexandro Schafer",
     "afiliacao": "Unipampa",
-    "versao": "Protótipo 0.1",
-    "dataVersao": "22/10/2026",
+    "versao": "Versão 0.2",
+    "dataVersao": "26/12/2026",
     "librecad": "v2.2.1.5"
   },
   "capitulos": [
@@ -78,7 +78,16 @@
     }
   ],
   "disponiveis": [
-    "cap04"
+    "cap01",
+    "cap02",
+    "cap03",
+    "cap04",
+    "cap05",
+    "cap06",
+    "cap07",
+    "cap08",
+    "cap09",
+    "cap10"
   ],
   "figuras": {
     "assets/cap04/P04_barra_de_propriedades.png": {
@@ -90,6 +99,80 @@
     },
     "assets/cap04/P04_copias_e_revisao.png": {
       "alt": "Três esquemas da placa de 120 por 80 milímetros: o arquivo-base com um furo e duas diagonais tracejadas de referência; a distribuição inicial dos quatro furos, com 90 mm entre colunas; e a revisão 01, com afastamentos laterais de 20 mm e 80 mm entre colunas.",
+      "legenda": "proxima"
+    },
+    "assets/cap01/P01_A_registro_visual.png": {
+      "alt": "Ilustração em perspectiva da placa PL-01, com quatro aberturas, sem dimensões nem escala.",
+      "legenda": "proxima"
+    },
+    "assets/cap01/P01_B_dados_geometricos.png": {
+      "alt": "Desenho plano da face da placa PL-01, com contorno de 120 por 80 milímetros, quatro furos e uma tabela com a posição dos centros a partir do canto inferior esquerdo.",
+      "legenda": "proxima"
+    },
+    "assets/cap01/P01_C_arranjo.png": {
+      "alt": "Planta da bancada indicando a ocupação da placa PL-01 e a distância de seu canto inferior esquerdo às bordas esquerda e inferior da bancada.",
+      "legenda": "proxima"
+    },
+    "assets/cap01/P01_D_alteracao.png": {
+      "alt": "Registro da alteração das duas colunas de furos da placa, com os dados da revisão 01 e os dados preservados do documento B.",
+      "legenda": "proxima"
+    },
+    "assets/cap02/P02_interface_portugues_v2_2_1_5_numerada.svg": {
+      "alt": "Captura da janela do LibreCAD em português com sete regiões numeradas: menus e barras de ferramentas, ferramentas de desenho e edição, área de desenho, árvore de camadas, linha de comando, barras de captura e visualização e barra de status.",
+      "legenda": "proxima"
+    },
+    "assets/cap02/P02_barras_em_detalhe.svg": {
+      "alt": "Ampliação de barras do LibreCAD identificadas por letras: comandos de arquivo e edição, visualização, propriedades gráficas e capturas.",
+      "legenda": "proxima"
+    },
+    "assets/cap02/P02_referencia_furo_central.svg": {
+      "alt": "Placa retangular com um furo central; linhas auxiliares indicam o deslocamento de 60 milímetros na horizontal e 40 na vertical do canto inferior esquerdo até o centro."
+    },
+    "assets/cap02/P02_centro_e_borda.png": {
+      "alt": "Detalhe de um furo de raio 5 milímetros com o centro a 15 milímetros da borda, mostrando a faixa de 10 milímetros entre a borda do círculo e o contorno.",
+      "legenda": "proxima"
+    },
+    "assets/cap03/P03_ensaio_semicircunferencia.svg": {
+      "alt": "Segmento vertical PQ de 60 milímetros e, à sua direita, a semicircunferência de raio 30 milímetros com centro no ponto médio de PQ, ligando P a Q."
+    },
+    "assets/cap06/P06_ensaio_material_vazio.svg": {
+      "alt": "Retângulo de 100 por 40 milímetros com uma circunferência de raio 10 em seu interior, indicando a região entre os dois contornos que será hachurada."
+    },
+    "assets/cap06/P06_plano_setas_resultado.svg": {
+      "alt": "Duas vistas superiores com o mesmo plano de corte A-A: na primeira, as setas apontam para o fundo e o corte mostra o ressalto; na segunda, apontam para a frente e o ressalto não aparece. Ao lado de cada vista, o corte resultante."
+    },
+    "assets/cap07/P07_primeiras_cotas.svg": {
+      "alt": "Retângulo de 60 por 40 milímetros e uma circunferência, com três cotas: horizontal de 60, vertical de 40 e diâmetro de 20."
+    },
+    "assets/cap07/P07_painel_dimensao.svg": {
+      "alt": "Painel Dimensão do LibreCAD com os ícones numerados de acordo com a tabela de ferramentas."
+    },
+    "assets/cap07/P07_acesso_preferencias.svg": {
+      "alt": "Menu Opções do LibreCAD com o caminho Preferências do desenho atual, até a aba Cotas."
+    },
+    "assets/cap07/P07_preferencias_cotas_numerada.svg": {
+      "alt": "Aba Cotas da janela de preferências do desenho atual, com os campos numerados de 1 a 6 conforme a tabela: escala geral, fator de comprimento, altura do texto, tamanho da seta, linhas de extensão e unidades de formatação."
+    },
+    "assets/cap07/P07_para_revisar_cotado.png": {
+      "alt": "Placa cotada recebida para revisão, com cotas horizontais, verticais e de diâmetro a serem comparadas com a geometria.",
+      "legenda": "proxima"
+    },
+    "assets/cap08/P08_arranjo_para_revisar.svg": {
+      "alt": "Arranjo recebido para revisão, com a bancada, a faixa reservada e módulos em posições e fatores a serem conferidos.",
+      "legenda": "proxima"
+    },
+    "assets/cap09/P09_folha_dimensionada.png": {
+      "alt": "Folha A4 com o quadro e a legenda construídos, com as dimensões das margens e da legenda indicadas."
+    },
+    "assets/cap09/P09_legenda_dimensionada.svg": {
+      "alt": "Legenda da folha dimensionada, com as divisões das células e as medidas em milímetros."
+    },
+    "assets/cap09/P09_arranjo_A3_1_5.png": {
+      "alt": "Folha A3 com o arranjo da bancada e dos três módulos na escala 1:5, com a legenda e as notas.",
+      "legenda": "proxima"
+    },
+    "assets/cap09/P09_detalhe_5_1.png": {
+      "alt": "Faixa de 100 por 20 milímetros com um entalhe, em escala 1:1, e o detalhe B ampliado na escala 5:1, com as cotas do entalhe.",
       "legenda": "proxima"
     }
   },
@@ -134,6 +217,324 @@
       "descricao": "Variante com os centros a 25 mm das bordas laterais, mantendo 20 mm das bordas inferior e superior.",
       "usadoEm": [
         "Atividades complementares"
+      ]
+    },
+    "arquivos/cap02/entradas/P02_para_revisar.dxf": {
+      "titulo": "Arquivo recebido para revisar",
+      "descricao": "Placa de quatro furos com uma divergência intencional em relação ao enunciado. Deve ser investigado e corrigido em uma cópia; não é uma referência.",
+      "usadoEm": [
+        "P02.5"
+      ]
+    },
+    "arquivos/cap02/referencias/P02_primeiros_tracados_referencia.dxf": {
+      "titulo": "Referência: primeiros traçados",
+      "descricao": "Retângulo de 60 × 40 mm e circunferência de raio 10 mm do primeiro ensaio.",
+      "usadoEm": [
+        "P02.2"
+      ]
+    },
+    "arquivos/cap02/referencias/P02_placa_central_referencia.dxf": {
+      "titulo": "Referência: placa com furo central",
+      "descricao": "Placa de 120 × 80 mm com um furo de raio 5 mm no centro.",
+      "usadoEm": [
+        "P02.3",
+        "P02.4"
+      ]
+    },
+    "arquivos/cap02/referencias/P02_orientada_referencia.dxf": {
+      "titulo": "Referência: placa com quatro furos",
+      "descricao": "Exemplo orientado do aprofundamento: placa de 120 × 80 mm com quatro furos de diâmetro 10 mm.",
+      "usadoEm": [
+        "Aprofundamento P02.3",
+        "P02.6"
+      ]
+    },
+    "arquivos/cap02/referencias/P02_orientada_deslocada_referencia.dxf": {
+      "titulo": "Referência: mesma placa em outra posição",
+      "descricao": "A mesma placa de quatro furos, deslocada na área de desenho, para comparar coordenadas absolutas e medidas internas.",
+      "usadoEm": [
+        "P02.6"
+      ]
+    },
+    "arquivos/cap02/referencias/P02_revisao01_referencia.dxf": {
+      "titulo": "Referência: revisão 01",
+      "descricao": "Placa de quatro furos com as colunas deslocadas para 20 mm das bordas laterais.",
+      "usadoEm": [
+        "P02.5"
+      ]
+    },
+    "arquivos/cap02/referencias/P02_variante_referencia.dxf": {
+      "titulo": "Referência: variante",
+      "descricao": "Placa de 160 × 100 mm com quatro furos de diâmetro 12 mm e uma abertura central de diâmetro 30 mm.",
+      "usadoEm": [
+        "P02.6"
+      ]
+    },
+    "arquivos/cap03/entradas/P03_para_revisar.dxf": {
+      "titulo": "Perfil recebido para revisar",
+      "descricao": "Perfil com uma divergência intencional em relação ao enunciado. Deve ser investigado e corrigido em uma cópia; não é uma referência.",
+      "usadoEm": [
+        "Atividades complementares"
+      ]
+    },
+    "arquivos/cap03/referencias/P03_orientado_referencia.dxf": {
+      "titulo": "Referência: perfil orientado",
+      "descricao": "Perfil de 140 × 60 mm com dois segmentos horizontais, dois arcos de raio 30 mm e dois furos de raio 6 mm.",
+      "usadoEm": [
+        "P03.3",
+        "P03.4",
+        "P03.5"
+      ]
+    },
+    "arquivos/cap03/referencias/P03_variante_referencia.dxf": {
+      "titulo": "Referência: variante",
+      "descricao": "Solução da variante proposta nas atividades complementares.",
+      "usadoEm": [
+        "Atividades complementares"
+      ]
+    },
+    "arquivos/cap05/entradas/P05_para_revisar.dxf": {
+      "titulo": "Conjunto de vistas recebido para revisar",
+      "descricao": "Arranjo de vistas com uma divergência intencional. Deve ser investigado e corrigido em uma cópia; não é uma referência.",
+      "usadoEm": [
+        "Atividades complementares"
+      ]
+    },
+    "arquivos/cap05/referencias/P05_orientado_referencia.dxf": {
+      "titulo": "Referência: vistas do componente orientado",
+      "descricao": "Frontal, superior e lateral direita do componente em primeiro diedro, com o afastamento de 30 mm entre as vistas.",
+      "usadoEm": [
+        "P05.1",
+        "P05.2",
+        "P05.3"
+      ]
+    },
+    "arquivos/cap05/referencias/P05_variante_referencia.dxf": {
+      "titulo": "Referência: variante",
+      "descricao": "Solução da variante proposta nas atividades complementares.",
+      "usadoEm": [
+        "Atividades complementares"
+      ]
+    },
+    "arquivos/cap06/entradas/P06_base.dxf": {
+      "titulo": "Arquivo-base de cortes e seções",
+      "descricao": "Frontal, superior com a indicação A-A e os contornos para comparar corte e seção, em camadas já criadas. Ponto de partida de P06.2.",
+      "usadoEm": [
+        "P06.2"
+      ]
+    },
+    "arquivos/cap06/entradas/P06_para_revisar.dxf": {
+      "titulo": "Cortes recebidos para revisar",
+      "descricao": "Desenho com hachuras e uma divergência intencional. Deve ser investigado e corrigido em uma cópia; não é uma referência.",
+      "usadoEm": [
+        "Atividades complementares"
+      ]
+    },
+    "arquivos/cap06/referencias/P06_orientado_referencia.dxf": {
+      "titulo": "Referência: seção e corte hachurados",
+      "descricao": "Seção A-A e corte do componente orientado, com hachura ANSI31 apenas no material interceptado.",
+      "usadoEm": [
+        "P06.2",
+        "P06.3"
+      ]
+    },
+    "arquivos/cap06/referencias/P06_variante_referencia.dxf": {
+      "titulo": "Referência: variante",
+      "descricao": "Solução da variante proposta nas atividades complementares.",
+      "usadoEm": [
+        "Atividades complementares"
+      ]
+    },
+    "arquivos/cap07/entradas/P07_base.dxf": {
+      "titulo": "Placa-base para cotar",
+      "descricao": "Contorno de 120 × 80 mm, quatro furos de diâmetro 10 mm, eixos e notas, em camadas já criadas; sem cotas. Ponto de partida de P07.2.",
+      "usadoEm": [
+        "P07.2",
+        "P07.3",
+        "P07.4"
+      ]
+    },
+    "arquivos/cap07/entradas/P07_para_revisar.dxf": {
+      "titulo": "Placa cotada recebida para revisar",
+      "descricao": "Placa com cotas e uma divergência intencional entre geometria e informação. Deve ser investigada e corrigida em uma cópia; não é uma referência.",
+      "usadoEm": [
+        "Atividades complementares"
+      ]
+    },
+    "arquivos/cap07/referencias/P07_orientado_referencia.dxf": {
+      "titulo": "Referência: placa cotada",
+      "descricao": "Placa de 120 × 80 mm com as sete cotas (três horizontais, duas verticais, diâmetro e indicação dos furos iguais).",
+      "usadoEm": [
+        "P07.3",
+        "P07.4"
+      ]
+    },
+    "arquivos/cap07/referencias/P07_variante_referencia.dxf": {
+      "titulo": "Referência: variante",
+      "descricao": "Solução da variante proposta nas atividades complementares.",
+      "usadoEm": [
+        "Atividades complementares"
+      ]
+    },
+    "arquivos/cap08/entradas/P08_base.dxf": {
+      "titulo": "Arquivo-base do arranjo",
+      "descricao": "Bancada de 1800 × 700 mm, faixa reservada e identificação geral; sem definição de módulo. Ponto de partida de P08.3.",
+      "usadoEm": [
+        "P08.3",
+        "P08.4"
+      ]
+    },
+    "arquivos/cap08/entradas/P08_para_revisar.dxf": {
+      "titulo": "Arranjo recebido para revisar",
+      "descricao": "Arranjo com uma divergência intencional de posição ou fator. Deve ser investigado e corrigido em uma cópia; não é uma referência.",
+      "usadoEm": [
+        "Atividades complementares"
+      ]
+    },
+    "arquivos/cap08/referencias/P08_conjunto_referencia.dxf": {
+      "titulo": "Referência: representação do conjunto",
+      "descricao": "Frontal e lateral direita do conjunto com tampo, apoios e travessa, e as referências 1 a 3.",
+      "usadoEm": [
+        "P08.1"
+      ]
+    },
+    "arquivos/cap08/referencias/P08_modulo_200x150.dxf": {
+      "titulo": "Referência: módulo de 200 × 150 mm",
+      "descricao": "Geometria do módulo em milímetros, para importação em um ensaio separado.",
+      "usadoEm": [
+        "P08.3"
+      ]
+    },
+    "arquivos/cap08/referencias/P08_arranjo_referencia.dxf": {
+      "titulo": "Referência: arranjo com três módulos",
+      "descricao": "Bancada com três inserções do módulo de 200 × 150 mm e as identificações M01, M02 e M03.",
+      "usadoEm": [
+        "P08.4"
+      ]
+    },
+    "arquivos/cap08/referencias/P08_arranjo_rev01_referencia.dxf": {
+      "titulo": "Referência: arranjo revisado",
+      "descricao": "Arranjo após a revisão 01, com posições e quantidades conferidas.",
+      "usadoEm": [
+        "Atividades complementares"
+      ]
+    },
+    "arquivos/cap08/referencias/P08_variante_referencia.dxf": {
+      "titulo": "Referência: variante",
+      "descricao": "Solução da variante proposta nas atividades complementares.",
+      "usadoEm": [
+        "Atividades complementares"
+      ]
+    },
+    "arquivos/cap09/entradas/P09_modelo_A4_1_1.dxf": {
+      "titulo": "Modelo A4, escala 1:1",
+      "descricao": "Folha A4 com o quadro, a legenda e a placa para a saída natural. Ponto de partida de P09.1.",
+      "usadoEm": [
+        "P09.1"
+      ]
+    },
+    "arquivos/cap09/entradas/P09_modelo_A4_1_2.dxf": {
+      "titulo": "Modelo A4, escala 1:2",
+      "descricao": "Folha A4 preparada para a placa reduzida a 1:2. Ponto de partida de P09.2.",
+      "usadoEm": [
+        "P09.2"
+      ]
+    },
+    "arquivos/cap09/entradas/P09_modelo_A3_1_5.dxf": {
+      "titulo": "Modelo A3, escala 1:5",
+      "descricao": "Folha A3 preparada para o arranjo do capítulo 8 em 1:5. Ponto de partida de P09.3.",
+      "usadoEm": [
+        "P09.3"
+      ]
+    },
+    "arquivos/cap09/referencias/P09_A4_1_1_referencia.dxf": {
+      "titulo": "Referência: A4 em 1:1",
+      "descricao": "Placa cotada, quadro e legenda preenchidos em A4 e 1:1.",
+      "usadoEm": [
+        "P09.1"
+      ]
+    },
+    "arquivos/cap09/referencias/P09_A4_1_2_referencia.dxf": {
+      "titulo": "Referência: A4 em 1:2",
+      "descricao": "Placa em A4 e 1:2, com cotas, indicação 4 × Ø10 e legenda.",
+      "usadoEm": [
+        "P09.2"
+      ]
+    },
+    "arquivos/cap09/referencias/P09_A3_1_5_referencia.dxf": {
+      "titulo": "Referência: A3 em 1:5",
+      "descricao": "Arranjo de bancada e módulos em A3 e 1:5, com legenda e notas.",
+      "usadoEm": [
+        "P09.3"
+      ]
+    },
+    "arquivos/cap09/referencias/P09_detalhe_5_1_referencia.dxf": {
+      "titulo": "Referência: detalhe em 5:1",
+      "descricao": "Faixa de 100 × 20 mm em 1:1 e detalhe B ampliado em 5:1, com cotas do detalhe em fator de comprimento 0,2.",
+      "usadoEm": [
+        "P09.4"
+      ]
+    },
+    "arquivos/cap09/pdf/P09_folhas_de_referencia_e_revisao.pdf": {
+      "titulo": "Folhas de referência e revisão (PDF)",
+      "descricao": "Caderno em PDF com as folhas de referência do capítulo para conferir formato e escala.",
+      "usadoEm": [
+        "P09.1",
+        "P09.2",
+        "P09.3",
+        "P09.4"
+      ]
+    },
+    "arquivos/cap10/entradas/D10-PL01_R01.dxf": {
+      "titulo": "Fonte recebida: D10-PL01, revisão 01",
+      "descricao": "Placa recebida para revisão, com uma divergência de posição em um furo, e a tabela de revisão incompleta. Ponto de partida de P10.2.",
+      "usadoEm": [
+        "P10.2",
+        "P10.3"
+      ]
+    },
+    "arquivos/cap10/entradas/MANIFESTO_RECEBIDO.json": {
+      "titulo": "Relação do pacote recebido",
+      "descricao": "Lista, em JSON, dos arquivos do pacote recebido. Pode ser lida em qualquer editor de texto; não é preciso editar o JSON.",
+      "usadoEm": [
+        "P10.1"
+      ]
+    },
+    "arquivos/cap10/entradas/SOLICITACAO_R01.md": {
+      "titulo": "Solicitação de revisão R01",
+      "descricao": "Texto do pedido de revisão R01, a ser confrontado com o desenho recebido.",
+      "usadoEm": [
+        "P10.1",
+        "P10.2"
+      ]
+    },
+    "arquivos/cap10/referencias/D10-PL01_R01_referencia.dxf": {
+      "titulo": "Referência: fonte corrigida",
+      "descricao": "Fonte corrigida da placa, com os furos alinhados e a tabela de revisão completa.",
+      "usadoEm": [
+        "P10.2",
+        "P10.3"
+      ]
+    },
+    "arquivos/cap10/referencias/MANIFESTO_REFERENCIA.json": {
+      "titulo": "Referência: relação da entrega",
+      "descricao": "Relação, em JSON, dos arquivos da entrega corrigida.",
+      "usadoEm": [
+        "P10.1"
+      ]
+    },
+    "arquivos/cap10/pdf/P10_pacote_recebido_D10-PL01_R01.pdf": {
+      "titulo": "Folha recebida (PDF)",
+      "descricao": "PDF do pacote recebido, com a geometria antiga e revisão 00. Serve para comparar com a nova saída.",
+      "usadoEm": [
+        "P10.3"
+      ]
+    },
+    "arquivos/cap10/pdf/P10_entrega_corrigida_D10-PL01_R01.pdf": {
+      "titulo": "Entrega corrigida (PDF)",
+      "descricao": "PDF de referência da entrega corrigida em A4 e 1:2.",
+      "usadoEm": [
+        "P10.3"
       ]
     }
   },
@@ -211,6 +612,603 @@
         "fonte": "cap04/atividades-complementares.md",
         "resumo": "Aprofundamentos (arquivo recebido para organizar e variante com revisão), orientações de entrega e cinco questões de fechamento."
       }
+    },
+    "cap01": {
+      "objetivo": "Relacionar documentos às suas finalidades, reconhecer dados presentes e ausentes e justificar uma leitura, sem operar o CAD.",
+      "previos": "Nenhum. Este capítulo é de leitura e não usa o LibreCAD.",
+      "noLivro": "O texto principal está no livro. Aqui ficam o estudo complementar dos quatro documentos de uma placa, a ficha de leitura e referências sobre formação profissional.",
+      "procedimentos": [],
+      "ficha": {
+        "slug": "ficha-p01",
+        "fonte": "cap01/ficha-p01.md",
+        "codigo": "Ficha P01",
+        "resumo": "Registro opcional da escolha de documentos, dos dados que sustentam cada escolha e das informações ausentes."
+      },
+      "complementares": [
+        {
+          "slug": "estudo-de-caso",
+          "fonte": "cap01/estudo-de-caso.md",
+          "resumo": "Quatro documentos (A a D) de uma mesma placa e o que cada um permite concluir.",
+          "rotulo": "Estudo de caso: quatro documentos"
+        },
+        {
+          "slug": "atividades-complementares",
+          "fonte": "cap01/atividades-complementares.md",
+          "resumo": "Atividade de leitura sobre a bancada e questões de fechamento.",
+          "rotulo": "Atividades complementares"
+        },
+        {
+          "slug": "formacao-e-exercicio-profissional",
+          "fonte": "cap01/formacao-e-exercicio-profissional.md",
+          "resumo": "Referências para consultar sobre formação e exercício profissional.",
+          "rotulo": "Formação e exercício profissional"
+        }
+      ],
+      "arquivosPagina": {
+        "slug": "arquivos",
+        "fonte": "cap01/arquivos.md"
+      }
+    },
+    "cap02": {
+      "objetivo": "Criar e reabrir um DXF, declarar a unidade e construir linhas e círculos com dados fornecidos.",
+      "previos": "Nenhum. É o primeiro contato com o LibreCAD.",
+      "noLivro": "Os enunciados, os dados e os critérios essenciais permanecem no capítulo 2 do livro; os apoios abaixo trazem a execução detalhada.",
+      "procedimentos": [
+        {
+          "codigo": "P02.1",
+          "slug": "p02-01",
+          "fonte": "cap02/p02-01.md",
+          "resumo": "Reconheça a área de trabalho do LibreCAD e as barras que serão usadas primeiro.",
+          "objetivo": "Localizar as regiões da interface e distinguir menus, barras de ferramentas e painéis.",
+          "partida": [],
+          "partidaNota": "Use um desenho de rascunho, em milímetros. Não há arquivo de partida.",
+          "resultado": "Reconhecimento das sete regiões da interface, sem construir geometria."
+        },
+        {
+          "codigo": "P02.2",
+          "slug": "p02-02",
+          "fonte": "cap02/p02-02.md",
+          "resumo": "Construa um retângulo de 60 × 40 mm, uma circunferência e o contorno de 120 × 80 mm com coordenadas relativas.",
+          "objetivo": "Construir linhas por deslocamentos relativos e conferir os lados e o raio.",
+          "partida": [],
+          "partidaNota": "Use um desenho de rascunho, em milímetros. Não há arquivo de partida.",
+          "resultado": "Retângulo de 60 × 40 mm e circunferência de raio 10 mm no primeiro ensaio; contorno fechado de 120 × 80 mm em P02_placa_central.dxf."
+        },
+        {
+          "codigo": "P02.3",
+          "slug": "p02-03",
+          "fonte": "cap02/p02-03.md",
+          "resumo": "Posicione o furo central de raio 5 mm usando o zero relativo e o deslocamento @60,40.",
+          "objetivo": "Construir uma circunferência a partir de um canto, distinguindo raio e diâmetro.",
+          "partida": [],
+          "partidaNota": "Continue no arquivo P02_placa_central com o contorno de 120 × 80 mm construído em P02.2.",
+          "resultado": "Uma única circunferência de raio 5 mm, com o centro a 60 mm e 40 mm do canto inferior esquerdo."
+        },
+        {
+          "codigo": "P02.4",
+          "slug": "p02-04",
+          "fonte": "cap02/p02-04.md",
+          "resumo": "Confira a placa com um furo central pelas propriedades, salve, feche e reabra.",
+          "objetivo": "Verificar medidas e posições por referências precisas, sem confiar na aparência na tela.",
+          "partida": [],
+          "partidaNota": "Continue no arquivo da placa central construído em P02.3.",
+          "resultado": "Contorno de 120 × 80 mm, um círculo de raio 5 mm e centro a 60 mm e 40 mm do canto; arquivo reaberto sem alterações."
+        },
+        {
+          "codigo": "P02.5",
+          "slug": "p02-05",
+          "fonte": "cap02/p02-05.md",
+          "resumo": "Aprofundamento: atenda a uma alteração e revise um arquivo recebido.",
+          "objetivo": "Mover os centros dos furos conforme uma revisão e encontrar a divergência intencional do arquivo recebido.",
+          "partida": [
+            "arquivos/cap02/entradas/P02_para_revisar.dxf"
+          ],
+          "partidaNota": "Para a segunda parte, trabalhe em uma cópia de P02_para_revisar.dxf. A primeira parte continua a placa de quatro furos do aprofundamento.",
+          "resultado": "Revisão com as colunas a 20 mm das bordas laterais; cópia corrigida do arquivo recebido e registro da verificação."
+        },
+        {
+          "codigo": "P02.6",
+          "slug": "p02-06",
+          "fonte": "cap02/p02-06.md",
+          "resumo": "Aprofundamento: resolva uma variante de 160 × 100 mm e organize a entrega.",
+          "objetivo": "Aplicar o procedimento a uma segunda placa com dados próprios e preparar os arquivos para entrega.",
+          "partida": [],
+          "partidaNota": "Use um desenho de rascunho, em milímetros. Não há arquivo de partida.",
+          "resultado": "Placa de 160 × 100 mm com quatro furos de diâmetro 12 mm e abertura central de diâmetro 30 mm; arquivos da entrega organizados."
+        }
+      ],
+      "ficha": {
+        "slug": "ficha-p02",
+        "fonte": "cap02/ficha-p02.md",
+        "codigo": "Ficha P02",
+        "resumo": "Registro opcional dos primeiros traçados, da placa central e da entrega."
+      },
+      "complementares": [
+        {
+          "slug": "aprofundamento-p02-03",
+          "fonte": "cap02/aprofundamento-p02-03.md",
+          "resumo": "Dados e roteiro da placa com quatro furos, posterior ao capítulo 4.",
+          "rotulo": "Aprofundamento P02.3: quatro furos"
+        },
+        {
+          "slug": "aprofundamento-p02-04",
+          "fonte": "cap02/aprofundamento-p02-04.md",
+          "resumo": "Conferência da placa com quatro furos, posterior ao capítulo 4.",
+          "rotulo": "Aprofundamento P02.4: conferência"
+        },
+        {
+          "slug": "atividades-complementares",
+          "fonte": "cap02/atividades-complementares.md",
+          "resumo": "Questões de fechamento, aprofundamentos e orientações de entrega.",
+          "rotulo": "Atividades complementares"
+        }
+      ],
+      "arquivosPagina": {
+        "slug": "arquivos",
+        "fonte": "cap02/arquivos.md"
+      }
+    },
+    "cap03": {
+      "objetivo": "Escolher entre entradas cartesianas e polares, usar capturas e construir segmentos e arcos relacionados.",
+      "previos": "Criar, salvar e reabrir um DXF e construir linhas e círculos por deslocamentos relativos (capítulo 2).",
+      "noLivro": "Os enunciados, os dados e os critérios essenciais permanecem no capítulo 3 do livro; os apoios abaixo trazem a execução detalhada.",
+      "procedimentos": [
+        {
+          "codigo": "P03.1",
+          "slug": "p03-01",
+          "fonte": "cap03/p03-01.md",
+          "resumo": "Faça três ensaios de captura: extremidade, ponto médio e centro.",
+          "objetivo": "Reconhecer cada captura e conferir o ponto obtido nas propriedades.",
+          "partida": [],
+          "partidaNota": "Use um desenho de rascunho, em milímetros. Não há arquivo de partida.",
+          "resultado": "Dois segmentos com extremidade comum, uma circunferência de raio 6 mm centrada no ponto médio e outra de raio 12 mm concêntrica."
+        },
+        {
+          "codigo": "P03.2",
+          "slug": "p03-02",
+          "fonte": "cap03/p03-02.md",
+          "resumo": "Ensaie uma semicircunferência com centro no ponto médio de um segmento.",
+          "objetivo": "Distinguir centro, raio, ângulos e sentido ao construir um arco.",
+          "partida": [],
+          "partidaNota": "Use um desenho de rascunho, em milímetros. Não há arquivo de partida.",
+          "resultado": "Um arco de raio 30 mm e abertura de 180°, ligando P a Q pela direita do segmento PQ."
+        },
+        {
+          "codigo": "P03.3",
+          "slug": "p03-03",
+          "fonte": "cap03/p03-03.md",
+          "resumo": "Construa os pontos de referência A, B, C e D e os segmentos horizontais do perfil.",
+          "objetivo": "Construir as referências do perfil por deslocamentos e capturas, sem estimar alturas.",
+          "partida": [],
+          "partidaNota": "Use um desenho de rascunho, em milímetros. Não há arquivo de partida.",
+          "resultado": "Segmentos inferior e superior de 80 mm e duas auxiliares verticais de 60 mm, com seus pontos médios definidos."
+        },
+        {
+          "codigo": "P03.4",
+          "slug": "p03-04",
+          "fonte": "cap03/p03-04.md",
+          "resumo": "Construa os dois arcos das extremidades com centro nos pontos médios das auxiliares.",
+          "objetivo": "Construir arcos tangentes aos segmentos e justificar a tangência.",
+          "partida": [],
+          "partidaNota": "Continue em P03_perfil.dxf com as referências construídas em P03.3.",
+          "resultado": "Dois segmentos horizontais, dois arcos de raio 30 mm e as auxiliares; comprimento total 140 mm e altura 60 mm."
+        },
+        {
+          "codigo": "P03.5",
+          "slug": "p03-05",
+          "fonte": "cap03/p03-05.md",
+          "resumo": "Localize os dois furos, remova as auxiliares e confira o perfil final.",
+          "objetivo": "Posicionar furos pelos centros dos arcos e limpar o desenho sem alterar a geometria definitiva.",
+          "partida": [],
+          "partidaNota": "Continue em P03_perfil.dxf com o contorno concluído em P03.4.",
+          "resultado": "Contorno fechado e dois círculos de raio 6 mm; as linhas auxiliares removidas."
+        }
+      ],
+      "ficha": {
+        "slug": "ficha-p03",
+        "fonte": "cap03/ficha-p03.md",
+        "codigo": "Ficha P03",
+        "resumo": "Registro opcional das referências, das capturas usadas e da conferência do perfil."
+      },
+      "complementares": [
+        {
+          "slug": "atividades-complementares",
+          "fonte": "cap03/atividades-complementares.md",
+          "resumo": "Questões de fechamento, aprofundamentos e orientações de entrega.",
+          "rotulo": "Atividades complementares"
+        }
+      ],
+      "arquivosPagina": {
+        "slug": "arquivos",
+        "fonte": "cap03/arquivos.md"
+      }
+    },
+    "cap05": {
+      "objetivo": "Escolher vistas, relacionar largura, altura e profundidade e organizar o conjunto segundo o método declarado.",
+      "previos": "Camadas, cópias e deslocamentos com referências precisas (capítulo 4).",
+      "noLivro": "Os enunciados, os dados e os critérios essenciais permanecem no capítulo 5 do livro; os apoios abaixo trazem a execução detalhada.",
+      "procedimentos": [
+        {
+          "codigo": "P05.1",
+          "slug": "p05-01",
+          "fonte": "cap05/p05-01.md",
+          "resumo": "Construa a vista frontal do componente por deslocamentos relativos e organize as camadas.",
+          "objetivo": "Construir o contorno da frontal e separar a geometria em camadas de trabalho.",
+          "partida": [],
+          "partidaNota": "Use um desenho de rascunho, em milímetros. Não há arquivo de partida.",
+          "resultado": "Contorno fechado da frontal (80 mm de largura e 40 mm de altura, com patamar e degrau), nas camadas criadas."
+        },
+        {
+          "codigo": "P05.2",
+          "slug": "p05-02",
+          "fonte": "cap05/p05-02.md",
+          "resumo": "Construa a vista superior abaixo da frontal e alinhe as duas por uma auxiliar.",
+          "objetivo": "Relacionar largura entre vistas e manter o afastamento de 30 mm.",
+          "partida": [],
+          "partidaNota": "Continue no arquivo da frontal construído em P05.1.",
+          "resultado": "Retângulo de 80 × 50 mm abaixo da frontal, alinhado a ela, com a aresta do degrau; auxiliar de alinhamento removida."
+        },
+        {
+          "codigo": "P05.3",
+          "slug": "p05-03",
+          "fonte": "cap05/p05-03.md",
+          "resumo": "Acrescente a lateral direita, à esquerda da frontal, para estudar a correspondência das vistas.",
+          "objetivo": "Relacionar altura e profundidade entre vistas e conferir a correspondência das arestas.",
+          "partida": [],
+          "partidaNota": "Continue no arquivo com a frontal e a superior de P05.2.",
+          "resultado": "Três vistas organizadas em primeiro diedro, com bases da frontal e da lateral no mesmo nível."
+        }
+      ],
+      "ficha": {
+        "slug": "ficha-p05",
+        "fonte": "cap05/ficha-p05.md",
+        "codigo": "Ficha P05",
+        "resumo": "Registro opcional da leitura das vistas, do método de disposição e da conferência."
+      },
+      "complementares": [
+        {
+          "slug": "atividades-complementares",
+          "fonte": "cap05/atividades-complementares.md",
+          "resumo": "Questões de fechamento, aprofundamentos e orientações de entrega.",
+          "rotulo": "Atividades complementares"
+        }
+      ],
+      "arquivosPagina": {
+        "slug": "arquivos",
+        "fonte": "cap05/arquivos.md"
+      }
+    },
+    "cap06": {
+      "objetivo": "Interpretar planos de corte, distinguir corte de seção e aplicar hachura ao material interceptado.",
+      "previos": "Camadas, seleção e edição de entidades (capítulo 4) e vistas ortográficas (capítulo 5).",
+      "noLivro": "Os enunciados, os dados e os critérios essenciais permanecem no capítulo 6 do livro; os apoios abaixo trazem a execução detalhada.",
+      "procedimentos": [
+        {
+          "codigo": "P06.1",
+          "slug": "p06-01",
+          "fonte": "cap06/p06-01.md",
+          "resumo": "Ensaie a ferramenta de hachura entre um retângulo e uma circunferência.",
+          "objetivo": "Aplicar hachura a uma região com um limite externo e um interno, sem preencher o furo.",
+          "partida": [],
+          "partidaNota": "Use um desenho de rascunho, em milímetros. Não há arquivo de partida.",
+          "resultado": "Região entre o retângulo de 100 × 40 mm e a circunferência de raio 10 mm hachurada; círculo interno sem preenchimento."
+        },
+        {
+          "codigo": "P06.2",
+          "slug": "p06-02",
+          "fonte": "cap06/p06-02.md",
+          "resumo": "Hachure a seção A-A do arquivo-base, selecionando o retângulo e a circunferência.",
+          "objetivo": "Aplicar hachura ao material interceptado pelo plano, mantendo atributos por camada.",
+          "partida": [
+            "arquivos/cap06/entradas/P06_base.dxf"
+          ],
+          "partidaNota": "Trabalhe numa cópia: salve P06_base.dxf como P06_cortes.dxf.",
+          "resultado": "Seção A-A hachurada (ANSI31, escala 1) na camada HACHURA; furo sem hachura; contornos visíveis."
+        },
+        {
+          "codigo": "P06.3",
+          "slug": "p06-03",
+          "fonte": "cap06/p06-03.md",
+          "resumo": "Hachure o corte, compare-o com a seção e confira a área do material.",
+          "objetivo": "Completar o corte, distinguindo o material interceptado do ressalto posterior, e conferir por comparação.",
+          "partida": [],
+          "partidaNota": "Continue em P06_cortes.dxf com a seção hachurada em P06.2.",
+          "resultado": "Corte com a base hachurada, furo e ressalto sem hachura, com as mesmas medidas da seção; arquivo reaberto."
+        }
+      ],
+      "ficha": {
+        "slug": "ficha-p06",
+        "fonte": "cap06/ficha-p06.md",
+        "codigo": "Ficha P06",
+        "resumo": "Registro da leitura do plano e das setas, da construção e da conferência cruzada."
+      },
+      "complementares": [
+        {
+          "slug": "plano-e-setas",
+          "fonte": "cap06/plano-e-setas.md",
+          "resumo": "Leitura do plano de corte, das setas e da relação entre indicação e resultado.",
+          "rotulo": "Plano de corte e setas"
+        },
+        {
+          "slug": "atividades-complementares",
+          "fonte": "cap06/atividades-complementares.md",
+          "resumo": "Questões de fechamento, aprofundamentos e orientações de entrega.",
+          "rotulo": "Atividades complementares"
+        }
+      ],
+      "arquivosPagina": {
+        "slug": "arquivos",
+        "fonte": "cap06/arquivos.md"
+      }
+    },
+    "cap07": {
+      "objetivo": "Selecionar e inserir cotas no LibreCAD e conferir sua correspondência com a geometria.",
+      "previos": "Camadas e atributos por camada (capítulo 4) e geometria da placa de quatro furos (capítulos 2 a 4).",
+      "noLivro": "Os enunciados, os dados e os critérios essenciais permanecem no capítulo 7 do livro; os apoios abaixo trazem a execução detalhada.",
+      "procedimentos": [
+        {
+          "codigo": "P07.1",
+          "slug": "p07-01",
+          "fonte": "cap07/p07-01.md",
+          "resumo": "Insira as primeiras cotas horizontal, vertical e de diâmetro em um ensaio.",
+          "objetivo": "Reconhecer as ferramentas do painel Dimensão e conferir o valor indicado em cada cota.",
+          "partida": [],
+          "partidaNota": "Use um desenho de rascunho, em milímetros. Não há arquivo de partida.",
+          "resultado": "Cotas 60, 40 e Ø20 no ensaio; valores conferidos com a geometria."
+        },
+        {
+          "codigo": "P07.2",
+          "slug": "p07-02",
+          "fonte": "cap07/p07-02.md",
+          "resumo": "Abra o arquivo-base da placa e prepare as preferências de cotagem.",
+          "objetivo": "Ajustar unidade, altura do texto, setas e linhas de extensão antes de cotar.",
+          "partida": [
+            "arquivos/cap07/entradas/P07_base.dxf"
+          ],
+          "partidaNota": "Trabalhe numa cópia: salve P07_base.dxf como P07_placa_cotada.dxf.",
+          "resultado": "Preferências de cotagem conferidas e camada COTAS ativa, sem cotas inseridas ainda."
+        },
+        {
+          "codigo": "P07.3",
+          "slug": "p07-03",
+          "fonte": "cap07/p07-03.md",
+          "resumo": "Insira as cotas horizontais 20, 100 e as demais, a partir da borda inferior.",
+          "objetivo": "Inserir cotas horizontais a partir de uma mesma referência, conferindo os valores lidos.",
+          "partida": [],
+          "partidaNota": "Continue em P07_placa_cotada.dxf com as preferências preparadas em P07.2.",
+          "resultado": "Cotas horizontais inseridas na camada COTAS, com os valores esperados."
+        },
+        {
+          "codigo": "P07.4",
+          "slug": "p07-04",
+          "fonte": "cap07/p07-04.md",
+          "resumo": "Insira as cotas verticais 15 e 65 e a indicação do diâmetro dos furos.",
+          "objetivo": "Completar a cotagem e indicar os quatro furos iguais com um único diâmetro.",
+          "partida": [],
+          "partidaNota": "Continue em P07_placa_cotada.dxf com as cotas horizontais de P07.3.",
+          "resultado": "Sete indicações dimensionais na camada COTAS; arquivo reaberto sem perda das cotas."
+        }
+      ],
+      "ficha": {
+        "slug": "ficha-p07",
+        "fonte": "cap07/ficha-p07.md",
+        "codigo": "Ficha P07",
+        "resumo": "Registro do planejamento da informação, das cotas inseridas e da conferência."
+      },
+      "complementares": [
+        {
+          "slug": "atividades-complementares",
+          "fonte": "cap07/atividades-complementares.md",
+          "resumo": "Questões de fechamento, aprofundamentos e orientações de entrega.",
+          "rotulo": "Atividades complementares"
+        }
+      ],
+      "arquivosPagina": {
+        "slug": "arquivos",
+        "fonte": "cap07/arquivos.md"
+      }
+    },
+    "cap08": {
+      "objetivo": "Reutilizar geometria por blocos e conferir posições e quantidades após uma revisão.",
+      "previos": "Camadas, cópias e cotagem (capítulos 4 e 7).",
+      "noLivro": "Os enunciados, os dados e os critérios essenciais permanecem no capítulo 8 do livro; os apoios abaixo trazem a execução detalhada.",
+      "procedimentos": [
+        {
+          "codigo": "P08.1",
+          "slug": "p08-01",
+          "fonte": "cap08/p08-01.md",
+          "resumo": "Represente o conjunto em frontal e lateral direita, com referências e lista de componentes.",
+          "objetivo": "Relacionar as referências gráficas à lista de componentes, sem acrescentar dados que não foram fornecidos.",
+          "partida": [],
+          "partidaNota": "Use um desenho de rascunho, em milímetros. Não há arquivo de partida.",
+          "resultado": "Frontal e lateral direita do conjunto, com as referências 1, 2 e 3 correspondendo à lista da ficha."
+        },
+        {
+          "codigo": "P08.2",
+          "slug": "p08-02",
+          "fonte": "cap08/p08-02.md",
+          "resumo": "Faça um primeiro ensaio com blocos: crie, insira e mova ocorrências.",
+          "objetivo": "Distinguir a definição do bloco de suas ocorrências e mover uma inserção sem editar a definição.",
+          "partida": [],
+          "partidaNota": "Use um desenho de rascunho, em milímetros. Não há arquivo de partida.",
+          "resultado": "Duas ocorrências do bloco ENSAIO_40X20, uma delas deslocada, sem cópia remanescente."
+        },
+        {
+          "codigo": "P08.3",
+          "slug": "p08-03",
+          "fonte": "cap08/p08-03.md",
+          "resumo": "Construa o módulo de 200 × 150 mm e crie o bloco MOD_200X150 no arquivo-base.",
+          "objetivo": "Preparar um módulo para reutilização, com ponto de referência definido e sem ocorrência remanescente.",
+          "partida": [
+            "arquivos/cap08/entradas/P08_base.dxf"
+          ],
+          "partidaNota": "Trabalhe numa cópia: salve P08_base.dxf como P08_arranjo.dxf.",
+          "resultado": "Definição MOD_200X150 criada no arquivo; geometria original removida da área livre."
+        },
+        {
+          "codigo": "P08.4",
+          "slug": "p08-04",
+          "fonte": "cap08/p08-04.md",
+          "resumo": "Insira três ocorrências do módulo e identifique-as com M01, M02 e M03.",
+          "objetivo": "Posicionar ocorrências por deslocamento a partir de um mesmo ponto e conferir fator, rotação e identificação.",
+          "partida": [],
+          "partidaNota": "Continue em P08_arranjo.dxf com a definição criada em P08.3.",
+          "resultado": "Três inserções de 200 × 150 mm, com os rótulos M01, M02 e M03, na faixa e nas posições pedidas."
+        }
+      ],
+      "ficha": {
+        "slug": "ficha-p08",
+        "fonte": "cap08/ficha-p08.md",
+        "codigo": "Ficha P08",
+        "resumo": "Registro da lista de componentes, do módulo e da conferência do arranjo."
+      },
+      "complementares": [
+        {
+          "slug": "atividades-complementares",
+          "fonte": "cap08/atividades-complementares.md",
+          "resumo": "Questões de fechamento, aprofundamentos e orientações de entrega.",
+          "rotulo": "Atividades complementares"
+        }
+      ],
+      "arquivosPagina": {
+        "slug": "arquivos",
+        "fonte": "cap08/arquivos.md"
+      }
+    },
+    "cap09": {
+      "objetivo": "Escolher formato e escala, compor a folha e conferir o par DXF e PDF.",
+      "previos": "Cotagem (capítulo 7), blocos e arranjos (capítulo 8) e preferências de papel do LibreCAD.",
+      "noLivro": "Os enunciados, os dados e os critérios essenciais permanecem no capítulo 9 do livro; os apoios abaixo trazem a execução detalhada.",
+      "procedimentos": [
+        {
+          "codigo": "P09.1",
+          "slug": "p09-01",
+          "fonte": "cap09/p09-01.md",
+          "resumo": "Construa o quadro e a legenda em A4 e prepare a primeira saída em PDF.",
+          "objetivo": "Compor uma folha A4 em 1:1 e conferir formato e escala do PDF gerado.",
+          "partida": [
+            "arquivos/cap09/entradas/P09_modelo_A4_1_1.dxf"
+          ],
+          "partidaNota": "Para compor a saída, use uma cópia do modelo; para aprender a construção, siga o percurso em um arquivo separado.",
+          "resultado": "Folha A4 com quadro, legenda e placa; par DXF e PDF salvo e reaberto."
+        },
+        {
+          "codigo": "P09.2",
+          "slug": "p09-02",
+          "fonte": "cap09/p09-02.md",
+          "resumo": "Produza a redução da placa em A4 e 1:2 sem alterar a geometria.",
+          "objetivo": "Mudar a escala de saída preservando a geometria em tamanho real.",
+          "partida": [
+            "arquivos/cap09/entradas/P09_modelo_A4_1_2.dxf"
+          ],
+          "partidaNota": "Trabalhe numa cópia do modelo A4 preparado para 1:2.",
+          "resultado": "Par DXF e PDF em A4 e 1:2, com a placa medindo 60 × 40 mm no PDF."
+        },
+        {
+          "codigo": "P09.3",
+          "slug": "p09-03",
+          "fonte": "cap09/p09-03.md",
+          "resumo": "Organize o arranjo da bancada e dos módulos em uma folha A3 em 1:5.",
+          "objetivo": "Compor um arranjo em folha maior e conferir as dimensões reduzidas no PDF.",
+          "partida": [
+            "arquivos/cap09/entradas/P09_modelo_A3_1_5.dxf"
+          ],
+          "partidaNota": "Trabalhe numa cópia do modelo A3.",
+          "resultado": "Par DXF e PDF em A3 e 1:5, com a bancada de 360 × 140 mm e a legenda preenchida."
+        },
+        {
+          "codigo": "P09.4",
+          "slug": "p09-04",
+          "fonte": "cap09/p09-04.md",
+          "resumo": "Analise um detalhe ampliado com escala própria.",
+          "objetivo": "Reconhecer como a escala do detalhe se relaciona à da representação geral e às cotas.",
+          "partida": [],
+          "partidaNota": "A atividade é de análise; use o DXF de referência do detalhe, em cópia.",
+          "resultado": "Conferência do detalhe B em 5:1 e das cotas com fator de comprimento 0,2 no DXF de referência."
+        }
+      ],
+      "ficha": {
+        "slug": "ficha-p09",
+        "fonte": "cap09/ficha-p09.md",
+        "codigo": "Ficha P09",
+        "resumo": "Registro do planejamento de formato e escala, da composição e da conferência dos arquivos."
+      },
+      "complementares": [
+        {
+          "slug": "atividades-complementares",
+          "fonte": "cap09/atividades-complementares.md",
+          "resumo": "Questões de fechamento, aprofundamentos e orientações de entrega.",
+          "rotulo": "Atividades complementares"
+        }
+      ],
+      "arquivosPagina": {
+        "slug": "arquivos",
+        "fonte": "cap09/arquivos.md"
+      }
+    },
+    "cap10": {
+      "objetivo": "Confrontar uma solicitação com o desenho, corrigir a fonte e verificar novamente os arquivos entregues.",
+      "previos": "Todo o percurso anterior, em especial cotagem (capítulo 7) e saída em PDF (capítulo 9).",
+      "noLivro": "Os enunciados, os dados e os critérios essenciais permanecem no capítulo 10 do livro; os apoios abaixo trazem a execução detalhada.",
+      "procedimentos": [
+        {
+          "codigo": "P10.1",
+          "slug": "p10-01",
+          "fonte": "cap10/p10-01.md",
+          "resumo": "Organize a relação da entrega e a lista de conferência do pacote.",
+          "objetivo": "Registrar documento, revisão, escala, fonte e saída em uma relação coerente com os arquivos.",
+          "partida": [
+            "arquivos/cap10/entradas/MANIFESTO_RECEBIDO.json",
+            "arquivos/cap10/entradas/SOLICITACAO_R01.md"
+          ],
+          "partidaNota": "Preserve o pacote recebido e trabalhe em uma cópia.",
+          "resultado": "Tabela de relação preenchida, consistente com os nomes dos arquivos da entrega."
+        },
+        {
+          "codigo": "P10.2",
+          "slug": "p10-02",
+          "fonte": "cap10/p10-02.md",
+          "resumo": "Corrija a posição do furo sem alterar o que já atende ao pedido.",
+          "objetivo": "Confrontar o pedido com a fonte e alterar somente o necessário, conferindo cotas e diâmetros.",
+          "partida": [
+            "arquivos/cap10/entradas/D10-PL01_R01.dxf"
+          ],
+          "partidaNota": "Trabalhe numa cópia da fonte recebida.",
+          "resultado": "Os dois centros direitos a 95 mm da borda esquerda, 50 mm de separação vertical; demais elementos preservados."
+        },
+        {
+          "codigo": "P10.3",
+          "slug": "p10-03",
+          "fonte": "cap10/p10-03.md",
+          "resumo": "Complete a tabela de revisão, gere nova saída e compare-a com a fonte.",
+          "objetivo": "Gerar o PDF a partir da fonte corrigida e conferir ponto a ponto a coerência entre fonte e saída.",
+          "partida": [],
+          "partidaNota": "Continue na fonte corrigida em P10.2.",
+          "resultado": "Fonte corrigida e novo PDF em A4 e 1:2, com revisão 01 e histórico completo, conferidos por reabertura."
+        }
+      ],
+      "ficha": {
+        "slug": "ficha-p10",
+        "fonte": "cap10/ficha-p10.md",
+        "codigo": "Ficha P10",
+        "resumo": "Registro da revisão, das correções e da conferência da entrega."
+      },
+      "complementares": [
+        {
+          "slug": "atividades-complementares",
+          "fonte": "cap10/atividades-complementares.md",
+          "resumo": "Questões de fechamento, aprofundamentos e orientações de entrega.",
+          "rotulo": "Atividades complementares"
+        }
+      ],
+      "arquivosPagina": {
+        "slug": "arquivos",
+        "fonte": "cap10/arquivos.md"
+      }
     }
-  }
+  },
+  "linksSemDestino": [
+    "cap02/ferramentas/previa_explicacoes.html",
+    "cap02/ferramentas/catalogo_ferramentas.html"
+  ]
 }
