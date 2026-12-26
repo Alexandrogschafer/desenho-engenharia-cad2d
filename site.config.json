@@ -9,17 +9,17 @@
     "librecad": "v2.2.1.5"
   },
   "capitulos": [
-    { "n": 1, "slug": "cap01", "titulo": "O desenho no trabalho da engenharia", "resumo": "Relacionar documentos às suas finalidades, reconhecer dados presentes e ausentes e justificar uma leitura. Atividade de leitura, sem operação de CAD." },
+    { "n": 1, "slug": "cap01", "titulo": "O desenho técnico no trabalho da engenharia", "resumo": "Relacionar documentos às suas finalidades, reconhecer dados presentes e ausentes e justificar uma leitura. Atividade de leitura, sem operação de CAD." },
     { "n": 2, "slug": "cap02", "titulo": "Primeiros desenhos no LibreCAD", "resumo": "Criar e reabrir um DXF, declarar a unidade e construir linhas e círculos com dados fornecidos." },
     { "n": 3, "slug": "cap03", "titulo": "Geometria e precisão em CAD", "resumo": "Escolher entre entradas cartesianas e polares, usar capturas e construir segmentos e arcos relacionados." },
-    { "n": 4, "slug": "cap04", "titulo": "Edição e organização do desenho", "resumo": "Organizar entidades por camadas, copiar e deslocar com referências precisas e conferir uma revisão completa." },
-    { "n": 5, "slug": "cap05", "titulo": "Da forma espacial às vistas", "resumo": "Escolher vistas, relacionar largura, altura e profundidade e organizar o conjunto segundo o método declarado." },
-    { "n": 6, "slug": "cap06", "titulo": "Cortes, seções e detalhes", "resumo": "Interpretar planos de corte, distinguir corte de seção e aplicar hachura ao material interceptado." },
+    { "n": 4, "slug": "cap04", "titulo": "Edição e organização do desenho técnico", "resumo": "Organizar entidades por camadas, copiar e deslocar com referências precisas e conferir uma revisão completa." },
+    { "n": 5, "slug": "cap05", "titulo": "Da forma espacial às vistas ortográficas", "resumo": "Escolher vistas, relacionar largura, altura e profundidade e organizar o conjunto segundo o método declarado." },
+    { "n": 6, "slug": "cap06", "titulo": "Cortes e seções", "resumo": "Interpretar planos de corte, distinguir corte de seção e aplicar hachura ao material interceptado." },
     { "n": 7, "slug": "cap07", "titulo": "Dimensões e informações complementares", "resumo": "Selecionar e inserir cotas no LibreCAD e conferir sua correspondência com a geometria." },
     { "n": 8, "slug": "cap08", "titulo": "Componentes, conjuntos e arranjos", "resumo": "Reutilizar geometria por blocos e conferir posições e quantidades após uma revisão." },
-    { "n": 9, "slug": "cap09", "titulo": "Escalas e composição de folhas", "resumo": "Escolher formato e escala, compor a folha e conferir o par DXF e PDF." },
-    { "n": 10, "slug": "cap10", "titulo": "Revisão e entrega de desenhos", "resumo": "Confrontar uma solicitação com o desenho, corrigir a fonte e verificar novamente os arquivos entregues." },
-    { "n": 11, "slug": "cap11", "titulo": "Atividades integradoras", "resumo": "Organizar um trabalho desde a leitura do enunciado até a reabertura dos documentos entregues." }
+    { "n": 9, "slug": "cap09", "titulo": "Pranchas de desenho técnico e escalas", "resumo": "Escolher formato e escala, compor a folha e conferir o par DXF e PDF." },
+    { "n": 10, "slug": "cap10", "titulo": "Revisão e entrega de desenhos técnicos", "resumo": "Confrontar uma solicitação com o desenho, corrigir a fonte e verificar novamente os arquivos entregues." },
+    { "n": 11, "extra": true, "slug": "cap11", "titulo": "Atividades integradoras", "resumo": "Organizar um trabalho desde a leitura do enunciado até a reabertura dos documentos entregues." }
   ],
   "disponiveis": ["cap04"],
   "figuras": {

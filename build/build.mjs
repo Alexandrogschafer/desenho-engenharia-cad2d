@@ -356,8 +356,8 @@ ${crumbs('busca.html', [{ t: 'Início', to: 'index.html' }, { t: 'Busca' }])}
     if (s.dxf) tags.push(`${s.dxf} arquivos DXF`);
     if (s.pdf) tags.push(`${s.pdf} ${s.pdf === 1 ? 'PDF' : 'PDFs'}`);
     const disp = !!paginasCap[c.slug];
-    const t = `<span class="cl-n" aria-hidden="true">${c.n}</span>`;
-    const titulo = disp ? `<a href="${relUrl(out, paginasCap[c.slug].home)}"><span class="sr-only">Capítulo ${c.n}: </span>${esc(c.titulo)}</a>` : `<span class="sr-only">Capítulo ${c.n}: </span>${esc(c.titulo)}`;
+    const t = `<span class="cl-n" aria-hidden="true">${c.extra ? '+' : c.n}</span>`;
+    const titulo = disp ? `<a href="${relUrl(out, paginasCap[c.slug].home)}"><span class="sr-only">${c.extra ? 'Material complementar' : 'Capítulo ' + c.n}: </span>${esc(c.titulo)}</a>` : `<span class="sr-only">${c.extra ? 'Material complementar' : 'Capítulo ' + c.n}: </span>${esc(c.titulo)}`;
     return `<li class="cl${disp ? ' cl-disp' : ''}">${t}<div class="cl-corpo"><h3>${titulo}</h3><p>${esc(c.resumo)}</p><p class="cl-meta"><span class="disp ${disp ? 'disp-sim' : 'disp-nao'}">${disp ? 'Disponível neste protótipo' : 'Em preparação neste site'}</span>${tags.length ? `<span class="cl-tags">${disp ? '' : 'Previsto: '}${tags.join(' · ')}</span>` : ''}</p></div></li>`;
   };
   const corpo = `<section class="hero">
