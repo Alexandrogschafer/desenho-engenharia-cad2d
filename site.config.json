@@ -1,0 +1,102 @@
+{
+  "site": {
+    "titulo": "Desenho de engenharia em CAD 2D",
+    "chamada": "Procedimentos, exercícios e arquivos para acompanhar o estudo de desenho de engenharia com LibreCAD.",
+    "autor": "Alexandro Schafer",
+    "afiliacao": "Unipampa",
+    "versao": "Protótipo 0.1",
+    "dataVersao": "22/10/2026",
+    "librecad": "v2.2.1.5"
+  },
+  "capitulos": [
+    { "n": 1, "slug": "cap01", "titulo": "O desenho no trabalho da engenharia", "resumo": "Relacionar documentos às suas finalidades, reconhecer dados presentes e ausentes e justificar uma leitura. Atividade de leitura, sem operação de CAD." },
+    { "n": 2, "slug": "cap02", "titulo": "Primeiros desenhos no LibreCAD", "resumo": "Criar e reabrir um DXF, declarar a unidade e construir linhas e círculos com dados fornecidos." },
+    { "n": 3, "slug": "cap03", "titulo": "Geometria e precisão em CAD", "resumo": "Escolher entre entradas cartesianas e polares, usar capturas e construir segmentos e arcos relacionados." },
+    { "n": 4, "slug": "cap04", "titulo": "Edição e organização do desenho", "resumo": "Organizar entidades por camadas, copiar e deslocar com referências precisas e conferir uma revisão completa." },
+    { "n": 5, "slug": "cap05", "titulo": "Da forma espacial às vistas", "resumo": "Escolher vistas, relacionar largura, altura e profundidade e organizar o conjunto segundo o método declarado." },
+    { "n": 6, "slug": "cap06", "titulo": "Cortes, seções e detalhes", "resumo": "Interpretar planos de corte, distinguir corte de seção e aplicar hachura ao material interceptado." },
+    { "n": 7, "slug": "cap07", "titulo": "Dimensões e informações complementares", "resumo": "Selecionar e inserir cotas no LibreCAD e conferir sua correspondência com a geometria." },
+    { "n": 8, "slug": "cap08", "titulo": "Componentes, conjuntos e arranjos", "resumo": "Reutilizar geometria por blocos e conferir posições e quantidades após uma revisão." },
+    { "n": 9, "slug": "cap09", "titulo": "Escalas e composição de folhas", "resumo": "Escolher formato e escala, compor a folha e conferir o par DXF e PDF." },
+    { "n": 10, "slug": "cap10", "titulo": "Revisão e entrega de desenhos", "resumo": "Confrontar uma solicitação com o desenho, corrigir a fonte e verificar novamente os arquivos entregues." },
+    { "n": 11, "slug": "cap11", "titulo": "Atividades integradoras", "resumo": "Organizar um trabalho desde a leitura do enunciado até a reabertura dos documentos entregues." }
+  ],
+  "disponiveis": ["cap04"],
+  "figuras": {
+    "assets/cap04/P04_camadas_e_atributos.png": {
+      "alt": "Esquema de uma placa retangular com um furo e duas diagonais, mostrada em duas apresentações: com as cores de trabalho das camadas CONTORNO, FUROS e AUXILIAR, e em preto para a apresentação final.",
+      "legenda": "proxima"
+    },
+    "assets/cap04/P04_copias_e_revisao.png": {
+      "alt": "Três esquemas da placa de 120 por 80 milímetros: o arquivo-base com um furo, a distribuição dos quatro furos obtida por cópia e a revisão com afastamentos laterais de 20 milímetros.",
+      "legenda": "proxima"
+    }
+  },
+  "arquivos": {
+    "arquivos/cap04/entradas/P04_base.dxf": {
+      "titulo": "Placa-base para organizar",
+      "descricao": "Placa de 120 × 80 mm com um furo de raio 5 mm e duas diagonais de referência. Ponto de partida de P04.1.",
+      "usadoEm": ["P04.1"]
+    },
+    "arquivos/cap04/entradas/P04_para_organizar.dxf": {
+      "titulo": "Desenho recebido para organizar",
+      "descricao": "Arquivo com problemas de organização propositais, a serem investigados e corrigidos no exercício de receber um desenho para organizar. Não é uma referência.",
+      "usadoEm": ["Exercício do capítulo"]
+    },
+    "arquivos/cap04/referencias/P04_organizada_referencia.dxf": {
+      "titulo": "Placa inicial organizada",
+      "descricao": "Contorno de 120 × 80 mm e quatro furos de raio 5 mm, com centros a 15 mm das bordas mais próximas, nas camadas CONTORNO e FUROS.",
+      "usadoEm": ["P04.2"]
+    },
+    "arquivos/cap04/referencias/P04_revisao01_referencia.dxf": {
+      "titulo": "Placa, revisão 01",
+      "descricao": "Mesma placa, com os centros dos furos a 20 mm das bordas laterais e 15 mm das bordas inferior e superior.",
+      "usadoEm": ["P04.3"]
+    },
+    "arquivos/cap04/referencias/P04_variante_referencia.dxf": {
+      "titulo": "Variante, versão inicial",
+      "descricao": "Placa de 160 × 100 mm com quatro furos de diâmetro 12 mm e centros a 20 mm das bordas mais próximas.",
+      "usadoEm": ["Variante do capítulo"]
+    },
+    "arquivos/cap04/referencias/P04_variante_rev01_referencia.dxf": {
+      "titulo": "Variante, revisão 01",
+      "descricao": "Variante com os centros a 25 mm das bordas laterais, mantendo 20 mm das bordas inferior e superior.",
+      "usadoEm": ["Variante do capítulo"]
+    }
+  },
+  "paginasCapitulo": {
+    "cap04": {
+      "objetivo": "Ao concluir, você deverá conseguir organizar entidades por camadas, copiar e deslocar elementos com referências precisas, distinguir propriedades individuais de propriedades herdadas e conferir uma revisão completa.",
+      "previos": "Criar, salvar e reabrir um DXF e trabalhar com entradas e capturas precisas (capítulos 2 e 3). A placa de 120 × 80 mm é a mesma estudada no capítulo 2.",
+      "noLivro": "Os enunciados, a variante e os critérios essenciais permanecem no capítulo 4 do livro; os apoios abaixo trazem a execução detalhada.",
+      "procedimentos": [
+        {
+          "codigo": "P04.1", "slug": "p04-01", "fonte": "cap04/p04-01.md",
+          "resumo": "Crie CONTORNO, FUROS e AUXILIAR, transfira as entidades e confira os atributos Por camada.",
+          "objetivo": "Organizar a geometria de P04_base.dxf em três camadas, com cor, tipo de linha e largura Por camada, sem alterar posições.",
+          "partida": ["arquivos/cap04/entradas/P04_base.dxf"],
+          "partidaNota": "Trabalhe numa cópia: salve como P04_placa_nome_do_estudante.dxf e não edite o arquivo-base.",
+          "resultado": "Quatro bordas em CONTORNO, um círculo em FUROS e duas diagonais em AUXILIAR. Ao salvar e reabrir, o centro continua a 15 mm das bordas inferior e esquerda e o raio continua 5 mm."
+        },
+        {
+          "codigo": "P04.2", "slug": "p04-02", "fonte": "cap04/p04-02.md",
+          "resumo": "Obtenha os quatro furos copiando o círculo inicial com os deslocamentos @90,0 e @0,50.",
+          "objetivo": "Construir quatro círculos de raio 5 mm por cópia do círculo inicial, com referência no centro, sem repetir o contorno nem as auxiliares.",
+          "partida": [],
+          "partidaNota": "Continue no arquivo de trabalho salvo em P04.1.",
+          "resultado": "Quatro círculos na camada FUROS, diagonais auxiliares removidas e versão inicial organizada salva."
+        },
+        {
+          "codigo": "P04.3", "slug": "p04-03", "fonte": "cap04/p04-03.md",
+          "resumo": "Desloque os centros dos furos para 20 mm das bordas laterais, substituindo a posição original.",
+          "objetivo": "Produzir a revisão 01 movendo as colunas de furos (@5,0 e @-5,0) sem manter cópias antigas e registrar a alteração na ficha.",
+          "partida": [],
+          "partidaNota": "Continue a partir da versão inicial salva em P04.2 e grave a revisão em arquivo próprio, com _rev01 no nome.",
+          "resultado": "Quatro furos de raio 5 mm com afastamento lateral de 20 mm, distância de 80 mm entre colunas e 50 mm entre fileiras; contorno de 120 × 80 mm preservado."
+        }
+      ],
+      "ficha": { "slug": "ficha-p04", "fonte": "cap04/ficha-p04.md", "codigo": "Ficha P04", "resumo": "Registro da organização, das cópias, da revisão, do arquivo recebido e da variante. Pode ser impressa ou preenchida em outro programa." },
+      "arquivosPagina": { "slug": "arquivos", "fonte": "cap04/arquivos.md" }
+    }
+  }
+}

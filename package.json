@@ -1,0 +1,26 @@
+{
+  "name": "apoio-desenho-engenharia-cad2d",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Site estático de apoio ao livro Desenho de engenharia em CAD 2D (LibreCAD).",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "importar": "node build/importar.mjs",
+    "build": "node build/build.mjs",
+    "check": "node build/check.mjs",
+    "dev": "node build/dev.mjs",
+    "preview": "node build/dev.mjs --sem-build",
+    "check:navegador": "node build/check-navegador.mjs",
+    "verificar": "npm run build && npm run check"
+  },
+  "dependencies": {
+    "marked": "18.1.1"
+  },
+  "devDependencies": {
+    "axe-core": "4.10.2",
+    "playwright-core": "1.49.1"
+  }
+}
