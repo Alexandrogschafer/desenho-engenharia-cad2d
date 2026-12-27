@@ -5,7 +5,7 @@ Este repositório reúne dois tipos de material, com licenças diferentes.
 ## Conteúdo (textos, fichas, roteiros, figuras e arquivos DXF/PDF)
 
 Pastas `content/` e `pages/`.
-© 2026 Alexandro Schafer, Unipampa.
+© 2026 Alexandro Schäfer, Unipampa.
 Licença: Creative Commons Atribuição-NãoComercial-CompartilhaIgual 4.0 Internacional (CC BY-NC-SA 4.0).
 Texto da licença: https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br
 
