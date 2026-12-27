@@ -371,8 +371,9 @@ registrar({ out: 'busca.html', titulo: 'Busca', descricao: 'Busca no conteúdo d
   const corpo = `<section class="abertura">
 <div class="abertura-t">
 <h1><span class="h1-linha">Apoio digital ao livro</span> Desenho de engenharia em CAD 2D</h1>
-<p class="chamada">Este site acompanha o livro de ${esc(cfg.site.autor)}, professor da Universidade Federal do Pampa (${esc(cfg.site.afiliacao)}). O livro apresenta os fundamentos do desenho técnico, as normas da ABNT e o que conferir em cada desenho. Aqui você pratica no LibreCAD, um programa livre e gratuito.</p>
-<p>O material foi feito para estudantes de engenharia e para quem está começando a ler e a produzir desenhos técnicos. Docentes também podem usar as atividades em aula.</p>
+<p class="chamada">O livro explica o desenho técnico e propõe as atividades. Este site mostra como fazê-las no LibreCAD, etapa por etapa, e fornece os arquivos para praticar.</p>
+<p>Use os dois juntos: leia o capítulo, abra o roteiro indicado e desenhe. O LibreCAD é um programa livre e gratuito.</p>
+<p>O material é para estudantes de engenharia e para quem está começando a ler e a produzir desenhos técnicos. Docentes também podem usar as atividades em aula.</p>
 </div>
 <div class="abertura-d">${placa}</div>
 </section>
@@ -394,7 +395,8 @@ registrar({ out: 'busca.html', titulo: 'Busca', descricao: 'Busca no conteúdo d
 </form>
 <ol class="indice">${cfg.capitulos.map(linhaCap).join('\n')}</ol>
 </section>
-<section class="como"><h2>Sobre o livro</h2><div><p>O estudo começa pelo papel do desenho técnico na engenharia e pelos primeiros traçados. Segue com precisão, camadas, vistas, cortes, cotas, blocos e pranchas, até a revisão e a entrega dos arquivos.</p>
+<section class="como"><h2>Sobre o livro</h2><div><p><em>Desenho de engenharia em CAD 2D</em> foi escrito por ${esc(cfg.site.autor)}, professor da Universidade Federal do Pampa (${esc(cfg.site.afiliacao)}).</p>
+<p>O estudo começa pelo papel do desenho técnico na engenharia e pelos primeiros traçados. Segue com precisão, camadas, vistas, cortes, cotas, blocos e pranchas, até a revisão e a entrega dos arquivos.</p>
 <p>A produção da obra teve apoio financeiro da Pró-Reitoria de Graduação da Universidade Federal do Pampa, pela Chamada Interna PROGRAD nº&nbsp;03/2026, Apoio à Inovação Pedagógica.</p></div></section>`;
   registrar({ out, titulo: cfg.site.titulo, descricao: cfg.site.chamada, home: true, kind: 'Início', main: corpo, semIndice: true });
 }

@@ -63,7 +63,7 @@ main { padding-top: 20px; padding-bottom: 72px; }
 /* ---------- Página inicial ---------- */
 .abertura { display: flex; flex-wrap: wrap; align-items: center; gap: 32px 72px; padding: 32px 0 44px; }
 .abertura-t { flex: 1 1 420px; min-width: 0; }
-.abertura-t p:last-child { margin: 14px 0 0; max-width: 60ch; }
+.abertura-t p:not(.chamada) { margin: 14px 0 0; max-width: 60ch; }
 .h1-linha { display: block; margin-bottom: 6px; font-size: 26px; letter-spacing: 0; }
 .abertura-d { flex: 0 1 440px; min-width: 0; }
 .abertura-d svg { display: block; width: 100%; height: auto; }
