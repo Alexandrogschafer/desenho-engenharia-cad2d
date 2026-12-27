@@ -42,7 +42,7 @@ Por que M01, M02 e M03 ficaram fora da definição compartilhada? ______________
 
 Arquivo: ____________________
 
-| Ocorrência | Posição desde o canto frontal esquerdo | Fator e rotação | Dimensões efetivas | Limites ocupados e verificação da faixa |
+| Inserção | Posição desde o canto frontal esquerdo | Fator e rotação | Dimensões efetivas | Limites ocupados e verificação da faixa |
 |---|---|---|---|---|
 | M01 | | | | |
 | M02 | | | | |
@@ -75,7 +75,7 @@ Arquivo corrigido: ____________________
 
 Arquivo: ____________________ Nome da definição: ____________________
 
-| Ocorrência | Posição e limites ocupados | Dimensões efetivas | Verificação da faixa |
+| Inserção | Posição e limites ocupados | Dimensões efetivas | Verificação da faixa |
 |---|---|---|---|
 | M01 | | | |
 | M02 | | | |
@@ -88,7 +88,7 @@ Por que um único fator uniforme aplicado ao módulo 200 × 150 não produz 250 
 - [ ] Três DXFs principais reabertos: conjunto, arranjo inicial e revisão 01.
 - [ ] Quando solicitados: arquivo corrigido e variante, nas seções de aprofundamento.
 - [ ] Referências, quantidades e códigos do conjunto coerentes com a lista.
-- [ ] Três ocorrências identificadas em cada arranjo, sem módulos extras de ensaio.
+- [ ] Três inserções identificadas em cada arranjo, sem módulos extras de ensaio.
 - [ ] Fatores, rotações, posições e dimensões efetivas conferidos.
-- [ ] Identificações acompanharam as ocorrências revisadas.
+- [ ] Identificações acompanharam as inserções revisadas.
 - [ ] As limitações dos dados não foram preenchidas com suposições de projeto.

@@ -20,7 +20,7 @@ Se realizar o ensaio polar opcional, que comprimento e direção encontrou para 
 
 O ensaio é de preparação e não exige outro arquivo de entrega.
 
-## Perfil orientado
+## Perfil
 
 Arquivo: ____________________
 
@@ -39,7 +39,7 @@ Arquivo: ____________________
 | Encontro em B | Pontos coincidentes | | |
 | Encontro em C | Pontos coincidentes | | |
 | Encontro em D | Pontos coincidentes | | |
-| Auxiliares removidas da geometria final | Duas auxiliares verticais removidas | | |
+| Linhas auxiliares apagadas | As duas linhas auxiliares verticais foram apagadas | | |
 | Salvamento e reabertura | Geometria e unidade preservadas | | |
 
 Explique a tangência nos quatro encontros: ____________________
@@ -65,7 +65,7 @@ Arquivo: ____________________
 |---|---|---|
 | Distância entre centros | | |
 | Comprimento de cada segmento reto | | |
-| Altura das auxiliares | | |
+| Altura das linhas auxiliares | | |
 | Raio dos furos | | |
 | Comprimento total | | |
 | Altura total | | |
@@ -74,7 +74,7 @@ Como confirmou fechamento, concentricidade e tangência? ____________________
 
 ## Entrega
 
-- [ ] Entrega principal: DXF do perfil orientado.
+- [ ] Entrega principal: DXF do perfil.
 - [ ] Corrigido e variante: somente quando os aprofundamentos forem realizados.
 - [ ] Arquivos salvos e reabertos a partir da pasta de entrega.
 - [ ] Medidas e relações conferidas, independentemente da posição absoluta.

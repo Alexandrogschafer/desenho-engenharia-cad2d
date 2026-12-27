@@ -16,7 +16,7 @@ Depois da correção, repita as verificações afetadas. Ajustar a posição de 
 
 Como exercício de autonomia, a realizar após dominar o exemplo orientado, um segundo perfil terá comprimento total de **180 mm**, altura de **80 mm** e extremidades semicirculares de **raio 40 mm**. Haverá dois furos de **diâmetro 16 mm**, cada um concêntrico à extremidade correspondente.
 
-Antes de construir, determine a distância entre centros, o comprimento dos segmentos retos, a altura das auxiliares e o raio dos furos. Registre os dados na ficha. Escolha um ponto inicial livre e adapte a estratégia do exemplo, sem usar suas dimensões anteriores.
+Antes de construir, determine a distância entre centros, o comprimento dos segmentos retos, a altura das linhas auxiliares e o raio dos furos. Registre os dados na ficha. Escolha um ponto inicial livre e adapte a estratégia do exemplo, sem usar suas dimensões anteriores.
 
 Salve como `P03_variante.dxf`. Explique como encontrou a distância entre centros e como demonstrou a tangência. A translação de todo o perfil para outra posição não altera as relações exigidas.
 
@@ -32,14 +32,14 @@ Ao trabalhar com valores decimais, use a sintaxe aceita pela entrada de coordena
 
 ## Entregue e revise
 
-A entrega principal é `P03_perfil.dxf`, com o perfil orientado conferido. Registre as medidas e relações no caderno ou na ficha opcional P03. O arquivo corrigido e a variante pertencem aos aprofundamentos e podem ser solicitados posteriormente pelo professor. Os ensaios de captura e de coordenadas polares não precisam ser entregues nem incorporados ao perfil. Ainda não é necessária uma prancha completa.
+A entrega principal é `P03_perfil.dxf`, com o perfil conferido. Registre as medidas e relações no caderno ou na ficha opcional P03. O arquivo corrigido e a variante pertencem aos aprofundamentos e podem ser solicitados posteriormente pelo professor. Os ensaios de captura e de coordenadas polares não precisam ser entregues nem incorporados ao perfil. Ainda não é necessária uma prancha completa.
 
 Antes de encerrar, responda:
 
 1. Por que capturar um ponto sobre a circunferência não substitui a captura de seu centro?
 2. Qual é a diferença entre um encontro coincidente e um encontro tangente?
 3. Por que duas entidades que parecem se tocar podem não compartilhar o mesmo ponto?
-4. Por que as auxiliares AD e BC ajudam a construir os centros sem estimá-los visualmente?
+4. Por que as linhas auxiliares AD e BC ajudam a construir os centros sem estimá-los visualmente?
 5. Quais medidas permanecem iguais quando todo o perfil é apenas transladado?
 
 O próximo capítulo tratará da edição e da organização. As referências que você aprendeu a selecionar continuarão necessárias para mover, copiar e revisar elementos com controle.

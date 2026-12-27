@@ -4,11 +4,11 @@ Este material reúne questões de fechamento, aprofundamentos e orientações de
 
 ## Aprofundamento — receba um desenho para organizar
 
-Abra uma cópia de `P04_para_organizar.dxf`. Sua geometria nominal deve ser a placa inicial, com quatro furos de raio 5 e centros a 15 das bordas mais próximas. O arquivo contém problemas de organização, uma ocorrência sobreposta e referências que não devem integrar a entrega.
+Abra uma cópia de `P04_para_organizar.dxf`. Sua geometria nominal deve ser a placa inicial, com quatro furos de raio 5 e centros a 15 das bordas mais próximas. O arquivo contém problemas de organização, uma ocorrência sobreposta e linhas auxiliares que não devem integrar a entrega.
 
 Investigue todas as camadas, inclusive as que tenham sido ocultadas durante sua inspeção. Compare propriedades e funções. Não modifique centros ou raios que já atendam ao enunciado para compensar um problema de aparência.
 
-Organize o arquivo nas camadas propostas, remova a duplicação e as referências temporárias e restabeleça os atributos Por camada. Salve como `P04_organizado.dxf`. Registre o problema identificado, a ação e a verificação posterior. As notas dos autores contêm a solução e só devem ser consultadas depois da tentativa.
+Organize o arquivo nas camadas propostas, remova a duplicação e as linhas auxiliares e restabeleça os atributos Por camada. Salve como `P04_organizado.dxf`. Registre o problema identificado, a ação e a verificação posterior. As notas dos autores contêm a solução e só devem ser consultadas depois da tentativa.
 
 ## Aprofundamento — resolva uma variante com revisão
 

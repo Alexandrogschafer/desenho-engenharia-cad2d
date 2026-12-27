@@ -7,9 +7,9 @@ Materiais autorais para os exercícios. Trabalhe em cópias e consulte referênc
 
 - [P03.1 — Três ensaios de captura](p03-01.md)
 - [P03.2 — Ensaio de uma semicircunferência](p03-02.md)
-- [P03.3 — Construa as referências e os segmentos](p03-03.md)
+- [P03.3 — Construa os segmentos e as linhas auxiliares](p03-03.md)
 - [P03.4 — Construa as extremidades curvas](p03-04.md)
-- [P03.5 — Localize os furos e limpe as referências](p03-05.md)
+- [P03.5 — Localize os furos e apague as linhas auxiliares](p03-05.md)
 
 - [Ficha P03](ficha-p03.md)
 

@@ -532,20 +532,20 @@
     {
       "path": "cap03/arquivos.md",
       "role": "pagina_fonte",
-      "bytes": 894,
-      "sha256": "04e6a88de127dc791f16c3ae103591fbcd7f2d8df19d5e84a0d7f077a7484aea"
+      "bytes": 905,
+      "sha256": "b1942919efbf2b989d20668171ed0ec1141e96d45b28787565762c7d9e9431e6"
     },
     {
       "path": "cap03/atividades-complementares.md",
       "role": "pagina_fonte",
-      "bytes": 5173,
-      "sha256": "74eda06528f3060a3b9b0b9166200c84fc22f445a0874995a7b78ad1fa3bc62d"
+      "bytes": 5177,
+      "sha256": "188fd07ed3616a822fed70d053f4b036cf2b89c67619bf23e6a20f4d38592f63"
     },
     {
       "path": "cap03/ficha-p03.md",
       "role": "pagina_fonte",
-      "bytes": 2913,
-      "sha256": "1ec99b6b03760bcc9e3baebe341c173321f7bac1063b16b9ec4728e6d4d61645"
+      "bytes": 2902,
+      "sha256": "96cfcdce1907d1fd5b5faf14791b88c890bf776b59f3e16086a27b7925678be8"
     },
     {
       "path": "cap03/p03-01.md",
@@ -556,26 +556,26 @@
     {
       "path": "cap03/p03-02.md",
       "role": "pagina_fonte",
-      "bytes": 1201,
-      "sha256": "ebfceaa319b6c9409ef33ec3ef2849211326d19a7d75036bcaa4616819acd19d"
+      "bytes": 1229,
+      "sha256": "b08f82573b1c7ea36932f35aa93653170c804477a05147d97bf2ab4f1eea1d20"
     },
     {
       "path": "cap03/p03-03.md",
       "role": "pagina_fonte",
-      "bytes": 1082,
-      "sha256": "61c5ac0f947bb4ed9455432b4dba9941595a78b0f7d32ece34f27a94b499f60e"
+      "bytes": 1122,
+      "sha256": "87a941eb15444da91cde28de836ee25394591e7d1ad79098d8fcd02dd5c455c8"
     },
     {
       "path": "cap03/p03-04.md",
       "role": "pagina_fonte",
-      "bytes": 1197,
-      "sha256": "73748ba294dc7c6b9227f92511fbd20a9241ec0d7ae90e6b52cd182e2e9d7dcf"
+      "bytes": 1216,
+      "sha256": "6a801ccc47f883b22c1003fd92791fe9761cc78eba16196e3b2b8715931d9db5"
     },
     {
       "path": "cap03/p03-05.md",
       "role": "pagina_fonte",
-      "bytes": 752,
-      "sha256": "56c8c6d798f75c6c400ea93bda7fad964ec71cb85ddc0ce30352cc2c1ac60c74"
+      "bytes": 772,
+      "sha256": "0f255faf01356b45f1d0876c7f65c868406666ea2407656220ad60b7fe87faeb"
     },
     {
       "path": "cap04/arquivos.md",
@@ -586,8 +586,8 @@
     {
       "path": "cap04/atividades-complementares.md",
       "role": "pagina_fonte",
-      "bytes": 3742,
-      "sha256": "4e714f44d0cf0f9a4343b5edee0f9422bf175dfcea5f904283ccf4406a2ffa67"
+      "bytes": 3739,
+      "sha256": "a55391dece01297a9dcd29d31a572d7229a661978801327ae1c362971aa0b5d8"
     },
     {
       "path": "cap04/ficha-p04.md",
@@ -748,20 +748,20 @@
     {
       "path": "cap08/arquivos.md",
       "role": "pagina_fonte",
-      "bytes": 1328,
-      "sha256": "b9f3ecc82021b2c5f38d111dff4f8f3509b9d0461f98237bdd4c5884a75a048e"
+      "bytes": 1322,
+      "sha256": "5ef605455d1b13c4dbab376e28c5779603c20c6a7a90b95542efb24f4e432154"
     },
     {
       "path": "cap08/atividades-complementares.md",
       "role": "pagina_fonte",
-      "bytes": 3605,
-      "sha256": "e0a375b8d977e599dd99eee68e548550ead55c7f26eabe92ad6d51aaaf3ef496"
+      "bytes": 3592,
+      "sha256": "4f79160fecfaecaff448290969b43b8f49284edc98d3196a2359f1e0201bacb1"
     },
     {
       "path": "cap08/ficha-p08.md",
       "role": "pagina_fonte",
-      "bytes": 3446,
-      "sha256": "03579ebea38b5a859a557191760be5c4f186603f5aabf094bbaa53e0bf52958b"
+      "bytes": 3442,
+      "sha256": "69501b84dbdb1ae4786142bdfcda9a316481704d1887ead4c661a18943f83483"
     },
     {
       "path": "cap08/p08-01.md",
@@ -772,20 +772,20 @@
     {
       "path": "cap08/p08-02.md",
       "role": "pagina_fonte",
-      "bytes": 1350,
-      "sha256": "e9d2ae6e8b39e4001a444d41c83bb55981a3866d355c716697d546f8aed2a6b7"
+      "bytes": 1376,
+      "sha256": "6c0210352050056b915a57255a0e398924437c2cca9be85920841f8a65cb45e5"
     },
     {
       "path": "cap08/p08-03.md",
       "role": "pagina_fonte",
-      "bytes": 1732,
-      "sha256": "cf86a47f9ab05c2263eb915cc60767fe1527d6af2028ef9672981cfb1a615ce3"
+      "bytes": 1731,
+      "sha256": "f1f4fc5d090d3a0505b24bfc2ceebdeb9bc82bfe29daf888e2f968de9a8bd4aa"
     },
     {
       "path": "cap08/p08-04.md",
       "role": "pagina_fonte",
-      "bytes": 1123,
-      "sha256": "629da3d0e39f8ecc33945c872d5c2d1b6158a94a075d4d1f2a232371e922f360"
+      "bytes": 1134,
+      "sha256": "b9a529f3088429deebac8c94d08c733b2a3d8a2c57ab0f0604cdde9e3bfa9938"
     },
     {
       "path": "cap09/arquivos.md",

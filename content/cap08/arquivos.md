@@ -12,7 +12,7 @@ Entrega principal: conjunto, arranjo inicial e revisão 01. Diagnóstico e varia
 - [P08.1 — Produza a representação do conjunto](p08-01.md)
 - [P08.2 — Primeiro ensaio com blocos](p08-02.md)
 - [P08.3 — Prepare o módulo para reutilização](p08-03.md)
-- [P08.4 — Insira e identifique as três ocorrências](p08-04.md)
+- [P08.4 — Insira e identifique as três caixas](p08-04.md)
 
 - [Ficha P08](ficha-p08.md)
 

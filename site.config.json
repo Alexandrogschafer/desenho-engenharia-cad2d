@@ -231,7 +231,7 @@
       ]
     },
     "arquivos/cap03/referencias/P03_orientado_referencia.dxf": {
-      "titulo": "Referência: perfil orientado",
+      "titulo": "Referência: perfil",
       "descricao": "Perfil de 140 × 60 mm com dois segmentos horizontais, dois arcos de raio 30 mm e dois furos de raio 6 mm.",
       "usadoEm": [
         "P03.3",
@@ -972,10 +972,10 @@
           "codigo": "P08.2",
           "slug": "p08-02",
           "fonte": "cap08/p08-02.md",
-          "resumo": "Faça um primeiro ensaio com blocos: crie, insira e mova ocorrências.",
-          "objetivo": "Distinguir a definição do bloco de suas ocorrências e mover uma inserção sem editar a definição.",
+          "resumo": "Faça um primeiro ensaio com blocos: crie um bloco, insira-o e mova uma das inserções.",
+          "objetivo": "Distinguir a definição do bloco de suas inserções e mover uma inserção sem editar a definição.",
           "partida": [],
-          "resultado": "Duas ocorrências do bloco ENSAIO_40X20, uma delas deslocada, sem cópia remanescente.",
+          "resultado": "Duas inserções do bloco ENSAIO_40X20, uma delas deslocada, sem cópia remanescente.",
           "arquivo": "Use um desenho de rascunho, em milímetros. Não é preciso baixar nada.",
           "origem": "Desenho de rascunho"
         },
@@ -984,7 +984,7 @@
           "slug": "p08-03",
           "fonte": "cap08/p08-03.md",
           "resumo": "Construa o módulo de 200 × 150 mm e crie o bloco MOD_200X150 no arquivo-base.",
-          "objetivo": "Preparar um módulo para reutilização, com ponto de referência definido e sem ocorrência remanescente.",
+          "objetivo": "Preparar um módulo para reutilização, com ponto de referência definido e sem inserção remanescente.",
           "partida": [
             "arquivos/cap08/entradas/P08_base.dxf"
           ],
@@ -996,8 +996,8 @@
           "codigo": "P08.4",
           "slug": "p08-04",
           "fonte": "cap08/p08-04.md",
-          "resumo": "Insira três ocorrências do módulo e identifique-as com M01, M02 e M03.",
-          "objetivo": "Posicionar ocorrências por deslocamento a partir de um mesmo ponto e conferir fator, rotação e identificação.",
+          "resumo": "Insira o módulo três vezes e identifique as inserções com M01, M02 e M03.",
+          "objetivo": "Posicionar inserções por deslocamento a partir de um mesmo ponto e conferir fator, rotação e identificação.",
           "partida": [],
           "resultado": "Três inserções de 200 × 150 mm, com os rótulos M01, M02 e M03, na faixa e nas posições pedidas.",
           "arquivo": "Continue no **P08_arranjo.dxf**, preparado no P08.3.",
