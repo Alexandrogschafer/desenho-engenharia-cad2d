@@ -16,194 +16,194 @@
     {
       "path": "arquivos/cap02/referencias/P02_placa_central_referencia.dxf",
       "role": "referencia_para_comparacao",
-      "bytes": 18974,
-      "sha256": "f04acdac627ea088dbed3d8aba8386faf9632126ff5b635ee1c8c78e5bff0c0e"
+      "bytes": 15896,
+      "sha256": "f6c47b898ed9e126337dd0ac475f5a585a1eb316665da50286a565540d9c752c"
     },
     {
       "path": "arquivos/cap02/referencias/P02_primeiros_tracados_referencia.dxf",
       "role": "referencia_para_comparacao",
-      "bytes": 19158,
-      "sha256": "c5c0731a4e59f746f92f6784df06015ef637b50b66bd6c251109b38733823c2c"
+      "bytes": 16081,
+      "sha256": "6b4caacea67ab7dc7184718cb2cb964b13a8490eaea7a0114f44da16b05a8c36"
     },
     {
       "path": "arquivos/cap03/entradas/P03_para_revisar.dxf",
       "role": "entrada",
-      "bytes": 19319,
-      "sha256": "6f39728be3345a927725bf5686c6d59fb1b48d43473bddd4bf4b9354f69f0666"
+      "bytes": 16215,
+      "sha256": "b72f3295d760dc7fde85f9564fab9099f52694bcb67b8e11a2fb70c67958191a"
     },
     {
       "path": "arquivos/cap03/referencias/P03_orientado_referencia.dxf",
       "role": "referencia_para_comparacao",
-      "bytes": 19317,
-      "sha256": "6831517ccac60a74f112cd8f06518ee5928bc2564a30201ec23a99f17779ed56"
+      "bytes": 16213,
+      "sha256": "413172caca4ad6b6e2c7962dacb5106f0af036d482b76deb345046545aefb7ed"
     },
     {
       "path": "arquivos/cap03/referencias/P03_variante_referencia.dxf",
       "role": "referencia_para_comparacao",
-      "bytes": 19317,
-      "sha256": "e773ff0b78a320e7c614af1f38e8c5127e31da6200efffc3bce15dcb382a21d4"
+      "bytes": 16214,
+      "sha256": "16cf152527378fd36b0ef4546d3ee3d9ebae529eb32f48c4bced9b7d7e1badca"
     },
     {
       "path": "arquivos/cap04/entradas/P04_base.dxf",
       "role": "entrada",
-      "bytes": 19113,
-      "sha256": "4032ef6afcaa757f58f3abd87fa3ea52f7006add107c2e84cf29e9b7f9eec9fd"
+      "bytes": 16008,
+      "sha256": "701cf7caff9fbb457fc89829d4ccb04681426c4eb3872b0825dced8918db3412"
     },
     {
       "path": "arquivos/cap04/entradas/P04_para_organizar.dxf",
       "role": "entrada",
-      "bytes": 20386,
-      "sha256": "e3dfc80536a6b2cfc426c08865af2d7a9e3c116326aff700ddc9a1526e9b845f"
+      "bytes": 17079,
+      "sha256": "341b2a845913b11af1c5dc9df796443a54cbd7a360474ed34ddcebd52c7f985d"
     },
     {
       "path": "arquivos/cap04/referencias/P04_organizada_referencia.dxf",
       "role": "referencia_para_comparacao",
-      "bytes": 19977,
-      "sha256": "3b936f76963dff17dfb3a8bddcf8ec818980a0de08e7fe596a87713bfeef75ae"
+      "bytes": 16740,
+      "sha256": "8f8ae0536b8ad88f26f1facdbe3f37c930234b51c76e0d66da108e4790638a17"
     },
     {
       "path": "arquivos/cap04/referencias/P04_revisao01_referencia.dxf",
       "role": "referencia_para_comparacao",
-      "bytes": 19977,
-      "sha256": "9e539e3cbd115a773be5cb441f9fea6bd788dbc994a204ad6cee851abf65f23f"
+      "bytes": 16740,
+      "sha256": "c50f47a4652eaca56d82a2d0737170bdbd05d4ad03c938fb818c6fa19b870b35"
     },
     {
       "path": "arquivos/cap04/referencias/P04_variante_referencia.dxf",
       "role": "referencia_para_comparacao",
-      "bytes": 19981,
-      "sha256": "174745deb25879a1ef39c9b1484329bf2dc302b78a5b2e802a10d8589fc9fa81"
+      "bytes": 16761,
+      "sha256": "d20de8ffd53b2b3dee1069033540bb3478336663207cde0c3ecd08f2f9f48e98"
     },
     {
       "path": "arquivos/cap04/referencias/P04_variante_rev01_referencia.dxf",
       "role": "referencia_para_comparacao",
-      "bytes": 19981,
-      "sha256": "6d3ff6f7cd48284619a288a51c819e6878fdcd24057f17c209f7e937166c529d"
+      "bytes": 16761,
+      "sha256": "987d9e930bfb6f85b61074734395aa850eef9a45102711455f05d7f63b66f4fc"
     },
     {
       "path": "arquivos/cap05/entradas/P05_para_revisar.dxf",
       "role": "entrada",
-      "bytes": 21869,
-      "sha256": "8fabcf15b7f638c1048fa427f9c36e77ab8a1a274080eb82f2b2666916e792e7"
+      "bytes": 18369,
+      "sha256": "45a39b8367d80277eeaa82175068da362f98910594fd2e1ea7384bbd12802418"
     },
     {
       "path": "arquivos/cap05/referencias/P05_orientado_referencia.dxf",
       "role": "referencia_para_comparacao",
-      "bytes": 21869,
-      "sha256": "4e0d7d79be3aecf7e3ff6ea0ae3b842822a89ad2cabc2736211b5d0854070a23"
+      "bytes": 18369,
+      "sha256": "0bf9b68d513f7c5a3552653d14600a250b15070db477956b7fd1e409c7a757e0"
     },
     {
       "path": "arquivos/cap05/referencias/P05_variante_referencia.dxf",
       "role": "referencia_para_comparacao",
-      "bytes": 21878,
-      "sha256": "f637256ab315b9bcc10c482e6255ef961e3b7e9f2932940e99be89d6fc59d066"
+      "bytes": 18376,
+      "sha256": "13454cc1dd225f07a0487aa697576aec8250298f0ebf9846944284fd3351f140"
     },
     {
       "path": "arquivos/cap06/entradas/P06_base.dxf",
       "role": "entrada",
-      "bytes": 25793,
-      "sha256": "a2e9fd2cf82b12b09a961da09653108cf8a931315e876a2d7331cbd3a08d65e3"
+      "bytes": 22035,
+      "sha256": "a07c7cbd8219613bed6aebb7329ad2a6ed1b6ec07d77440cfebcd1669a2d67a7"
     },
     {
       "path": "arquivos/cap06/entradas/P06_para_revisar.dxf",
       "role": "entrada",
-      "bytes": 27829,
-      "sha256": "e869017634fdccffcc45817c5073b447de2acfda22c8064a6a6618e1205d5f7e"
+      "bytes": 23693,
+      "sha256": "82d59c5a0a81c53f4bffe01f17fa405a64dad1007d734850dd2259712d122593"
     },
     {
       "path": "arquivos/cap06/referencias/P06_orientado_referencia.dxf",
       "role": "referencia_para_comparacao",
-      "bytes": 26923,
-      "sha256": "5b575b31ebdffcbcbd25f632c65fb1df3ac86ae9c906134cc8e51cfe00f77db2"
+      "bytes": 22953,
+      "sha256": "a4fa50b77f9e54ef4ed0238794ebd3c85d15f1f9d712189d0f197017808ae06c"
     },
     {
       "path": "arquivos/cap06/referencias/P06_variante_referencia.dxf",
       "role": "referencia_para_comparacao",
-      "bytes": 26926,
-      "sha256": "b5c46c7ee4c786ce0eee7f353b3b421593e34feb5eda277f645c354304f37dfe"
+      "bytes": 22969,
+      "sha256": "d88480b5c9832b22faa425a83af25bb7d9dea9fdd9111ad847000db43c1a0070"
     },
     {
       "path": "arquivos/cap07/entradas/P07_base.dxf",
       "role": "entrada",
-      "bytes": 22100,
-      "sha256": "e49d225e12e9877d31066ad864eb16e3468746cc8e476118ad2dd427fdb1af38"
+      "bytes": 18497,
+      "sha256": "19dae209b6f11feb5942ce8634144e5737dc6144b6e0c21d02268fd660735893"
     },
     {
       "path": "arquivos/cap07/entradas/P07_para_revisar.dxf",
       "role": "entrada",
-      "bytes": 34548,
-      "sha256": "a919ea56ca64e49a9c418cd9d832ef34c15d2eca63429ab9a07b73cad256a246"
+      "bytes": 28938,
+      "sha256": "7d6a341b41de2ec9f443276145b1ce11464d84ae99fe15bc7fd99c7a9fe4a375"
     },
     {
       "path": "arquivos/cap07/referencias/P07_orientado_referencia.dxf",
       "role": "referencia_para_comparacao",
-      "bytes": 36574,
-      "sha256": "c98bbcec16182f044be99264b77aae88923b6dc475c1267da7fef063e62be7e9"
+      "bytes": 30630,
+      "sha256": "c13b160fe36ca0a6c8d63c4ebfa65a1f81b6479e240d802300809ccae2942557"
     },
     {
       "path": "arquivos/cap07/referencias/P07_variante_referencia.dxf",
       "role": "referencia_para_comparacao",
-      "bytes": 36568,
-      "sha256": "6300c44b356f92ff93b0ebdaaa5b480dd925c6cd1369c545c692e3103fa748d8"
+      "bytes": 30625,
+      "sha256": "0f7fd3af91e1360dc7297894e4b40d41699febc8b471cd54d8191caa9bc2067d"
     },
     {
       "path": "arquivos/cap08/entradas/P08_base.dxf",
       "role": "entrada",
-      "bytes": 20365,
-      "sha256": "5d2b1a783f062d9ba2f7e23bd051a4eba23ab25babdf4dcc473edff70badee96"
+      "bytes": 17304,
+      "sha256": "644b330dee301464b911f351f2746ac00fabef68b7bf90829087a52036e17306"
     },
     {
       "path": "arquivos/cap08/entradas/P08_para_revisar.dxf",
       "role": "entrada",
-      "bytes": 22327,
-      "sha256": "2ebf510947227b2ff4238fa3f387f0fe35b9169eb407aa4cae7010a8758bc2a3"
+      "bytes": 18948,
+      "sha256": "cc682c05c33e6e06ab888138d38adf9f985dc2caa73cfe5c0b1fcccc52a6e1e8"
     },
     {
       "path": "arquivos/cap08/referencias/P08_arranjo_referencia.dxf",
       "role": "referencia_para_comparacao",
-      "bytes": 22303,
-      "sha256": "6d4106861de9e3f6a6546542b8d6a209379ef63ad8c82068f96e01474534ced9"
+      "bytes": 18928,
+      "sha256": "b9470617f0457fe74cf658a1f68724bc366ca97546d6cd44410b95daaf399bc1"
     },
     {
       "path": "arquivos/cap08/referencias/P08_arranjo_rev01_referencia.dxf",
       "role": "referencia_para_comparacao",
-      "bytes": 22303,
-      "sha256": "129da68595dbe2e83c839a65def3547348cc278dcbe999687502adb8ad02052e"
+      "bytes": 18928,
+      "sha256": "3e2d6393160de69f903e4c4e7dc18cfab5ee9c2f17ca68337aadcc7b839bb75d"
     },
     {
       "path": "arquivos/cap08/referencias/P08_conjunto_referencia.dxf",
       "role": "referencia_para_comparacao",
-      "bytes": 22710,
-      "sha256": "7c51e749cb36a2c98209e0f811bcdc9791e13d32de1127ebca650f6d9ae34c79"
+      "bytes": 19278,
+      "sha256": "2954e9b2cfe16d132f6f9cf7687cea7bbc222db02e33d22dc5b0c954d42dce62"
     },
     {
       "path": "arquivos/cap08/referencias/P08_modulo_200x150.dxf",
       "role": "referencia_para_comparacao",
-      "bytes": 19004,
-      "sha256": "15c08e54124b8cee43ed29d79e16182141e721cc78d2158916f766e50c56ecc2"
+      "bytes": 15924,
+      "sha256": "7049bcf05f97d018bd601f708f9922cf7b49c77947a756f4f310b6789c424d9b"
     },
     {
       "path": "arquivos/cap08/referencias/P08_variante_referencia.dxf",
       "role": "referencia_para_comparacao",
-      "bytes": 22312,
-      "sha256": "facceec37676792e309e2f8f89c5818dbfb9dc8a3625cbb2423287ca013275c7"
+      "bytes": 18921,
+      "sha256": "8d79c7bd52d39c504df5544e51318f394966d0ad766bf25e0bfaaccf24f1b9d8"
     },
     {
       "path": "arquivos/cap09/entradas/P09_modelo_A3_1_5.dxf",
       "role": "entrada",
-      "bytes": 37153,
-      "sha256": "046305a5dce5f5697fd9f2eb0e954df55269d63ed5b57071348c6ecbbf75ecf2"
+      "bytes": 31496,
+      "sha256": "83086d43d63a137b65f0c98151f3f781fb0d1476a7546297889d18625434605a"
     },
     {
       "path": "arquivos/cap09/entradas/P09_modelo_A4_1_1.dxf",
       "role": "entrada",
-      "bytes": 32109,
-      "sha256": "4cc19110852d31d2dbb9c61e288854b76d1c457014fc67ac620d1af652d10675"
+      "bytes": 26873,
+      "sha256": "efd56a586a7aae780dedfc4db09165e2cf2f9a67fb4f9562fde71ee664250dc2"
     },
     {
       "path": "arquivos/cap09/entradas/P09_modelo_A4_1_2.dxf",
       "role": "entrada",
-      "bytes": 32110,
-      "sha256": "ccf910ce3b4281b5aafc249bf1b47fbfef28ec4bf5aad6f86ce3c1b68b8eca44"
+      "bytes": 26872,
+      "sha256": "30e6d5db35ce1730aac03067396dad8c7fe642cebc7cad53be8f5bf78c6626d6"
     },
     {
       "path": "arquivos/cap09/pdf/P09_folhas_de_referencia_e_revisao.pdf",
@@ -214,32 +214,32 @@
     {
       "path": "arquivos/cap09/referencias/P09_A3_1_5_referencia.dxf",
       "role": "referencia_para_comparacao",
-      "bytes": 40826,
-      "sha256": "f8acfa9e1f8feaccd7d9b3206eff902da991c6a94dc0172f53117d4fbdd27aa2"
+      "bytes": 34423,
+      "sha256": "d6d0b14313105a13050e406c82f75ebd0cddb70df470db85c3ef1cff5dc3b29f"
     },
     {
       "path": "arquivos/cap09/referencias/P09_A4_1_1_referencia.dxf",
       "role": "referencia_para_comparacao",
-      "bytes": 61002,
-      "sha256": "f9cc27271d73fa272e1565d8d0e37ee4b2ebc13f8aa5539407e61a05707db777"
+      "bytes": 51017,
+      "sha256": "74dfd8883dbb79154a53f8b9193cc2f0bd985e7ec90110ab61e17616b8f8ae00"
     },
     {
       "path": "arquivos/cap09/referencias/P09_A4_1_2_referencia.dxf",
       "role": "referencia_para_comparacao",
-      "bytes": 61181,
-      "sha256": "cd5bb16e7ddbccb3dfc8ff1d454194f212ecafb65364f1b9282900d77a5b4ee3"
+      "bytes": 51194,
+      "sha256": "b6e9299049b06af056dd653e7de8bf1800bdb4cbd6f1365705cf854202b4a0db"
     },
     {
       "path": "arquivos/cap09/referencias/P09_detalhe_5_1_referencia.dxf",
       "role": "referencia_para_comparacao",
-      "bytes": 47146,
-      "sha256": "6b0b47dc20daf18abbfba1734f6f7f098d9ca8c99090d9927569235b04fbce2e"
+      "bytes": 39780,
+      "sha256": "0d5068ae986dc26a357ed9bcdb0831abf9808db465f501e452a3154998912573"
     },
     {
       "path": "arquivos/cap10/entradas/D10-PL01_R01.dxf",
       "role": "entrada",
-      "bytes": 51300,
-      "sha256": "4727e5971a865c007c4b2f907613240b3eea2454e01f75cba8c90acf6faf39ca"
+      "bytes": 43493,
+      "sha256": "46c2502619ecaa9b0a06be0821c8485ec06a2a167755c7dc761acc1aa9176c93"
     },
     {
       "path": "arquivos/cap10/entradas/MANIFESTO_RECEBIDO.json",
@@ -268,8 +268,8 @@
     {
       "path": "arquivos/cap10/referencias/D10-PL01_R01_referencia.dxf",
       "role": "referencia_para_comparacao",
-      "bytes": 57149,
-      "sha256": "6687c936ce6e9fa7f94d92aad5c26a5ad149f16cf40c58ecd05cb10b3e970eb6"
+      "bytes": 50828,
+      "sha256": "4f0579c716a58576940f0c6d5a10eb9082af4dc8df6f7cb059cefd3ad8c89477"
     },
     {
       "path": "arquivos/cap10/referencias/MANIFESTO_REFERENCIA.json",
@@ -508,14 +508,14 @@
     {
       "path": "cap02/p02-01.md",
       "role": "pagina_fonte",
-      "bytes": 3811,
-      "sha256": "5872ae6935073042dad544e78f0f5d5821ff7a0e6e995d5915b3694f4c8f20f9"
+      "bytes": 4028,
+      "sha256": "d1ba2c0775dcbd305587763bfe9f93bb8620d46b0cd0c0fd26ee3f54426de6b6"
     },
     {
       "path": "cap02/p02-02.md",
       "role": "pagina_fonte",
-      "bytes": 2277,
-      "sha256": "dbec9263b2e8f7b3ab6117694e9e93dde8f61e9af65a1459aab8e65e7f72d9fa"
+      "bytes": 2466,
+      "sha256": "3928f038f12821c5d040c4d8780e15e1e4d1e837e64780bc2c8eac0550378312"
     },
     {
       "path": "cap02/p02-03.md",
@@ -550,8 +550,8 @@
     {
       "path": "cap03/p03-01.md",
       "role": "pagina_fonte",
-      "bytes": 1917,
-      "sha256": "9e746a203b1d8093e628137bff33e2362d5a8c6fc6a91648f50dd1a66e062957"
+      "bytes": 2334,
+      "sha256": "3677b1d790e93a9ec6187dc4c26562ccc09a3958a3e81bcbce2a31146e8d5459"
     },
     {
       "path": "cap03/p03-02.md",
@@ -682,8 +682,8 @@
     {
       "path": "cap06/p06-01.md",
       "role": "pagina_fonte",
-      "bytes": 1438,
-      "sha256": "327705dfcb8aa3a952069296fcd6e755af9d7bd93a7a558ce65829500191ee22"
+      "bytes": 1582,
+      "sha256": "559a10569697675b703003ac6212ccefed236577c1f73080b7d1a0670f57b116"
     },
     {
       "path": "cap06/p06-02.md",
@@ -724,8 +724,8 @@
     {
       "path": "cap07/p07-01.md",
       "role": "pagina_fonte",
-      "bytes": 1738,
-      "sha256": "3d1071fa1174dce0a60215aa086339eafc45c896fcaa8bc5ff92c33e66470263"
+      "bytes": 1820,
+      "sha256": "9d4851844a5540eb817f7cc2bc2afac3cfd6ab40cd394a8545447ccea1534eae"
     },
     {
       "path": "cap07/p07-02.md",
@@ -736,14 +736,14 @@
     {
       "path": "cap07/p07-03.md",
       "role": "pagina_fonte",
-      "bytes": 1163,
-      "sha256": "5da7c1579c1d319296a648167080e0f02940bad65d01193e824cfb12b0fc694b"
+      "bytes": 1188,
+      "sha256": "92770f954e7a45f1d960380d652dac2c17b5b54dd1182294b88307dcabd62e78"
     },
     {
       "path": "cap07/p07-04.md",
       "role": "pagina_fonte",
-      "bytes": 1266,
-      "sha256": "178ad4500966393d192ba2118b5e6dd1fc1b8824e340156e51f4b9ee92f9b63b"
+      "bytes": 1588,
+      "sha256": "8aa529197cc565bf5abc060a654a3212f47c5aa2a1e61bba000024ddcba1ebab"
     },
     {
       "path": "cap08/arquivos.md",
@@ -784,8 +784,8 @@
     {
       "path": "cap08/p08-04.md",
       "role": "pagina_fonte",
-      "bytes": 1134,
-      "sha256": "b9a529f3088429deebac8c94d08c733b2a3d8a2c57ab0f0604cdde9e3bfa9938"
+      "bytes": 1210,
+      "sha256": "d10107e1f774817b161001fd10f42efddf8cc4bf81cc6652f5659f0dae5a3ca7"
     },
     {
       "path": "cap09/arquivos.md",
@@ -808,20 +808,20 @@
     {
       "path": "cap09/p09-01.md",
       "role": "pagina_fonte",
-      "bytes": 6291,
-      "sha256": "cfee504c1274092c6bdbd47f64f17bc634f1fb77bdbde6c27d551da0af7549be"
+      "bytes": 6456,
+      "sha256": "ae39df6f2078a53eefda165048c4957aae380b9fc90bed7af7d1f187597cc708"
     },
     {
       "path": "cap09/p09-02.md",
       "role": "pagina_fonte",
-      "bytes": 1680,
-      "sha256": "92141ea4bcada803cca7b552dfe2ae1c9e58ccbfe82a6c5bee9639a7a0d0347f"
+      "bytes": 1749,
+      "sha256": "bd689586b5aa9a639770313c588c455b37686aef7ecf8a1a7b7762353a2323ed"
     },
     {
       "path": "cap09/p09-03.md",
       "role": "pagina_fonte",
-      "bytes": 1667,
-      "sha256": "e1021fda29b0061de711b04aea9ab2d671bf255f982ca62201e88b4fb3c8d545"
+      "bytes": 2165,
+      "sha256": "e91c9df6f1d5cce5f2925bca1aa5b2acec6fd7ee91ae4fcc121d00525b4d48d7"
     },
     {
       "path": "cap09/p09-04.md",
