@@ -8,7 +8,7 @@ Abra uma cópia de `P08_para_revisar.dxf`, que deveria atender ao arranjo inicia
 
 ![Figura de apoio Arranjo recebido](../assets/cap08/P08_arranjo_para_revisar.svg)
 
-**Figura de apoio** Um fator de inserção incorreto pode tornar a ocorrência quase invisível; uma posição incorreta pode violar a região reservada, mesmo com o tamanho certo. As cores e a anotação orientam a leitura do exercício.
+**Figura de apoio** Um fator de inserção incorreto pode tornar a ocorrência quase invisível; uma posição incorreta pode violar a faixa reservada, mesmo com o tamanho certo. As cores e a anotação orientam a leitura do exercício.
 
 Compare definição e inserção. Verifique fatores, dimensões efetivas, referência de posição e identificação. Corrija as ocorrências, preservando o tipo geométrico correto. Salve como `P08_corrigido.dxf` e registre cada problema e sua conferência posterior.
 

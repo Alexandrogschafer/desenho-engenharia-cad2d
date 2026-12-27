@@ -10,7 +10,7 @@ Método de disposição adotado: ____________________
 
 Por que a frontal adotada é informativa para este componente? ____________________
 
-Por que a lateral direita alcança a altura máxima, embora a região mais próxima seja mais baixa? ____________________
+Por que a lateral direita alcança a altura máxima, embora a parte mais próxima seja mais baixa? ____________________
 
 O que a frontal isolada não informa? ____________________
 
@@ -61,9 +61,9 @@ Arquivo: ____________________
 | Largura total | | |
 | Profundidade | | |
 | Altura máxima | | |
-| Largura da região alta | | |
-| Largura da região baixa | | |
-| Altura da região baixa | | |
+| Largura da parte alta | | |
+| Largura da parte baixa | | |
+| Altura da parte baixa | | |
 
 Qual par de vistas usaria e por quê? ____________________
 

@@ -4,9 +4,9 @@ Este material reúne questões de fechamento, aprofundamentos e orientações de
 
 ## Aprofundamento — revise a representação recebida
 
-Abra uma cópia de `P06_para_revisar.dxf`. O arquivo contém os mesmos contornos do exemplo e duas regiões hachuradas indevidamente no corte. A seção está disponível como comparação.
+Abra uma cópia de `P06_para_revisar.dxf`. O arquivo contém os mesmos contornos do exemplo e duas áreas hachuradas indevidamente no corte. A seção está disponível como comparação.
 
-Identifique cada região, explique por que ela não deve receber hachura e registre sua relação com o plano e a direção de observação. Corrija apenas o necessário e salve como `P06_corrigido.dxf`.
+Identifique cada área, explique por que ela não deve receber hachura e registre sua relação com o plano e a direção de observação. Corrija apenas o necessário e salve como `P06_corrigido.dxf`.
 
 Depois, confira se o preenchimento correto da base foi preservado. Apagar todas as hachuras removeria os erros, mas também eliminaria a indicação de material interceptado pedida no exercício.
 

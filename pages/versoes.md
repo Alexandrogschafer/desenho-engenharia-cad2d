@@ -4,6 +4,7 @@
 
 - Novo layout, com busca pelo código do livro na página inicial.
 - Roteiros reescritos em etapas numeradas e textos mais curtos. As medidas, as coordenadas e os arquivos não mudaram.
+- Roteiro P02.1: corrigida a descrição das áreas da tela. O zoom e a grade ficam na área 1; os controles dos painéis, na área 6.
 - Figuras dos roteiros sem número, para não confundir com a numeração do livro.
 
 ## Versão 0.2, de 26/12/2026

@@ -49,7 +49,7 @@ Como confirmou que o furo é um limite interno da hachura? ____________________
 
 Arquivo corrigido: ____________________
 
-| Região hachurada indevidamente | Relação com o plano | Correção | Como conferiu a preservação do material corretamente hachurado |
+| Área hachurada indevidamente | Relação com o plano | Correção | Como conferiu a preservação do material corretamente hachurado |
 |---|---|---|---|
 | | | | |
 | | | | |

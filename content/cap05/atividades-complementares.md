@@ -12,7 +12,7 @@ Corrija e salve como `P05_corrigido.dxf`. Preserve as partes que já atendem ao 
 
 ## Aprofundamento — resolva uma nova condição
 
-Um segundo componente também é prismático e possui um degrau constante em toda a profundidade. Seus dados são: largura **100 mm**, profundidade **60 mm**, altura máxima **50 mm**, região alta à esquerda com largura **40 mm** e região baixa à direita com altura **25 mm**. Não há outras características.
+Um segundo componente também é prismático e possui um degrau constante em toda a profundidade. Seus dados são: largura **100 mm**, profundidade **60 mm**, altura máxima **50 mm**, parte alta à esquerda com largura **40 mm** e parte baixa à direita com altura **25 mm**. Não há outras características.
 
 Construa frontal, superior e lateral direita em primeiro diedro, usando ponto inicial livre e espaços de apresentação escolhidos por você. Mantenha as correspondências. Salve como `P05_variante.dxf`.
 

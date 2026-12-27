@@ -111,7 +111,7 @@
       "legenda": "proxima"
     },
     "assets/cap02/P02_interface_portugues_v2_2_1_5_numerada.svg": {
-      "alt": "Captura da janela do LibreCAD em português com sete regiões numeradas: menus e barras de ferramentas, ferramentas de desenho e edição, área de desenho, árvore de camadas, linha de comando, barras de captura e visualização e barra de status.",
+      "alt": "Captura da janela do LibreCAD em português com sete áreas numeradas: menus e barras de ferramentas, ferramentas de desenho e edição, área de desenho, árvore de camadas, linha de comando, barras de captura e visualização e barra de status.",
       "legenda": "proxima"
     },
     "assets/cap02/P02_barras_em_detalhe.svg": {
@@ -125,7 +125,7 @@
       "alt": "Segmento vertical PQ de 60 milímetros e, à sua direita, a semicircunferência de raio 30 milímetros com centro no ponto médio de PQ, ligando P a Q."
     },
     "assets/cap06/P06_ensaio_material_vazio.svg": {
-      "alt": "Retângulo de 100 por 40 milímetros com uma circunferência de raio 10 em seu interior, indicando a região entre os dois contornos que será hachurada."
+      "alt": "Retângulo de 100 por 40 milímetros com uma circunferência de raio 10 em seu interior, indicando a área entre os dois contornos que será hachurada."
     },
     "assets/cap06/P06_plano_setas_resultado.svg": {
       "alt": "Duas vistas superiores com o mesmo plano de corte A-A: na primeira, as setas apontam para o fundo e o corte mostra o ressalto; na segunda, apontam para a frente e o ressalto não aparece. Ao lado de cada vista, o corte resultante."
@@ -624,9 +624,9 @@
           "slug": "p02-01",
           "fonte": "cap02/p02-01.md",
           "resumo": "Reconheça a área de trabalho do LibreCAD e as barras que serão usadas primeiro.",
-          "objetivo": "Localizar as regiões da interface e distinguir menus, barras de ferramentas e painéis.",
+          "objetivo": "Localizar as áreas da interface e distinguir menus, barras de ferramentas e painéis.",
           "partida": [],
-          "resultado": "Você reconhece as sete regiões da tela, e o arquivo P02_tracados.dxf está salvo e sem traços.",
+          "resultado": "Você reconhece as sete áreas da tela, e o arquivo P02_tracados.dxf está salvo e sem traços.",
           "arquivo": "Crie **P02_tracados.dxf** neste roteiro.",
           "origem": "Cria P02_tracados.dxf"
         },
@@ -827,9 +827,9 @@
           "slug": "p06-01",
           "fonte": "cap06/p06-01.md",
           "resumo": "Ensaie a ferramenta de hachura entre um retângulo e uma circunferência.",
-          "objetivo": "Aplicar hachura a uma região com um limite externo e um interno, sem preencher o furo.",
+          "objetivo": "Aplicar hachura a uma área com um limite externo e um interno, sem preencher o furo.",
           "partida": [],
-          "resultado": "Região entre o retângulo de 100 × 40 mm e a circunferência de raio 10 mm hachurada, com o interior da circunferência vazio.",
+          "resultado": "Área entre o retângulo de 100 × 40 mm e a circunferência de raio 10 mm hachurada, com o interior da circunferência vazio.",
           "arquivo": "Use um desenho de rascunho, em milímetros. Não é preciso baixar nada.",
           "origem": "Desenho de rascunho"
         },
