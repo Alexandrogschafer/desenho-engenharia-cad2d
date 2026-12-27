@@ -12,7 +12,7 @@ Organize o arquivo nas camadas propostas, remova a duplicação e as referência
 
 ## Aprofundamento — resolva uma variante com revisão
 
-Construa uma placa de **160 × 100 mm**, quatro furos de **diâmetro 12 mm** e centros a **20 mm das duas bordas mais próximas**. Crie o primeiro círculo e obtenha os demais por cópia. Organize contorno e furos nas camadas propostas.
+Construa uma placa de **160 × 100 mm**, quatro furos de **diâmetro 12 mm** e centros a **20 mm das duas bordas mais próximas**. Crie a primeira circunferência e obtenha as demais por cópia. Organize contorno e furos nas camadas propostas.
 
 Salve a versão inicial como `P04_variante.dxf`. Em seguida, produza a revisão 01: os centros ficarão a **25 mm das bordas laterais**, mantendo 20 mm das bordas inferior e superior. Preserve contorno e diâmetros.
 

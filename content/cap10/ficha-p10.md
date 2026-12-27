@@ -45,7 +45,7 @@ Campos da relação: documento, revisão, folha, unidade, escala, nomes/caminhos
 
 - Contorno 120 × 80 mm; centros locais (20,15), (95,15), (95,65), (20,65), todos com raio 5.
 - Sete indicações dimensionais: 20, 95, 120; 15, 65, 80; 4× Ø10. Geometria e origens das cotas conferidas, sem substituir valores para esconder divergências.
-- Eixos coerentes; quatro círculos, sem cópia indevida.
+- Eixos coerentes; quatro circunferências, sem cópia indevida.
 - Identificação D10-PL01, revisão 01, folha 1 de 1, mm e escala 1:2 coerentes entre os documentos.
 - Tabela mantém emissão 00 e registra alteração 01 com parte, descrição, responsável e data.
 - PDF A4 horizontal, uma página; largura física de representação 60 mm e altura 40 mm; conferir pelo procedimento do capítulo 9.

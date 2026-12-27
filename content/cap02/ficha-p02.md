@@ -21,7 +21,7 @@ Arquivo: ____________________
 | Conferência | Esperado | Encontrado | Como verificou |
 |---|---|---|---|
 | Contorno | 120 × 80 mm | | |
-| Quantidade de círculos | Um | | |
+| Quantidade de circunferências | Uma | | |
 | Raio | 5 mm | | |
 | Centro a cada borda vertical | 60 mm | | |
 | Centro a cada borda horizontal | 40 mm | | |

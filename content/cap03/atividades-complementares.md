@@ -10,7 +10,7 @@ Primeiro faça uma inspeção visual e registre sua hipótese. Depois examine o 
 
 Produza `P03_corrigido.dxf`. Você pode reconstruir a entidade incorreta usando os dados e as capturas já estudados. Não acrescente um pequeno segmento para disfarçar uma lacuna: o segmento original deve chegar ao ponto previsto e preservar seu comprimento.
 
-Depois da correção, repita as verificações afetadas. Ajustar a posição de um círculo exige conferir tanto seu centro quanto seu raio; reconstruir uma linha exige conferir os dois extremos. A correção não se encerra quando a imagem parece melhor.
+Depois da correção, repita as verificações afetadas. Ajustar a posição de uma circunferência exige conferir tanto seu centro quanto seu raio; reconstruir uma linha exige conferir os dois extremos. A correção não se encerra quando a imagem parece melhor.
 
 ## Aprofundamento — resolva uma nova condição
 

@@ -4243,13 +4243,13 @@ AcDbText
  10
 1160.0
  20
-216.5
+212.25
  30
 0.0
  40
 9.0
   1
-PROPRIETARIO / PROJETO
+PROPRIETÁRIO / PROJETO
 100
 AcDbText
   0
@@ -4273,7 +4273,7 @@ AcDbText
  40
 12.5
   1
-Projeto didatico do livro
+Projeto didático do livro
 100
 AcDbText
   0
@@ -4315,13 +4315,13 @@ AcDbText
  10
 1610.0
  20
-216.5
+212.25
  30
 0.0
  40
 9.0
   1
-TITULO
+TÍTULO
 100
 AcDbText
   0
@@ -4363,7 +4363,7 @@ AcDbText
  10
 1160.0
  20
-171.5
+167.25
  30
 0.0
  40
@@ -4393,7 +4393,7 @@ AcDbText
  40
 12.5
   1
-Representacao didatica
+Representação didática
 100
 AcDbText
   0
@@ -4435,13 +4435,13 @@ AcDbText
  10
 1460.0
  20
-171.5
+167.25
  30
 0.0
  40
 9.0
   1
-IDENTIFICACAO
+IDENTIFICAÇÃO
 100
 AcDbText
   0
@@ -4507,7 +4507,7 @@ AcDbText
  10
 1760.0
  20
-171.5
+167.25
  30
 0.0
  40
@@ -4579,13 +4579,13 @@ AcDbText
  10
 1910.0
  20
-171.5
+167.25
  30
 0.0
  40
 9.0
   1
-REVISAO
+REVISÃO
 100
 AcDbText
   0
@@ -4627,13 +4627,13 @@ AcDbText
  10
 1160.0
  20
-126.5
+122.25
  30
 0.0
  40
 9.0
   1
-RESP. CONTEUDO / AUTOR
+RESP. CONTEÚDO / AUTOR
 100
 AcDbText
   0
@@ -4657,7 +4657,7 @@ AcDbText
  40
 12.5
   1
-Equipe do livro
+Alexandro Schäfer
 100
 AcDbText
   0
@@ -4699,7 +4699,7 @@ AcDbText
  10
 1460.0
  20
-126.5
+122.25
  30
 0.0
  40
@@ -4729,7 +4729,7 @@ AcDbText
  40
 12.5
   1
-Equipe do livro
+Alexandro Schäfer
 100
 AcDbText
   0
@@ -4771,7 +4771,7 @@ AcDbText
  10
 1760.0
  20
-126.5
+122.25
  30
 0.0
  40
@@ -4801,7 +4801,7 @@ AcDbText
  40
 12.5
   1
-Nao verificado / nao aprovado
+Não verificado / não aprovado
 100
 AcDbText
   0
@@ -4819,7 +4819,7 @@ AcDbText
  10
 1160.0
  20
-81.5
+77.25
  30
 0.0
  40
@@ -4849,7 +4849,7 @@ AcDbText
  40
 12.5
   1
-Didatico; nao executar
+Didático; não executar
 100
 AcDbText
   0
@@ -4891,13 +4891,13 @@ AcDbText
  10
 1460.0
  20
-81.5
+77.25
  30
 0.0
  40
 9.0
   1
-EMISSAO
+EMISSÃO
 100
 AcDbText
   0
@@ -4963,7 +4963,7 @@ AcDbText
  10
 1660.0
  20
-81.5
+77.25
  30
 0.0
  40
@@ -5035,7 +5035,7 @@ AcDbText
  10
 1860.0
  20
-81.5
+77.25
  30
 0.0
  40
@@ -5113,31 +5113,7 @@ AcDbText
  40
 17.5
   1
-P09 - REFERENCIA DIDATICA PARA TESTE INTEGRAL
-100
-AcDbText
-  0
-TEXT
-  5
-A7
-330
-17
-100
-AcDbEntity
-  8
-TEXTOS
-100
-AcDbText
- 10
-125.0
- 20
-1330.0
- 30
-0.0
- 40
-12.5
-  1
-PDF gerado fora do LibreCAD; exportacao pelo aplicativo ainda a testar.
+P09 - MODELO DE PRANCHA DIDÁTICA
 100
 AcDbText
   0
@@ -5161,7 +5137,7 @@ AcDbText
  40
 17.5
   1
-INSERIR GEOMETRIA EM TAMANHO REAL; CONFIGURAR SAIDA 1:5
+INSERIR GEOMETRIA EM TAMANHO REAL; CONFIGURAR SAÍDA 1:5
 100
 AcDbText
   0

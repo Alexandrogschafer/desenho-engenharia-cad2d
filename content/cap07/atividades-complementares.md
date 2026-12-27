@@ -10,7 +10,7 @@ Abra uma cópia de `P07_para_revisar.dxf`. O arquivo deveria descrever a placa d
 
 **Figura de apoio** Representação do arquivo recebido. Compare dados geométricos, definição das dimensões e informação apresentada. A quantidade de cotas não prova, por si só, a suficiência.
 
-Localize o valor incompatível e a informação de posição ausente. Não utilize a régua sobre a imagem como evidência: confira as entidades, os pontos das cotas e os dados do enunciado. A mera presença dos círculos no arquivo não substitui uma informação dimensional que deveria ser entregue ao leitor.
+Localize o valor incompatível e a informação de posição ausente. Não utilize a régua sobre a imagem como evidência: confira as entidades, os pontos das cotas e os dados do enunciado. A mera presença das circunferências no arquivo não substitui uma informação dimensional que deveria ser entregue ao leitor.
 
 Corrija e salve como `P07_corrigido.dxf`. Registre o que alterou e como verificou que o desenho nominal permaneceu correto. Não redimensione a placa para fazê-la concordar com um rótulo errado.
 

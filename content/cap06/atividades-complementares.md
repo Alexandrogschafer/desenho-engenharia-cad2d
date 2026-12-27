@@ -14,7 +14,7 @@ Depois, confira se o preenchimento correto da base foi preservado. Apagar todas 
 
 O segundo corpo tem base de **120 × 80 × 50 mm** — largura, profundidade e altura. O furo passante acompanha a profundidade, tem **diâmetro 24 mm** e centro a **60 mm da esquerda e 25 mm da base**. O ressalto posterior é centralizado, tem largura **40 mm**, profundidade **20 mm** junto ao fundo e altura adicional **25 mm**.
 
-O plano B-B é paralelo à face frontal e fica a **40 mm dela**, com observação da frente para o fundo. Construa a seção e o corte em arquivo novo, usando os conhecimentos de linhas, círculos, referências e cópia já estudados. Indique o plano por uma vista superior e identifique os resultados. Para letras, use a ferramenta de texto, informando o conteúdo e o ponto de inserção; confira altura e legibilidade na prévia, usando os rótulos do arquivo-base como referência inicial de trabalho.
+O plano B-B é paralelo à face frontal e fica a **40 mm dela**, com observação da frente para o fundo. Construa a seção e o corte em arquivo novo, usando os conhecimentos de linhas, circunferências, referências e cópia já estudados. Indique o plano por uma vista superior e identifique os resultados. Para letras, use a ferramenta de texto, informando o conteúdo e o ponto de inserção; confira altura e legibilidade na prévia, usando os rótulos do arquivo-base como referência inicial de trabalho.
 
 Salve como `P06_variante.dxf`. Determine onde começa o ressalto em profundidade, se ele é interceptado pelo plano e quais contornos devem integrar cada representação. Calcule também a área material da seção como conferência conceitual.
 

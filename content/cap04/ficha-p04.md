@@ -19,7 +19,7 @@ No ensaio de seleção por janela, o que mudou ao inverter a direção? ________
 
 ## Construção por cópia
 
-| Operação | Entidades selecionadas | Referência | Vetor | Tratamento dos originais | Quantidade de círculos após a operação |
+| Operação | Entidades selecionadas | Referência | Vetor | Tratamento dos originais | Quantidade de circunferências após a operação |
 |---|---|---|---|---|---|
 | Primeira cópia | | | | | |
 | Segunda cópia | | | | | |
@@ -33,7 +33,7 @@ Arquivo: ____________________
 | Conferência | Inicial esperado | Revisão esperada | Valor encontrado e método |
 |---|---|---|---|
 | Contorno | 120 × 80 mm | 120 × 80 mm | |
-| Quantidade de círculos | 4 | 4 | |
+| Quantidade de circunferências | 4 | 4 | |
 | Raios | 5 mm | 5 mm | |
 | Afastamentos laterais dos centros | 15 mm | 20 mm | |
 | Afastamentos inferior e superior | 15 mm | 15 mm | |
@@ -83,4 +83,4 @@ Arquivos inicial e revisão: ____________________
 
 ## Percurso inicial de edição
 
-No rascunho: mover um círculo preserva uma ocorrência; copiar produz duas. Na placa, conferir as contagens 1 → 2 → 4. Entrega principal: placa organizada e revisão 01. Diagnóstico, variante e revisão da variante são aprofundamentos. A ficha é opcional; as conferências podem ser registradas no caderno.
+No rascunho: mover uma circunferência preserva uma ocorrência; copiar produz duas. Na placa, conferir as contagens 1 → 2 → 4. Entrega principal: placa organizada e revisão 01. Diagnóstico, variante e revisão da variante são aprofundamentos. A ficha é opcional; as conferências podem ser registradas no caderno.

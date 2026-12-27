@@ -19,7 +19,7 @@
       "n": 2,
       "slug": "cap02",
       "titulo": "Primeiros desenhos no LibreCAD",
-      "resumo": "Criar e reabrir um DXF, declarar a unidade e construir linhas e círculos com dados fornecidos."
+      "resumo": "Criar e reabrir um DXF, declarar a unidade e construir linhas e circunferências com dados fornecidos."
     },
     {
       "n": 3,
@@ -534,17 +534,17 @@
             "arquivos/cap04/entradas/P04_base.dxf"
           ],
           "partidaNota": "Trabalhe numa cópia: salve como P04_placa.dxf e não edite o arquivo-base.",
-          "resultado": "Quatro bordas em CONTORNO e um círculo em FUROS, com atributos Por camada. Ao salvar e reabrir, o centro continua a 15 mm das bordas inferior e esquerda e o raio continua 5 mm."
+          "resultado": "Quatro bordas em CONTORNO e uma circunferência em FUROS, com atributos Por camada. Ao salvar e reabrir, o centro continua a 15 mm das bordas inferior e esquerda e o raio continua 5 mm."
         },
         {
           "codigo": "P04.4",
           "slug": "p04-04",
           "fonte": "cap04/p04-04.md",
-          "resumo": "Obtenha os quatro furos copiando o círculo inicial com os deslocamentos @90,0 e @0,50.",
-          "objetivo": "Construir quatro círculos de raio 5 mm por cópia do círculo inicial, com referência no centro, sem duplicar o contorno.",
+          "resumo": "Obtenha os quatro furos copiando a circunferência inicial com os deslocamentos @90,0 e @0,50.",
+          "objetivo": "Construir quatro circunferências de raio 5 mm por cópia da circunferência inicial, com referência no centro, sem duplicar o contorno.",
           "partida": [],
           "partidaNota": "Continue no arquivo de trabalho preparado em P04.3 (P04_placa.dxf).",
-          "resultado": "Quatro círculos de raio 5 mm na camada FUROS, a 15 mm das bordas mais próximas, com 90 mm entre colunas e 50 mm entre fileiras; versão inicial organizada salva."
+          "resultado": "Quatro circunferências de raio 5 mm na camada FUROS, a 15 mm das bordas mais próximas, com 90 mm entre colunas e 50 mm entre fileiras; versão inicial organizada salva."
         },
         {
           "codigo": "P04.5",
@@ -612,7 +612,7 @@
       }
     },
     "cap02": {
-      "objetivo": "Criar e reabrir um DXF, declarar a unidade e construir linhas e círculos com dados fornecidos.",
+      "objetivo": "Criar e reabrir um DXF, declarar a unidade e construir linhas e circunferências com dados fornecidos.",
       "previos": "Nenhum. É o primeiro contato com o LibreCAD.",
       "noLivro": "Os enunciados, os dados e os critérios essenciais permanecem no capítulo 2 do livro; os apoios abaixo trazem a execução detalhada.",
       "procedimentos": [
@@ -654,7 +654,7 @@
           "objetivo": "Verificar medidas e posições por referências precisas, sem confiar na aparência na tela.",
           "partida": [],
           "partidaNota": "Continue no arquivo da placa central construído em P02.3.",
-          "resultado": "Contorno de 120 × 80 mm, um círculo de raio 5 mm e centro a 60 mm e 40 mm do canto; arquivo reaberto sem alterações."
+          "resultado": "Contorno de 120 × 80 mm, uma circunferência de raio 5 mm e centro a 60 mm e 40 mm do canto; arquivo reaberto sem alterações."
         }
       ],
       "ficha": {
@@ -678,7 +678,7 @@
     },
     "cap03": {
       "objetivo": "Escolher entre entradas cartesianas e polares, usar capturas e construir segmentos e arcos relacionados.",
-      "previos": "Criar, salvar e reabrir um DXF e construir linhas e círculos por deslocamentos relativos (capítulo 2).",
+      "previos": "Criar, salvar e reabrir um DXF e construir linhas e circunferências por deslocamentos relativos (capítulo 2).",
       "noLivro": "Os enunciados, os dados e os critérios essenciais permanecem no capítulo 3 do livro; os apoios abaixo trazem a execução detalhada.",
       "procedimentos": [
         {
@@ -729,7 +729,7 @@
           "objetivo": "Posicionar furos pelos centros dos arcos e limpar o desenho sem alterar a geometria definitiva.",
           "partida": [],
           "partidaNota": "Continue em P03_perfil.dxf com o contorno concluído em P03.4.",
-          "resultado": "Contorno fechado e dois círculos de raio 6 mm; as linhas auxiliares removidas."
+          "resultado": "Contorno fechado e duas circunferências de raio 6 mm; as linhas auxiliares removidas."
         }
       ],
       "ficha": {
@@ -819,7 +819,7 @@
           "objetivo": "Aplicar hachura a uma região com um limite externo e um interno, sem preencher o furo.",
           "partida": [],
           "partidaNota": "Use um desenho de rascunho, em milímetros. Não há arquivo de partida.",
-          "resultado": "Região entre o retângulo de 100 × 40 mm e a circunferência de raio 10 mm hachurada; círculo interno sem preenchimento."
+          "resultado": "Região entre o retângulo de 100 × 40 mm e a circunferência de raio 10 mm hachurada; interior da circunferência sem preenchimento."
         },
         {
           "codigo": "P06.2",

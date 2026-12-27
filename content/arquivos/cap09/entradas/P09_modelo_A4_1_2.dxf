@@ -3417,13 +3417,13 @@ AcDbText
  10
 218.0
  20
-86.6
+84.9
  30
 0.0
  40
 3.6
   1
-PROPRIETARIO / PROJETO
+PROPRIETÁRIO / PROJETO
 100
 AcDbText
   0
@@ -3447,7 +3447,7 @@ AcDbText
  40
 5.0
   1
-Projeto didatico do livro
+Projeto didático do livro
 100
 AcDbText
   0
@@ -3489,13 +3489,13 @@ AcDbText
  10
 398.0
  20
-86.6
+84.9
  30
 0.0
  40
 3.6
   1
-TITULO
+TÍTULO
 100
 AcDbText
   0
@@ -3537,7 +3537,7 @@ AcDbText
  10
 218.0
  20
-68.6
+66.9
  30
 0.0
  40
@@ -3567,7 +3567,7 @@ AcDbText
  40
 5.0
   1
-Representacao didatica
+Representação didática
 100
 AcDbText
   0
@@ -3609,13 +3609,13 @@ AcDbText
  10
 338.0
  20
-68.6
+66.9
  30
 0.0
  40
 3.6
   1
-IDENTIFICACAO
+IDENTIFICAÇÃO
 100
 AcDbText
   0
@@ -3681,7 +3681,7 @@ AcDbText
  10
 458.0
  20
-68.6
+66.9
  30
 0.0
  40
@@ -3753,13 +3753,13 @@ AcDbText
  10
 518.0
  20
-68.6
+66.9
  30
 0.0
  40
 3.6
   1
-REVISAO
+REVISÃO
 100
 AcDbText
   0
@@ -3801,13 +3801,13 @@ AcDbText
  10
 218.0
  20
-50.6
+48.9
  30
 0.0
  40
 3.6
   1
-RESP. CONTEUDO / AUTOR
+RESP. CONTEÚDO / AUTOR
 100
 AcDbText
   0
@@ -3831,7 +3831,7 @@ AcDbText
  40
 5.0
   1
-Equipe do livro
+Alexandro Schäfer
 100
 AcDbText
   0
@@ -3873,7 +3873,7 @@ AcDbText
  10
 338.0
  20
-50.6
+48.9
  30
 0.0
  40
@@ -3903,7 +3903,7 @@ AcDbText
  40
 5.0
   1
-Equipe do livro
+Alexandro Schäfer
 100
 AcDbText
   0
@@ -3945,7 +3945,7 @@ AcDbText
  10
 458.0
  20
-50.6
+48.9
  30
 0.0
  40
@@ -3975,7 +3975,7 @@ AcDbText
  40
 5.0
   1
-Nao verificado / nao aprovado
+Não verificado / não aprovado
 100
 AcDbText
   0
@@ -3993,7 +3993,7 @@ AcDbText
  10
 218.0
  20
-32.6
+30.9
  30
 0.0
  40
@@ -4023,7 +4023,7 @@ AcDbText
  40
 5.0
   1
-Didatico; nao executar
+Didático; não executar
 100
 AcDbText
   0
@@ -4065,13 +4065,13 @@ AcDbText
  10
 338.0
  20
-32.6
+30.9
  30
 0.0
  40
 3.6
   1
-EMISSAO
+EMISSÃO
 100
 AcDbText
   0
@@ -4137,7 +4137,7 @@ AcDbText
  10
 418.0
  20
-32.6
+30.9
  30
 0.0
  40
@@ -4209,7 +4209,7 @@ AcDbText
  10
 498.0
  20
-32.6
+30.9
  30
 0.0
  40
@@ -4287,7 +4287,7 @@ AcDbText
  40
 7.0
   1
-P09 - MODELO DE PRANCHA DIDATICA
+P09 - MODELO DE PRANCHA DIDÁTICA
 100
 AcDbText
   0
@@ -4311,7 +4311,7 @@ AcDbText
  40
 7.0
   1
-INSERIR GEOMETRIA EM TAMANHO REAL; CONFIGURAR SAIDA 1:2
+INSERIR GEOMETRIA EM TAMANHO REAL; CONFIGURAR SAÍDA 1:2
 100
 AcDbText
   0
