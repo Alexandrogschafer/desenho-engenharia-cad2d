@@ -766,8 +766,8 @@
     {
       "path": "cap08/p08-01.md",
       "role": "pagina_fonte",
-      "bytes": 2246,
-      "sha256": "0ea3390bc742345e923809a7964ec2b39507b6cf12536a2558e4095b7329bab3"
+      "bytes": 2521,
+      "sha256": "2345ad072faf19002abd78009e9cf0795a17de9eb956cb4c11e06d1559e151ef"
     },
     {
       "path": "cap08/p08-02.md",
@@ -808,8 +808,8 @@
     {
       "path": "cap09/p09-01.md",
       "role": "pagina_fonte",
-      "bytes": 6456,
-      "sha256": "ae39df6f2078a53eefda165048c4957aae380b9fc90bed7af7d1f187597cc708"
+      "bytes": 6717,
+      "sha256": "8060f272d3acbab2528b6120efa5d63dd53acf51966cf9f17de738fc00ca6f83"
     },
     {
       "path": "cap09/p09-02.md",
@@ -862,8 +862,8 @@
     {
       "path": "cap10/p10-03.md",
       "role": "pagina_fonte",
-      "bytes": 2514,
-      "sha256": "9f8a13b32ac22bfcb8e4a788565e884ac95e1863c629e45dbd6a49e4336a24bb"
+      "bytes": 2605,
+      "sha256": "f12a19dd2de860c5c96798606762f0b4ec9cd4b12a8014b9ac5da9fe9677a76f"
     }
   ],
   "estatisticasPorCapitulo": {
