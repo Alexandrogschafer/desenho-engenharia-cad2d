@@ -1,6 +1,10 @@
 # Apoio digital — Desenho de engenharia em CAD 2D
 
-Site estático de apoio ao livro (LibreCAD). **Protótipo 0.1 (22/10/2026):** página inicial, Comece aqui e capítulo 4 completo. Não publicado; nenhum repositório remoto foi criado.
+Site estático de apoio ao livro *Desenho de engenharia em CAD 2D*, de Alexandro Schäfer (Unipampa), que usa o LibreCAD.
+
+**Endereço:** https://alexandrogschafer.github.io/desenho-engenharia-cad2d/
+
+**Versão 0.2 (26/12/2026):** capítulos 1 a 10, com roteiros, fichas de conferência, atividades complementares e arquivos DXF e PDF. O material está em desenvolvimento; a página "Versão e correções" do site registra as mudanças.
 
 ## Comandos
 
@@ -23,20 +27,27 @@ Dependência de execução: apenas `marked` (Markdown). Sem fontes nem recursos 
 - `src/` — CSS, JavaScript e ícone. `build/` — importador, gerador e verificações.
 - `dist/` — saída isolada (única coisa a publicar). Todas as URLs são relativas: funciona na raiz, em `/<repositorio>/` e aberto do disco.
 
-## Contrato de endereços
+## Endereços
 
-Preservados: `cap04/p04-01.html`, `cap04/arquivos.html`, `cap04/ficha-p04.html`, `arquivos/cap04/{entradas,referencias}/…`, `assets/cap04/…`. Novo: `cap04/index.html` (visão geral do capítulo), `comece-aqui.html`, `busca.html`, `versoes.html`.
+O livro impresso cita estes endereços. Não os altere:
 
-## Como acrescentar um capítulo
+- `capNN/index.html`: visão geral do capítulo (`cap01` a `cap10`).
+- `capNN/pNN-MM.html`: roteiros, por exemplo `cap04/p04-01.html`.
+- `capNN/arquivos.html` e `capNN/ficha-pNN.html`: arquivos e ficha do capítulo.
+- `arquivos/capNN/…` e `assets/capNN/…`: downloads e figuras.
 
-1. `npm run importar -- --capitulos cap04,cap05` (confere hashes).
-2. Em `site.config.json`: acrescente o slug em `disponiveis`, uma entrada em `paginasCapitulo`, as descrições em `arquivos` e as figuras em `figuras` (o build falha se faltar alguma).
-3. `npm run build && npm run check`.
+## Como atualizar o conteúdo
 
-## Publicação (ainda não feita)
+1. Edite os originais na árvore editorial (`apoio_digital/docs`), não em `content/`.
+2. Atualize os tamanhos e hashes em `planejamento/INVENTARIO_SITE_ATUAL.json`, na árvore editorial.
+3. Rode `npm run importar`. Importe sempre todos os capítulos juntos, porque o comando refaz o `MANIFESTO.json`.
+4. Para página, arquivo ou figura nova, acrescente a descrição em `site.config.json`. O build falha se faltar alguma.
+5. Rode `npm run build && npm run check`.
 
-`.github/workflows/pages.yml` está pronto, mas só vale quando esta pasta for a raiz de um repositório. Antes: definir repositório, conta, URL, licença e contato (ver pendências). Publicar somente `dist/`. Não use a raiz editorial como repositório: ela contém a biblioteca de pesquisa.
+## Publicação
 
-## Pendências
+Cada push na `main` aciona `.github/workflows/pages.yml`, que gera o site, roda as verificações e publica somente `dist/` no GitHub Pages. Se uma verificação falhar, a versão anterior continua no ar.
 
-Ver `PENDENCIAS.md`.
+## Licenças
+
+Código: MIT (`LICENSE`). Conteúdo: CC BY-NC-SA 4.0. Detalhes em `LICENCAS.md`.

@@ -9,4 +9,4 @@
 3. Rode `npm run dev` e abra o endereço mostrado (por padrão http://127.0.0.1:4173/).
    Para testar sob o prefixo de um repositório: `npm run dev -- --base /nome-do-repositorio/`.
 
-A pasta `dist` só existe depois de `npm run build`; ela já acompanha este protótipo.
+A pasta `dist` só existe depois de `npm run build`; ela não acompanha o repositório.
