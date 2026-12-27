@@ -364,25 +364,38 @@ registrar({ out: 'busca.html', titulo: 'Busca', descricao: 'Busca no conteúdo d
       ? pc.procs.map((p) => ({ out: p.out, cod: p.codigo, t: subTitulo(p.titulo), busca: `${p.codigo} ${subTitulo(p.titulo)} ${p.resumo}` }))
       : pc.comps.filter((x) => x.curto).map((x) => ({ out: x.out, cod: x.curto, t: '', busca: `${x.titulo} ${x.resumo}` }));
     const lis = itens.map((i) => `<li data-busca="${esc(i.busca)}"><a href="${relUrl(out, i.out)}"${i.t ? ` title="${esc(i.t)}"` : ''}><span class="cod">${esc(i.cod)}</span>${i.t ? `<span class="ind-t"> ${esc(i.t)}</span>` : ''}</a></li>`).join('');
-    return `<li class="ind" data-busca="${esc(`${c.titulo} capítulo ${c.n}`)}"><span class="ind-n" aria-hidden="true">${c.n}</span><h2><a href="${relUrl(out, pc.home)}"><span class="sr-only">Capítulo ${c.n}: </span>${esc(c.titulo)}</a></h2><ul>${lis}</ul></li>`;
+    return `<li class="ind" data-busca="${esc(`${c.titulo} capítulo ${c.n}`)}"><span class="ind-n" aria-hidden="true">${c.n}</span><h3><a href="${relUrl(out, pc.home)}"><span class="sr-only">Capítulo ${c.n}: </span>${esc(c.titulo)}</a></h3><ul>${lis}</ul></li>`;
   };
   const placa = fs.readFileSync(path.join(siteRoot, 'src/placa.svg'), 'utf8').trim();
+  const nRot = Object.values(paginasCap).reduce((n, pc) => n + pc.procs.length, 0);
   const corpo = `<section class="abertura">
 <div class="abertura-t">
-<h1>Encontre o roteiro pelo código do livro</h1>
-<p class="chamada">${esc(cfg.site.chamada)}</p>
+<h1><span class="h1-linha">Apoio digital ao livro</span> Desenho de engenharia em CAD 2D</h1>
+<p class="chamada">Este site acompanha o livro de ${esc(cfg.site.autor)}, professor da Universidade Federal do Pampa (${esc(cfg.site.afiliacao)}). O livro apresenta os fundamentos do desenho técnico, as normas da ABNT e o que conferir em cada desenho. Aqui você pratica no LibreCAD, um programa livre e gratuito.</p>
+<p>O material foi feito para estudantes de engenharia e para quem está começando a ler e a produzir desenhos técnicos. Docentes também podem usar as atividades em aula.</p>
+</div>
+<div class="abertura-d">${placa}</div>
+</section>
+<section class="oferece" aria-labelledby="oferece-t">
+<h2 id="oferece-t">O que você encontra aqui</h2>
+<ul class="trio">
+<li><h3>Roteiros</h3><p>São ${nRot}, com as etapas de cada atividade no LibreCAD e o resultado que você deve obter.</p></li>
+<li><h3>Arquivos</h3><p>Desenhos em DXF para começar as atividades e soluções para comparar com o seu trabalho.</p></li>
+<li><h3>Fichas e atividades</h3><p>Fichas para registrar as medidas e, em cada capítulo, questões e exercícios complementares.</p></li>
+</ul>
+</section>
+<section id="capitulos" class="escolha" aria-labelledby="escolha-t">
+<h2 id="escolha-t">Encontre o roteiro pelo código do livro</h2>
+<p>O livro indica cada roteiro por um código. P04.3, por exemplo, é o terceiro roteiro do capítulo 4. Digite o código ou escolha o capítulo na lista. Se for sua primeira vez aqui, <a href="comece-aqui.html">veja como usar</a>.</p>
 <form class="busca" role="search" action="busca.html" method="get" id="busca-inicial">
 <label for="codigo">Código ou assunto</label>
 <input id="codigo" name="q" type="search" placeholder="P04.4 ou camadas" autocomplete="off" enterkeyhint="go" aria-describedby="situacao">
 <p id="situacao" aria-live="polite" data-inicial="A lista abaixo mostra só o que combina com o que você digitar."><noscript>Digite e pressione Enter para buscar.</noscript></p>
 </form>
-</div>
-<div class="abertura-d">${placa}</div>
-</section>
-<section id="capitulos" aria-label="Capítulos">
 <ol class="indice">${cfg.capitulos.map(linhaCap).join('\n')}</ol>
 </section>
-<section class="como"><h2>Como usar com o livro</h2><p>Quando o livro indicar um código, como P04.4, abra o roteiro correspondente aqui. Ele traz o arquivo para baixar, as etapas no LibreCAD e o resultado para conferir. Trabalhe sempre em uma cópia do arquivo. <a href="comece-aqui.html">Veja como usar</a>.</p></section>`;
+<section class="como"><h2>Sobre o livro</h2><div><p>O estudo começa pelo papel do desenho técnico na engenharia e pelos primeiros traçados. Segue com precisão, camadas, vistas, cortes, cotas, blocos e pranchas, até a revisão e a entrega dos arquivos.</p>
+<p>A produção da obra teve apoio financeiro da Pró-Reitoria de Graduação da Universidade Federal do Pampa, pela Chamada Interna PROGRAD nº&nbsp;03/2026, Apoio à Inovação Pedagógica.</p></div></section>`;
   registrar({ out, titulo: cfg.site.titulo, descricao: cfg.site.chamada, home: true, kind: 'Início', main: corpo, semIndice: true });
 }
 
