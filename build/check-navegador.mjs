@@ -1,5 +1,5 @@
 // Verificações em navegador real (Chrome/Edge/Chromium): larguras, rolagem horizontal, teclado,
-// ampliação de figuras, menu, busca, acessibilidade (axe-core) e impressão.
+// etapas, ampliação de figuras, busca, acessibilidade (axe-core) e impressão.
 // Uso: CHROME_PATH="C:\Program Files\Google\Chrome\Application\chrome.exe" npm run check:navegador
 // Se CHROME_PATH não for definido, tenta caminhos usuais de Chrome/Edge/Chromium.
 import fs from 'node:fs';
@@ -45,11 +45,11 @@ for (const [w, h] of LARGURAS) {
       const out = [];
       document.querySelectorAll('body *').forEach((el) => {
         const b = el.getBoundingClientRect();
-        if (b.width && b.right > de.clientWidth + 1 && !el.closest('.tabela-wrap') && !el.closest('.lateral') && getComputedStyle(el).position !== 'fixed' && !el.closest('dialog')) out.push(el.tagName.toLowerCase() + '.' + (el.className || '') + ' ' + Math.round(b.right));
+        if (b.width && b.right > de.clientWidth + 1 && !el.closest('.tabela-wrap') && !el.closest('.fig-open') && !el.closest('pre') && getComputedStyle(el).position !== 'fixed' && !el.closest('dialog')) out.push(el.tagName.toLowerCase() + '.' + (el.className || '') + ' ' + Math.round(b.right));
       });
       const imgs = [...document.images].filter((i) => !i.closest('dialog')).filter((i) => !i.complete || i.naturalWidth === 0).map((i) => i.src);
       const pequenos = [];
-      document.querySelectorAll('a.btn, button, .arq-mini, .menu-nav a, .pn a, summary').forEach((el) => {
+      document.querySelectorAll('a.btn, button, .barra a, .topo nav a, .ind a, summary').forEach((el) => {
         const b = el.getBoundingClientRect();
         if (b.width && b.height && (b.height < 43.5)) pequenos.push((el.textContent || '').trim().slice(0, 30) + ' h=' + Math.round(b.height));
       });
@@ -67,20 +67,18 @@ for (const [w, h] of LARGURAS) {
     }
   }
 
-  // Menu no celular
-  if (w === 360) {
-    await page.goto(url + 'cap04/p04-01.html');
-    const btn = page.locator('.menu-btn');
-    if (await page.locator('#menu-principal').isVisible()) falha('menu deveria iniciar recolhido no celular');
-    await btn.click();
-    if (!(await page.locator('#menu-principal').isVisible())) falha('menu não abriu');
-    if ((await btn.getAttribute('aria-expanded')) !== 'true') falha('aria-expanded não atualizou');
-    await page.keyboard.press('Escape');
-    if (await page.locator('#menu-principal').isVisible()) falha('Esc não fechou o menu');
-  }
+  // Etapas: marcar, guardar e desmarcar
+  await page.goto(url + 'cap04/p04-04.html');
+  const balao = page.locator('.balao').first();
+  await balao.click();
+  if ((await balao.getAttribute('aria-pressed')) !== 'true') falha(`@${w}: a etapa não foi marcada`);
+  await page.reload();
+  if ((await page.locator('.balao').first().getAttribute('aria-pressed')) !== 'true') falha(`@${w}: a marca da etapa não foi guardada`);
+  await page.locator('[data-limpar]').click();
+  if (await page.locator('.balao[aria-pressed="true"]').count()) falha(`@${w}: as etapas não foram desmarcadas`);
 
   // Ampliação de figura: abre, fecha por teclado e devolve o foco
-  await page.goto(url + 'cap04/p04-02.html');
+  await page.goto(url + 'cap04/p04-04.html');
   const abre = page.locator('a.fig-open').first();
   await abre.focus();
   await page.keyboard.press('Enter');
@@ -93,14 +91,21 @@ for (const [w, h] of LARGURAS) {
     if (!/fig-open/.test(foco)) falha(`@${w}: foco não voltou ao acionador (${foco})`);
   }
 
-  // Busca pelo campo do topo
+  // Índice da página inicial: filtro por código e por assunto; Enter abre o roteiro ou a busca
+  for (const [q, n] of [['P04.4', 1], ['p4-4', 1], ['p04', 5], ['P04.', 5], ['hachura', 3], ['zzzz', 0]]) {
+    await page.goto(url + 'index.html');
+    await page.fill('#codigo', q);
+    const v = await page.locator('.ind li:visible').count();
+    if (v !== n) falha(`@${w}: "${q}" mostrou ${v} roteiros, esperado ${n}`);
+  }
   await page.goto(url + 'index.html');
-  if (w < 900) await page.locator('.menu-btn').click();
-  await page.fill('#q-topo', 'P04.1');
+  await page.fill('#codigo', 'P04.4');
   await page.keyboard.press('Enter');
-  await page.waitForURL(/busca\.html\?q=P04\.1/);
-  const primeiro = await page.locator('.res h2 a').first().getAttribute('href');
-  if (!/p04-01\.html/.test(primeiro || '')) falha(`@${w}: busca P04.1 -> ${primeiro}`);
+  await page.waitForURL(/cap04\/p04-04\.html/);
+  await page.goto(url + 'index.html');
+  await page.fill('#codigo', 'camadas');
+  await page.keyboard.press('Enter');
+  await page.waitForURL(/busca\.html\?q=camadas/);
   await page.goto(url + 'busca.html?q=zzzz');
   if (!(await page.locator('.vazio').count())) falha('busca sem resultado não mostrou mensagem');
 
@@ -120,8 +125,8 @@ for (const [w, h] of LARGURAS) {
   for (const f of ['cap04/p04-01.html', 'cap04/ficha-p04.html']) {
     await page.goto(url + f);
     await page.emulateMedia({ media: 'print' });
-    const r = await page.evaluate(() => ({ topo: getComputedStyle(document.querySelector('.topo')).display, lat: getComputedStyle(document.querySelector('.lateral')).display, sw: document.documentElement.scrollWidth, cw: document.documentElement.clientWidth }));
-    if (r.topo !== 'none' || r.lat !== 'none') falha(`${f}: menus aparecem na impressão`);
+    const r = await page.evaluate(() => ({ topo: getComputedStyle(document.querySelector('.topo')).display, sw: document.documentElement.scrollWidth, cw: document.documentElement.clientWidth }));
+    if (r.topo !== 'none') falha(`${f}: menus aparecem na impressão`);
     if (r.sw > r.cw + 1) falha(`${f}: impressão com rolagem horizontal`);
     await page.pdf({ path: path.join(SAIDA, f.replace(/\//g, '_').replace('.html', '') + '_impressao.pdf'), format: 'A4' }).catch(() => {});
   }

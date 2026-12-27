@@ -1,13 +1,16 @@
-# Versão do material e correções
+# Versão e correções
 
-## Versão atual
+## Versão 0.3, de 26/12/2026
 
-**Versão 0.2, de 26/12/2026.** Inclui a página inicial, a página Comece aqui e os dez capítulos do livro, com procedimentos, fichas, materiais complementares e arquivos. O capítulo 4 foi atualizado para a versão do livro, com cinco procedimentos (P04.1 a P04.5).
+- Novo layout, com busca pelo código do livro na página inicial.
+- Roteiros reescritos em etapas numeradas e textos mais curtos. As medidas, as coordenadas e os arquivos não mudaram.
+- Figuras dos roteiros sem número, para não confundir com a numeração do livro.
 
-## Correções registradas
+## Versão 0.2, de 26/12/2026
 
-Ainda não há correções registradas.
+- Dez capítulos, com roteiros, fichas, atividades complementares e arquivos.
+- Capítulo 4 atualizado para a versão do livro, com cinco roteiros (P04.1 a P04.5).
 
-## Sobre a estabilidade dos endereços
+## Endereços
 
-Os códigos dos apoios (P04.1 e semelhantes) e os endereços das páginas e dos arquivos foram definidos para permanecer estáveis. Quando houver uma edição impressa, a versão do material correspondente a ela será preservada antes de alterações incompatíveis.
+Os códigos dos roteiros e os endereços das páginas e dos arquivos não mudam. O livro depende deles.

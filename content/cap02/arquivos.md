@@ -1,6 +1,6 @@
 # Arquivos da atividade P02
 
-Arquivos autorais para estudo, não aprovados para fabricação. As referências geométricas são conferidas por biblioteca; abertura e execução no LibreCAD permanecem sujeitas ao teste operacional.
+Arquivos autorais para estudo, não aprovados para fabricação.
 
 ## Roteiros do percurso principal
 

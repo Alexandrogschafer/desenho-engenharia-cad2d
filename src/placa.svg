@@ -1,0 +1,17 @@
+<svg viewBox="0 0 440 320" role="img" aria-label="Placa de 120 por 80 milímetros com quatro furos de diâmetro 10, cotada" font-family="Barlow, Arial, sans-serif" font-size="17" fill="#1c1d1f">
+<rect x="82" y="60" width="312" height="208" fill="none" stroke="#1c1d1f" stroke-width="2.5"></rect>
+<g fill="none" stroke="#c0392b" stroke-width="1" stroke-dasharray="16 4 3 4">
+<path d="M98 99H378M98 229H378M121 76V252M355 76V252"></path>
+</g>
+<g fill="none" stroke="#1c1d1f" stroke-width="2.5">
+<circle cx="121" cy="99" r="13"></circle><circle cx="355" cy="99" r="13"></circle><circle cx="121" cy="229" r="13"></circle><circle cx="355" cy="229" r="13"></circle>
+</g>
+<g fill="none" stroke="#1c1d1f" stroke-width="1">
+<path d="M82 276V312M394 276V312M82 304H394M74 60H36M74 268H36M44 60V268"></path>
+<path d="M364 89L388 34H428"></path>
+</g>
+<path d="M82 304l11-3v6zM394 304l-11-3v6zM44 60l-3 11h6zM44 268l-3-11h6zM364 89l1.600-11.300 5.500 2.400z"></path>
+<text x="238" y="298" text-anchor="middle">120</text>
+<text transform="translate(38 164) rotate(-90)" text-anchor="middle">80</text>
+<text x="390" y="28">4× Ø10</text>
+</svg>

@@ -15,3 +15,8 @@ Você pode copiar, adaptar e usar em aulas, desde que dê o crédito, não use p
 
 Pastas `build/` e `src/`, arquivos de configuração e fluxo de publicação.
 Licença MIT, conforme o arquivo `LICENSE`.
+
+## Fontes
+
+Pasta `src/fonts/`: Barlow (© 2017 The Barlow Project Authors) e Source Sans 3 (© 2010-2020 Adobe).
+Licença: SIL Open Font License 1.1, com os textos na mesma pasta.

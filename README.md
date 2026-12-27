@@ -4,7 +4,7 @@ Site estático de apoio ao livro *Desenho de engenharia em CAD 2D*, de Alexandro
 
 **Endereço:** https://alexandrogschafer.github.io/desenho-engenharia-cad2d/
 
-**Versão 0.2 (26/12/2026):** capítulos 1 a 10, com roteiros, fichas de conferência, atividades complementares e arquivos DXF e PDF. O material está em desenvolvimento; a página "Versão e correções" do site registra as mudanças.
+**Versão 0.3 (26/12/2026):** capítulos 1 a 10, com roteiros, fichas de conferência, atividades complementares e arquivos DXF e PDF. A página "Versão e correções" do site registra as mudanças.
 
 ## Comandos
 
@@ -15,17 +15,24 @@ Site estático de apoio ao livro *Desenho de engenharia em CAD 2D*, de Alexandro
 | `npm run build` | gera `dist/` a partir de `content/`, `pages/` e `src/` |
 | `npm run check` | verifica `dist/`: links, âncoras, downloads (hash), material privado, contraste, busca e navegação sob prefixo |
 | `npm run dev` / `npm run preview` | constrói e serve `dist/` localmente (com observação de arquivos) / só serve |
-| `npm run check:navegador` | testes em Chrome/Edge: larguras 360/768/1440, rolagem, teclado, figuras, menu, busca, axe-core, impressão (defina `CHROME_PATH`) |
+| `npm run check:navegador` | testes em Chrome/Edge: larguras 360/768/1440, rolagem, teclado, etapas, figuras, índice, busca, axe-core, impressão (defina `CHROME_PATH`) |
 
-Dependência de execução: apenas `marked` (Markdown). Sem fontes nem recursos externos.
+Dependência de execução: apenas `marked` (Markdown). As fontes (Barlow e Source Sans 3) ficam em `src/fonts/`; o site não carrega nada de fora.
 
 ## Estrutura
 
 - `content/` — **importado** (não edite): Markdown, figuras e DXFs dos apoios, com `MANIFESTO.json`.
-- `pages/` — textos próprios do site (Comece aqui, versões).
+- `pages/` — textos próprios do site (Como usar, versões).
 - `site.config.json` — capítulos, descrições dos arquivos, textos alternativos e legendas das figuras, resumos dos procedimentos.
-- `src/` — CSS, JavaScript e ícone. `build/` — importador, gerador e verificações.
+- `src/` — CSS, JavaScript, fontes, ícone e o desenho da página inicial. `build/` — importador, gerador e verificações.
 - `dist/` — saída isolada (única coisa a publicar). Todas as URLs são relativas: funciona na raiz, em `/<repositorio>/` e aberto do disco.
+
+## Como escrever um roteiro
+
+- Título: `# P04.4 — Título`. O livro cita esse título; não o mude.
+- Etapas: lista numerada do Markdown. A numeração continua de uma seção para a outra, e cada número vira um botão que o estudante marca como feito.
+- O quadro "Arquivo" e "Resultado" vem de `site.config.json` (`arquivo`, `resultado`, `partida` e, se preciso, `dados`).
+- O nome de um arquivo de entrada entre crases vira link para baixar.
 
 ## Endereços
 

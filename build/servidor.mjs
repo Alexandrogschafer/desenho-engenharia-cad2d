@@ -6,7 +6,7 @@ import path from 'node:path';
 const TIPOS = {
   '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8',
   '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.pdf': 'application/pdf',
-  '.dxf': 'application/octet-stream', '.txt': 'text/plain; charset=utf-8',
+  '.dxf': 'application/octet-stream', '.woff2': 'font/woff2', '.txt': 'text/plain; charset=utf-8',
 };
 
 export function servir(raiz, { base = '/', porta = 4173 } = {}) {

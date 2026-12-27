@@ -103,8 +103,6 @@
   var params = new URLSearchParams(location.search);
   var q = (params.get('q') || '').trim();
   if (campo) campo.value = q;
-  var topo = document.getElementById('q-topo');
-  if (topo) topo.value = q;
 
   if (!q) { alvo.innerHTML = ''; return; }
   document.title = 'Busca: ' + q + ' — Desenho de engenharia em CAD 2D';
@@ -112,7 +110,7 @@
   var toks = palavras(q).map(radical);
   if (!achados.length) {
     alvo.innerHTML = '<div class="vazio"><p><strong>Nenhum resultado para “' + esc(q) + '”.</strong></p>' +
-      '<p>A busca cobre ' + esc(global.CAD_INDEX.escopo) + '. Tente o código de um procedimento (por exemplo, P04.1), uma palavra do assunto (por exemplo, camadas) ou use o menu Capítulos.</p></div>';
+      '<p>A busca cobre ' + esc(global.CAD_INDEX.escopo) + '. Tente o código de um roteiro, como P04.1, ou uma palavra do assunto, como camadas.</p></div>';
     return;
   }
   var max = 30;

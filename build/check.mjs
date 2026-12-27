@@ -16,7 +16,7 @@ const bytes = (f) => fs.readFileSync(path.join(DIST, f));
 const texto = (f) => bytes(f).toString('utf8');
 
 // 1. Lista de arquivos permitidos na saída
-const PERMITIDAS = new Set(['.html', '.css', '.js', '.svg', '.png', '.dxf', '.pdf', '.json', '.md']);
+const PERMITIDAS = new Set(['.html', '.css', '.js', '.svg', '.png', '.dxf', '.pdf', '.json', '.md', '.woff2']);
 for (const f of arquivos) if (!PERMITIDAS.has(path.extname(f)) && f !== '.nojekyll') erros.push(`Extensão inesperada na saída: ${f}`);
 const esperadosDoManifesto = new Set(manifesto.arquivos.filter((a) => /\.(dxf|pdf|png|svg|json|md)$/.test(a.path)).map((a) => a.path));
 for (const f of arquivos.filter((x) => /^(arquivos|assets)\//.test(x))) ok(esperadosDoManifesto.has(f), `Arquivo fora do manifesto: ${f}`);
@@ -83,7 +83,7 @@ const css = texto('css/site.css');
 const cor = (n) => { const m = css.match(new RegExp(`--${n}:\\s*(#[0-9a-f]{6})`, 'i')); if (!m) throw new Error('cor ' + n); return m[1]; };
 const lum = (h) => { const c = [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16) / 255).map((v) => (v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4)); return .2126 * c[0] + .7152 * c[1] + .0722 * c[2]; };
 const razao = (a, b) => { const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p); return (x + .05) / (y + .05); };
-const pares = [['text', 'bg', 4.5], ['text', 'surface', 4.5], ['muted', 'bg', 4.5], ['muted', 'surface', 4.5], ['muted', 'tint', 4.5], ['primary', 'bg', 4.5], ['primary', 'surface', 4.5], ['primary', 'tint', 4.5], ['surface', 'primary', 4.5], ['surface', 'primary-dark', 4.5], ['accent', 'bg', 4.5], ['accent', 'surface', 4.5], ['warn-text', 'warn-bg', 4.5], ['focus', 'bg', 3], ['line-strong', 'surface', 1.8]];
+const pares = [['text', 'bg', 4.5], ['text', 'surface', 4.5], ['muted', 'bg', 4.5], ['muted', 'surface', 4.5], ['muted', 'tint', 4.5], ['primary', 'bg', 4.5], ['primary', 'surface', 4.5], ['primary', 'tint', 4.5], ['surface', 'primary', 4.5], ['surface', 'primary-dark', 4.5], ['focus', 'bg', 3], ['line-strong', 'surface', 1.8]];
 const contraste = pares.map(([a, b, min]) => { const r = razao(cor(a), cor(b)); if (r < min) erros.push(`Contraste ${a}/${b} = ${r.toFixed(2)} < ${min}`); return `${a}/${b} ${r.toFixed(1)}`; });
 
 // 6. Busca (núcleo executado fora do navegador)
@@ -108,6 +108,7 @@ const casos = [
   ['atividades complementares', (r) => r.some((x) => x.u === 'cap04/atividades-complementares.html')],
   ['ficha', (r) => r.some((x) => x.u === 'cap04/ficha-p04.html')],
   ['P04_base.dxf', (r) => r.length > 0],
+  ['zero relativo', (r) => r.length > 0],
   ['P02.3', (r) => r[0]?.u === 'cap02/p02-03.html'],
   ['P06.2', (r) => r[0]?.u === 'cap06/p06-02.html'],
   ['P09.4', (r) => r[0]?.u === 'cap09/p09-04.html'],
@@ -117,6 +118,11 @@ const casos = [
   ['xyzzy', (r) => r.length === 0],
 ];
 for (const [q, teste] of casos) ok(teste(B.buscar(prep, q)), `Busca "${q}" não retornou o esperado`);
+// O aviso de material em desenvolvimento foi retirado: não deve voltar por descuido.
+for (const f of htmls) ok(!/material em desenvolvimento|teste operacional|aguardam teste/i.test(analise[f]), `${f}: aviso de material em desenvolvimento`);
+for (const f of htmls) ok(!/<a\b[^>]*>(?:(?!<\/a>)[\s\S])*<a\b/.test(analise[f]), `${f}: link dentro de link`);
+// Todo roteiro tem etapas numeradas em sequência.
+for (const f of htmls.filter((x) => /\/p\d\d-\d\d\.html$/.test(x))) ok(/class="balao"/.test(analise[f]), `${f}: roteiro sem etapas`);
 // Referências de solução não podem aparecer no índice.
 for (const r of sandbox.globalThis.CAD_INDEX.registros) ok(!/_referencia\.dxf/.test(r.x), `Índice contém nome de referência de solução (${r.u}#${r.a})`);
 

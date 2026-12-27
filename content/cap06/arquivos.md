@@ -1,6 +1,6 @@
 # Arquivos do capítulo 6
 
-Materiais autorais para os exercícios. Trabalhe em cópias e consulte referências após a tentativa. Os procedimentos ainda aguardam teste integral.
+Materiais autorais para os exercícios. Trabalhe em cópias e consulte referências após a tentativa.
 
 ## Apoios
 

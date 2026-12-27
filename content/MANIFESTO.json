@@ -490,8 +490,8 @@
     {
       "path": "cap02/arquivos.md",
       "role": "pagina_fonte",
-      "bytes": 1172,
-      "sha256": "33fc2db19a4c47effd2fc24b0a5fe3f7a51ee5d0020e05dc06479c9904800b0f"
+      "bytes": 1035,
+      "sha256": "3e95953fd1a543d3d036c95e12dc308f1a949bfdd3ffa145fbbf14468868e1d8"
     },
     {
       "path": "cap02/atividades-complementares.md",
@@ -508,32 +508,32 @@
     {
       "path": "cap02/p02-01.md",
       "role": "pagina_fonte",
-      "bytes": 12175,
-      "sha256": "69298bafb35eaec2cc01fa614170d81edef3b2e78cffe8ecadd2d320754e9af0"
+      "bytes": 3494,
+      "sha256": "e968177afe1c3138d815b078f15ffe02126f4295e1b077f63f2f6fc2664aee01"
     },
     {
       "path": "cap02/p02-02.md",
       "role": "pagina_fonte",
-      "bytes": 5658,
-      "sha256": "a78adacd49b0c8e699c2ed0f4690808c86f803c99e3f93d48ac0bc140c3da4f8"
+      "bytes": 2280,
+      "sha256": "d98c96fcd538f988f5adf0bb94b06785086bcda277198bca0132010829b04b7c"
     },
     {
       "path": "cap02/p02-03.md",
       "role": "pagina_fonte",
-      "bytes": 2117,
-      "sha256": "116b9171b25251e7f84306c0c7caa15536fa7499f3774f52f67cca509bf3a3b1"
+      "bytes": 1638,
+      "sha256": "6530430267be920401e9f9e069ce8297fe49fde4ed707928f3b246146c13eb07"
     },
     {
       "path": "cap02/p02-04.md",
       "role": "pagina_fonte",
-      "bytes": 1460,
-      "sha256": "42024cc7660eb24c50218480d0f1f78b6c341a7ef6533479973bfde23f9807b5"
+      "bytes": 1003,
+      "sha256": "5a04adbffebd9ce90670e241c77dbbca35b07324879c7d73c5cea6c4cf3252a5"
     },
     {
       "path": "cap03/arquivos.md",
       "role": "pagina_fonte",
-      "bytes": 969,
-      "sha256": "f69f66b7c9d8553b47a452d616ef4271c7948cc83ea0650dd7c5f04bc4f28ce5"
+      "bytes": 894,
+      "sha256": "04e6a88de127dc791f16c3ae103591fbcd7f2d8df19d5e84a0d7f077a7484aea"
     },
     {
       "path": "cap03/atividades-complementares.md",
@@ -550,38 +550,38 @@
     {
       "path": "cap03/p03-01.md",
       "role": "pagina_fonte",
-      "bytes": 2487,
-      "sha256": "b553a8e042c8a02508b26ce7999b19c8467eb00a5b9c4e9c4cd8ff7e890b44a3"
+      "bytes": 1919,
+      "sha256": "b74fa2319223c8e0380805eb01e2d6e1db068c18553513d6cb67ce2f562c5321"
     },
     {
       "path": "cap03/p03-02.md",
       "role": "pagina_fonte",
-      "bytes": 2305,
-      "sha256": "447802b10d0a8bef0291184632fd4aba4a109460423d603e9048afa54be78288"
+      "bytes": 1201,
+      "sha256": "ebfceaa319b6c9409ef33ec3ef2849211326d19a7d75036bcaa4616819acd19d"
     },
     {
       "path": "cap03/p03-03.md",
       "role": "pagina_fonte",
-      "bytes": 2143,
-      "sha256": "b7708b0ccf3ae293666960f1289ff7fb249109e513503f8229f4d99558a06fab"
+      "bytes": 1082,
+      "sha256": "61c5ac0f947bb4ed9455432b4dba9941595a78b0f7d32ece34f27a94b499f60e"
     },
     {
       "path": "cap03/p03-04.md",
       "role": "pagina_fonte",
-      "bytes": 2314,
-      "sha256": "41122855a08fa2f57202c5c95bfd7dc6e4a78484fcec6db7cd8be0b5a751904d"
+      "bytes": 1197,
+      "sha256": "73748ba294dc7c6b9227f92511fbd20a9241ec0d7ae90e6b52cd182e2e9d7dcf"
     },
     {
       "path": "cap03/p03-05.md",
       "role": "pagina_fonte",
-      "bytes": 1524,
-      "sha256": "aa69a4b00eb393e7003857422837d7d7825d5b6bad092eed28442a49c0ad9d50"
+      "bytes": 752,
+      "sha256": "56c8c6d798f75c6c400ea93bda7fad964ec71cb85ddc0ce30352cc2c1ac60c74"
     },
     {
       "path": "cap04/arquivos.md",
       "role": "pagina_fonte",
-      "bytes": 1256,
-      "sha256": "73ad97d29357ecb597c58c01f68fcdb9e2d44d78ddfd4b9f0a4db120098b03e1"
+      "bytes": 1178,
+      "sha256": "8d1a601810f0c28ee113e3c634c5dc1ec3138edac55f10c3f7fd1336d596050d"
     },
     {
       "path": "cap04/atividades-complementares.md",
@@ -598,38 +598,38 @@
     {
       "path": "cap04/p04-01.md",
       "role": "pagina_fonte",
-      "bytes": 1634,
-      "sha256": "d841c9c537e68c1fd703f73bd071985f019877bd99ce51136c0281025aeb2ff2"
+      "bytes": 1320,
+      "sha256": "b568298be3e590e527e286a357618a070066b9281f7078966c8ccbdf16e51b64"
     },
     {
       "path": "cap04/p04-02.md",
       "role": "pagina_fonte",
-      "bytes": 1602,
-      "sha256": "037b13b69f5b425b79bc27f2a39cd554a3fb92bf05e4a24e98445619eb9af74d"
+      "bytes": 1281,
+      "sha256": "3534e3f2dcf10ff3af3ee44daa5e2416829c724fbbf072a21ff874d113eb4e7f"
     },
     {
       "path": "cap04/p04-03.md",
       "role": "pagina_fonte",
-      "bytes": 6554,
-      "sha256": "e77dde6bcfc8a752a74383294c8eb3b9d5120d8ad776ad6523ba7c6c059ced13"
+      "bytes": 3066,
+      "sha256": "fe6f0b8d10e9cae54f886ff28daec2398236214d6dc38e4db1a277caa4282f93"
     },
     {
       "path": "cap04/p04-04.md",
       "role": "pagina_fonte",
-      "bytes": 3301,
-      "sha256": "69df63ea9ea33d966b48409dc1d0ed140a38adcaa4d1d951499a808507388995"
+      "bytes": 1551,
+      "sha256": "7cd78c434db248b5cfab48c7a52b704687046934a321470806f65c4cd36c7b93"
     },
     {
       "path": "cap04/p04-05.md",
       "role": "pagina_fonte",
-      "bytes": 2833,
-      "sha256": "cc35f4519581048078c01b5c879a487b98876843be43b55cc6733a5434e66ce9"
+      "bytes": 1690,
+      "sha256": "0500e37d14d602050934d396c974f1357c5ed35c2f3ade59805be902414dd995"
     },
     {
       "path": "cap05/arquivos.md",
       "role": "pagina_fonte",
-      "bytes": 1099,
-      "sha256": "ea1bfca46e8fe8c03320dd78603b8dcb6f11b0498c7343a1891e489ecb58a451"
+      "bytes": 1023,
+      "sha256": "7061cac597e0082ee61eb899d0c388abf425e1543aaf0e24ef1578b55e1b97a7"
     },
     {
       "path": "cap05/atividades-complementares.md",
@@ -646,26 +646,26 @@
     {
       "path": "cap05/p05-01.md",
       "role": "pagina_fonte",
-      "bytes": 1919,
-      "sha256": "547c012bb6e2fb9a6ca340c188cfe1e9a297a2383183f35628d7dfa81e0e1d46"
+      "bytes": 1135,
+      "sha256": "ae99539f5f1e22e413436ee1afe8214a5b57d0e4a76980ae9d944fdeaacc8454"
     },
     {
       "path": "cap05/p05-02.md",
       "role": "pagina_fonte",
-      "bytes": 2296,
-      "sha256": "08182e79bbe8482abe994fecb34410decd4f4276ad55e87f8c5bfaaa1eeb4086"
+      "bytes": 1230,
+      "sha256": "27405d162640dcb541790519d3cf08eedad9998a642ae5765fbade6314eca89a"
     },
     {
       "path": "cap05/p05-03.md",
       "role": "pagina_fonte",
-      "bytes": 2956,
-      "sha256": "aebabd1e0490b7547ba8b875bd4d17adf43d333a452b5e06f1f8350ca0f8b6c9"
+      "bytes": 1395,
+      "sha256": "e25f154a38e8a87cd3232e08a03f5577e45f48f565c0102628e8ca78fa90ad2e"
     },
     {
       "path": "cap06/arquivos.md",
       "role": "pagina_fonte",
-      "bytes": 998,
-      "sha256": "b14904d31f38efcb9f22def3404f81a4cee26d0179ea83c1a132a6b0afca558b"
+      "bytes": 920,
+      "sha256": "39844703a96c296148fdbd4ff3f60b0905e69810a76f0b1040ccb0ccae3ab838"
     },
     {
       "path": "cap06/atividades-complementares.md",
@@ -682,20 +682,20 @@
     {
       "path": "cap06/p06-01.md",
       "role": "pagina_fonte",
-      "bytes": 1982,
-      "sha256": "401437db7ee4b2eaaea4943a985c6718c12ce3a5b804f268c7a2e216aabdcdf4"
+      "bytes": 1442,
+      "sha256": "a37cb5370b499e5b466ad205f8d753309e5bccce55e9f62c024d3d96a1312b7e"
     },
     {
       "path": "cap06/p06-02.md",
       "role": "pagina_fonte",
-      "bytes": 3267,
-      "sha256": "09e65e08db990c636a1303f109f99938f3537fd4c5d90ac069816156b993016d"
+      "bytes": 1689,
+      "sha256": "9e7ab03c9615acef503e3acf2b8c759a484da66eb55dbfc795c4073b08294e9a"
     },
     {
       "path": "cap06/p06-03.md",
       "role": "pagina_fonte",
-      "bytes": 1967,
-      "sha256": "aba4208ed3f2f622fe623b9d3a088c740ee11dd22075cacf11a4d8224203622e"
+      "bytes": 1182,
+      "sha256": "633a88df8b50493f3498fefb74db648e804fec3f38c097b956398bb406a1f146"
     },
     {
       "path": "cap06/plano-e-setas.md",
@@ -706,8 +706,8 @@
     {
       "path": "cap07/arquivos.md",
       "role": "pagina_fonte",
-      "bytes": 981,
-      "sha256": "1fc47c6cdb5f3830ce1be8328906b64fa36170b325b08584777f13eeb253fe9f"
+      "bytes": 906,
+      "sha256": "f7a9564ab444e01cbf70494f9e8079c6d8abe95d25e05894e3b1540516cadee4"
     },
     {
       "path": "cap07/atividades-complementares.md",
@@ -724,32 +724,32 @@
     {
       "path": "cap07/p07-01.md",
       "role": "pagina_fonte",
-      "bytes": 2990,
-      "sha256": "02ba557e7d4a19d8c0fec3de684c814a777dc0870cadb2ea4d6dcff9d2179b2d"
+      "bytes": 1738,
+      "sha256": "3d1071fa1174dce0a60215aa086339eafc45c896fcaa8bc5ff92c33e66470263"
     },
     {
       "path": "cap07/p07-02.md",
       "role": "pagina_fonte",
-      "bytes": 4602,
-      "sha256": "e3fe5c8035700ade8bc3c6f5c58948316d829c01d461e2b230d75e4365e2f837"
+      "bytes": 1724,
+      "sha256": "f03bd16b385a8b112c4b125594dcabe30b264b2e069e19f61c5501d6c8dc2f77"
     },
     {
       "path": "cap07/p07-03.md",
       "role": "pagina_fonte",
-      "bytes": 2143,
-      "sha256": "cd4ef4c23e556a17c63b825746f5ac70f50e398ee9bf757b45822e4acca495ee"
+      "bytes": 1163,
+      "sha256": "5da7c1579c1d319296a648167080e0f02940bad65d01193e824cfb12b0fc694b"
     },
     {
       "path": "cap07/p07-04.md",
       "role": "pagina_fonte",
-      "bytes": 1869,
-      "sha256": "c20a3a95395df9b916f82c8cf69b93274cce5860afbab6082ff6118dbf06420f"
+      "bytes": 1266,
+      "sha256": "178ad4500966393d192ba2118b5e6dd1fc1b8824e340156e51f4b9ee92f9b63b"
     },
     {
       "path": "cap08/arquivos.md",
       "role": "pagina_fonte",
-      "bytes": 1410,
-      "sha256": "ca01e72a9a491e380f06f6501886f1eb9fb10325eb893379f8c673629f54e7ff"
+      "bytes": 1328,
+      "sha256": "b9f3ecc82021b2c5f38d111dff4f8f3509b9d0461f98237bdd4c5884a75a048e"
     },
     {
       "path": "cap08/atividades-complementares.md",
@@ -766,32 +766,32 @@
     {
       "path": "cap08/p08-01.md",
       "role": "pagina_fonte",
-      "bytes": 3866,
-      "sha256": "11e78d586dd1b64281be23df22272b922ef9ab05a50e458e0895ad6d1ccd4fd6"
+      "bytes": 2246,
+      "sha256": "0ea3390bc742345e923809a7964ec2b39507b6cf12536a2558e4095b7329bab3"
     },
     {
       "path": "cap08/p08-02.md",
       "role": "pagina_fonte",
-      "bytes": 2224,
-      "sha256": "3ce4aef9893695e5d7bc0eb1cc83564ee54c968e8834905b75fe1f75212c3183"
+      "bytes": 1350,
+      "sha256": "e9d2ae6e8b39e4001a444d41c83bb55981a3866d355c716697d546f8aed2a6b7"
     },
     {
       "path": "cap08/p08-03.md",
       "role": "pagina_fonte",
-      "bytes": 3172,
-      "sha256": "2a841554e75de6f8b2d6088ff55f8131391bdc95d3631180b3069c5098e18d92"
+      "bytes": 1735,
+      "sha256": "cd9b86ca88a4e36b0386fe607b9c83680f23cff210c5d00ab21a7dff99ee8b15"
     },
     {
       "path": "cap08/p08-04.md",
       "role": "pagina_fonte",
-      "bytes": 1860,
-      "sha256": "b29601cdc13d6938cf34fff50f49feffa3b931293e615e1179fbbbe0f9a037a6"
+      "bytes": 1123,
+      "sha256": "629da3d0e39f8ecc33945c872d5c2d1b6158a94a075d4d1f2a232371e922f360"
     },
     {
       "path": "cap09/arquivos.md",
       "role": "pagina_fonte",
-      "bytes": 1583,
-      "sha256": "fa7176136f1995ac266f9235042927050d9de76d824fe4ab9d31afb0f1cd1884"
+      "bytes": 1499,
+      "sha256": "f130ca4304f7bc0920c17a505ed5cd148b26b1b5ecf884bb55d0c11597526d0b"
     },
     {
       "path": "cap09/atividades-complementares.md",
@@ -808,32 +808,32 @@
     {
       "path": "cap09/p09-01.md",
       "role": "pagina_fonte",
-      "bytes": 9718,
-      "sha256": "f40a14eaa32672efc5560c537d067136c4c79e7f00333aea8d1be61d0ae90224"
+      "bytes": 6291,
+      "sha256": "cfee504c1274092c6bdbd47f64f17bc634f1fb77bdbde6c27d551da0af7549be"
     },
     {
       "path": "cap09/p09-02.md",
       "role": "pagina_fonte",
-      "bytes": 3480,
-      "sha256": "5a1d9ce0aab420f20d6eef2097f1d20d739e9831022d5d573498a476f566e647"
+      "bytes": 1680,
+      "sha256": "92141ea4bcada803cca7b552dfe2ae1c9e58ccbfe82a6c5bee9639a7a0d0347f"
     },
     {
       "path": "cap09/p09-03.md",
       "role": "pagina_fonte",
-      "bytes": 2518,
-      "sha256": "517a16b0c80a2582c19dfcd27a1e83e25e20d058fc32500014fff36d2bdae3cd"
+      "bytes": 1667,
+      "sha256": "e1021fda29b0061de711b04aea9ab2d671bf255f982ca62201e88b4fb3c8d545"
     },
     {
       "path": "cap09/p09-04.md",
       "role": "pagina_fonte",
-      "bytes": 2605,
-      "sha256": "e378d681b4567ddcf3a1b055a0e62ba28b90c406f877eb5401c89df543b9915a"
+      "bytes": 1481,
+      "sha256": "0f94a72f04e676c33ed83cff32fc216b8671e54cd60858c2d32b43f7112b050c"
     },
     {
       "path": "cap10/arquivos.md",
       "role": "pagina_fonte",
-      "bytes": 1267,
-      "sha256": "ca8ec6e99f5017b4a8204f37d71ae4bf26e85d65f37ab80f50ca6ff84d2adc4b"
+      "bytes": 1187,
+      "sha256": "f5195568bb951bc8e6a170f0dba3c7c75ffa502ece0b7aeb4dcef44a66adf891"
     },
     {
       "path": "cap10/atividades-complementares.md",
@@ -850,20 +850,20 @@
     {
       "path": "cap10/p10-01.md",
       "role": "pagina_fonte",
-      "bytes": 1681,
-      "sha256": "6a97bd9016ced9b548b4c4b0615794df935281080de146ac18c8b4940db53394"
+      "bytes": 1500,
+      "sha256": "b6614314ec78c7e441efdd17a44c26d04b1f1a9be90fbda8dd84bc3b20b77e01"
     },
     {
       "path": "cap10/p10-02.md",
       "role": "pagina_fonte",
-      "bytes": 2876,
-      "sha256": "9f5f949e12a9df12dd0baea677c5dde1b896110b499c68b4009fa0989ff5f2ce"
+      "bytes": 1638,
+      "sha256": "f40e822dac67aad31f20e2d94d60fb730db1fa483a4834c04f04bad0fb3d6202"
     },
     {
       "path": "cap10/p10-03.md",
       "role": "pagina_fonte",
-      "bytes": 4933,
-      "sha256": "a26dc997fe5a9fb192788770e8ba9570de7bd32bb739fd35d726ea5dc599c9b2"
+      "bytes": 2514,
+      "sha256": "9f8a13b32ac22bfcb8e4a788565e884ac95e1863c629e45dbd6a49e4336a24bb"
     }
   ],
   "estatisticasPorCapitulo": {
